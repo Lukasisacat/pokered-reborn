@@ -17,6 +17,7 @@ FieldDebugMenu::
 	xor a
 	ld [wFieldDebugMenuCursorBuffer], a
 .cursor_ok
+	call FieldDebug_LoadMenuFont
 	call LoadTextBoxTilePatterns
 	call FieldDebugMenu_Render
 
@@ -63,6 +64,7 @@ FieldDebugMenu::
 
 .reopen
 	call FieldDebug_ReloadOverworld
+	call FieldDebug_LoadMenuFont
 	call LoadTextBoxTilePatterns
 	call FieldDebugMenu_Render
 	jp .loop
@@ -70,6 +72,8 @@ FieldDebugMenu::
 .wait_input
 	call FieldDebug_WaitForARelease
 .close
+	ld hl, wFontLoaded
+	res BIT_FONT_LOADED, [hl]
 	call FieldDebug_ReloadOverworld
 	ret
 
@@ -160,9 +164,7 @@ FieldDebugMenu_Render:
 	inc b
 	jr .entry_loop
 .entries_done
-	ld a, 1
-	ldh [hAutoBGTransferEnabled], a
-	call Delay3
+	call FieldDebug_EnableBg0Transfer
 
 	ld a, 2
 	ld [wTopMenuItemY], a
@@ -258,17 +260,66 @@ FieldDebug_CheckTile:
 	prompt
 
 ; Reload the overworld view and graphics after a submenu or on exit.
+FieldDebug_LoadMenuFont:
+	ld hl, wFontLoaded
+	set BIT_FONT_LOADED, [hl]
+	call LoadFontTilePatterns
+	ret
+
 FieldDebug_ReloadOverworld:
+	; Restore the overworld window destination before reloading the map.
+	ld a, HIGH(vBGMap1)
+	ldh [hAutoBGTransferDest + 1], a
+	xor a
+	ldh [hAutoBGTransferDest], a
+	ldh [hAutoBGTransferPortion], a
 	ld a, 1
 	ld [wUpdateSpritesEnabled], a
 	call ReloadMapData
-	call LoadFontTilePatterns
 	call ReloadMapSpriteTilePatterns
+	farcall RestoreMapAttributes
 	call LoadGBPal
 	ld a, 1
 	ld [wUpdateSpritesEnabled], a
 	ldh [hAutoBGTransferEnabled], a
 	call Delay3
+	ret
+
+; Show the debug menu on BG 0 ($9800) and keep the auto BG transfer on.
+FieldDebug_EnableBg0Transfer:
+	ld a, HIGH(vBGMap0)
+	ldh [hAutoBGTransferDest + 1], a
+	xor a
+	ldh [hAutoBGTransferDest], a
+	ldh [hAutoBGTransferPortion], a
+	ld a, 1
+	ldh [hAutoBGTransferEnabled], a
+	call FieldDebug_AssignBg0TextAttrs
+	call Delay3
+	ret
+
+; Give the 8x18 menu box clean text palette attributes on BG 0.
+; Attribute palette 7 is white background with black text.
+FieldDebug_AssignBg0TextAttrs:
+	ldh a, [rVBK]
+	push af
+	ld a, 1
+	ldh [rVBK], a
+	ld hl, vBGMap0
+	ld b, 18
+.row
+	ld c, 8
+.col
+	ld a, 7
+	ld [hli], a
+	dec c
+	jr nz, .col
+	ld de, TILEMAP_WIDTH - 8
+	add hl, de
+	dec b
+	jr nz, .row
+	pop af
+	ldh [rVBK], a
 	ret
 
 FieldDebug_ClearScreen:
