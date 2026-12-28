@@ -15,4 +15,8 @@ Required checks for every Johto/Nihon text change:
 - Every town/route NPC must give a concrete Nihon-shift reaction, a Rocket rumor near Ilex Forest/Goldenrod/Ecruteak, or a practical gameplay tip.
 - Format dialogue with `text`, `line`, `cont`, and `para`; wrap every line at 18 characters or fewer; use multiple `para` paragraphs for key story talks; end with `done` or `prompt`.
 - Do not add or mention non-ROM Species. Do not change encounter tables or trainer rosters during text-only rewrites.
-- Rebuild with `bash .freebuff/build.sh` from the workspace root and confirm the build passes before finishing.
+- Rebuild with `make` from the repository root (this builds `pokered.gbc`, `pokeblue.gbc`, and `pokeblue_debug.gbc`; see `INSTALL.md` for RGBDS 1.0.1 setup) and confirm the build passes before finishing.
+
+## Git
+
+Commit every change after the required checks pass. Do not leave completed work uncommitted. Keep each commit focused on one change.
