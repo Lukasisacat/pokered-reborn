@@ -1,0 +1,25 @@
+GoldenrodDeptStore1F_Script:
+	jp EnableAutoTextBoxDrawing
+
+GoldenrodDeptStore1F_TextPointers:
+	def_text_pointers
+	dw_const GoldenrodDeptStore1FClerkText,      TEXT_GOLDENRODDEPTSTORE1F_CLERK
+	dw_const GoldenrodDeptStore1FGirlText,       TEXT_GOLDENRODDEPTSTORE1F_GIRL
+	dw_const GoldenrodDeptStore1FBugCatcherText, TEXT_GOLDENRODDEPTSTORE1F_BUG_CATCHER
+	dw_const GoldenrodDeptStore1FGentlemanText,  TEXT_GOLDENRODDEPTSTORE1F_GENTLEMAN
+
+GoldenrodDeptStore1FClerkText:
+	text_far _GoldenrodDeptStore1FClerkText
+	text_end
+
+GoldenrodDeptStore1FGirlText:
+	text_far _GoldenrodDeptStore1FGirlText
+	text_end
+
+GoldenrodDeptStore1FBugCatcherText:
+	text_far _GoldenrodDeptStore1FClerkText
+	text_end
+
+GoldenrodDeptStore1FGentlemanText:
+	text_far _GoldenrodDeptStore1FClerkText
+	text_end

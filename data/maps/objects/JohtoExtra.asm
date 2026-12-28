@@ -1,0 +1,196 @@
+	object_const_def
+	const_export SPROUTTOWER2F_SAGE
+	const_export SPROUTTOWER2F_SAGE2
+	const_export SPROUTTOWER2F_ITEM
+
+SproutTower2F_Object:
+	db $1 ; border block
+
+	def_warp_events
+	warp_event  6,  4, SPROUT_TOWER_1F, 3
+	warp_event  2,  6, SPROUT_TOWER_1F, 4
+	warp_event 17,  3, SPROUT_TOWER_1F, 5
+	warp_event 10, 14, SPROUT_TOWER_3F, 1
+
+	def_bg_events
+
+	def_object_events
+	object_event 14,  4, SPRITE_GRAMPS, STAY, DOWN, TEXT_SPROUTTOWER2F_SAGE
+	object_event  3, 15, SPRITE_GRAMPS, STAY, UP, TEXT_SPROUTTOWER2F_SAGE2
+	object_event  3,  1, SPRITE_POKE_BALL, STAY, DOWN, TEXT_SPROUTTOWER2F_ITEM
+
+	def_warps_to SPROUT_TOWER_2F
+
+
+	object_const_def
+	const_export SPROUTTOWER3F_ELDER
+	const_export SPROUTTOWER3F_SAGE1
+	const_export SPROUTTOWER3F_SAGE2
+	const_export SPROUTTOWER3F_SAGE3
+	const_export SPROUTTOWER3F_ITEM1
+	const_export SPROUTTOWER3F_ITEM2
+	const_export SPROUTTOWER3F_RIVAL
+
+SproutTower3F_Object:
+	db $1 ; border block
+
+	def_warp_events
+	warp_event 10, 14, SPROUT_TOWER_2F, 4
+
+	def_bg_events
+
+	def_object_events
+	object_event  8, 13, SPRITE_GRAMPS, STAY, RIGHT, TEXT_SPROUTTOWER3F_SAGE1
+	object_event  8,  8, SPRITE_GRAMPS, STAY, DOWN, TEXT_SPROUTTOWER3F_SAGE2
+	object_event 10,  2, SPRITE_GRAMPS, STAY, DOWN, TEXT_SPROUTTOWER3F_ELDER
+	object_event 11, 11, SPRITE_GRAMPS, STAY, LEFT, TEXT_SPROUTTOWER3F_SAGE3
+	object_event  6, 14, SPRITE_POKE_BALL, STAY, DOWN, TEXT_SPROUTTOWER3F_ITEM1
+	object_event 14,  1, SPRITE_POKE_BALL, STAY, DOWN, TEXT_SPROUTTOWER3F_ITEM2
+	object_event 10,  4, SPRITE_BLUE, STAY, UP, TEXT_SPROUTTOWER3F_RIVAL
+
+	def_warps_to SPROUT_TOWER_3F
+
+
+	object_const_def
+	const_export SLOWPOKEWELLB1F_ROCKET
+	const_export SLOWPOKEWELLB1F_ROCKET2
+	const_export SLOWPOKEWELLB1F_ROCKET3
+	const_export SLOWPOKEWELLB1F_ROCKET4
+	const_export SLOWPOKEWELLB1F_KURT
+	const_export SLOWPOKEWELLB1F_BOULDER
+	const_export SLOWPOKEWELLB1F_ITEM
+
+SlowpokeWellB1F_Object:
+	db $3 ; border block
+
+	def_warp_events
+	warp_event 17, 15, SLOWPOKE_WELL_1F, 3
+
+	def_bg_events
+
+	def_object_events
+	object_event 14,  8, SPRITE_ROCKET, STAY, RIGHT, TEXT_SLOWPOKEWELLB1F_ROCKET
+	object_event  5,  2, SPRITE_ROCKET, STAY, DOWN, TEXT_SLOWPOKEWELLB1F_ROCKET2
+	object_event  5,  6, SPRITE_ROCKET, STAY, RIGHT, TEXT_SLOWPOKEWELLB1F_ROCKET3
+	object_event 13,  2, SPRITE_ROCKET, STAY, DOWN, TEXT_SLOWPOKEWELLB1F_ROCKET4
+	object_event 16, 14, SPRITE_GRAMPS, STAY, UP, TEXT_SLOWPOKEWELLB1F_KURT
+	object_event  3,  2, SPRITE_BOULDER, STAY, DOWN, TEXT_SLOWPOKEWELLB1F_BOULDER
+	object_event 10,  3, SPRITE_POKE_BALL, STAY, DOWN, TEXT_SLOWPOKEWELLB1F_ITEM
+
+	def_warps_to SLOWPOKE_WELL_B1F
+
+
+	object_const_def
+	const_export GOLDENRODDEPTSTORE2F_CLERK
+	const_export GOLDENRODDEPTSTORE2F_CLERK2
+	const_export GOLDENRODDEPTSTORE2F_YOUNGSTER
+	const_export GOLDENRODDEPTSTORE2F_COOLTRAINER_F
+	const_export GOLDENRODDEPTSTORE2F_GENTLEMAN
+
+GoldenrodDeptStore2F_Object:
+	db $f ; border block
+
+	def_warp_events
+	warp_event 12,  0, GOLDENROD_DEPT_STORE_3F, 1
+	warp_event 15,  0, GOLDENROD_DEPT_STORE_1F, 3
+
+	def_bg_events
+
+	def_object_events
+	object_event 13,  5, SPRITE_CLERK, STAY, UP, TEXT_GOLDENRODDEPTSTORE2F_CLERK
+	object_event 13,  6, SPRITE_CLERK, STAY, LEFT, TEXT_GOLDENRODDEPTSTORE2F_CLERK2
+	object_event  9,  6, SPRITE_YOUNGSTER, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE2F_YOUNGSTER
+	object_event  6,  2, SPRITE_COOLTRAINER_F, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE2F_COOLTRAINER_F
+	object_event  2,  6, SPRITE_GENTLEMAN, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE2F_GENTLEMAN
+
+	def_warps_to GOLDENROD_DEPT_STORE_2F
+
+
+	object_const_def
+	const_export GOLDENRODDEPTSTORE3F_CLERK
+	const_export GOLDENRODDEPTSTORE3F_SUPER_NERD
+	const_export GOLDENRODDEPTSTORE3F_ROCKER
+
+GoldenrodDeptStore3F_Object:
+	db $f ; border block
+
+	def_warp_events
+	warp_event 12,  0, GOLDENROD_DEPT_STORE_2F, 1
+
+	def_bg_events
+
+	def_object_events
+	object_event  6,  1, SPRITE_CLERK, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE3F_CLERK
+	object_event 12,  5, SPRITE_SUPER_NERD, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE3F_SUPER_NERD
+	object_event  2,  5, SPRITE_ROCKER, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE3F_ROCKER
+
+	def_warps_to GOLDENROD_DEPT_STORE_3F
+
+
+	object_const_def
+	const_export GOLDENRODRADIOTOWER2F_PRODUCER
+	const_export GOLDENRODRADIOTOWER2F_TEACHER
+	const_export GOLDENRODRADIOTOWER2F_ROCKET1
+	const_export GOLDENRODRADIOTOWER2F_ROCKET2
+	const_export GOLDENRODRADIOTOWER2F_ROCKET3
+	const_export GOLDENRODRADIOTOWER2F_ROCKET_GIRL
+	const_export GOLDENRODRADIOTOWER2F_BLACK_BELT1
+	const_export GOLDENRODRADIOTOWER2F_BLACK_BELT2
+	const_export GOLDENRODRADIOTOWER2F_JIGGLYPUFF
+
+GoldenrodRadioTower2F_Object:
+	db $f ; border block
+
+	def_warp_events
+	warp_event 15,  0, GOLDENROD_RADIO_TOWER_1F, 3
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  6, SPRITE_SUPER_NERD, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_PRODUCER
+	object_event 13,  2, SPRITE_MIDDLE_AGED_WOMAN, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_TEACHER
+	object_event  1,  4, SPRITE_ROCKET, STAY, UP, TEXT_GOLDENRODRADIOTOWER2F_ROCKET1
+	object_event  8,  4, SPRITE_ROCKET, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_ROCKET2
+	object_event  4,  1, SPRITE_ROCKET, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_ROCKET3
+	object_event 10,  5, SPRITE_ROCKET, STAY, UP, TEXT_GOLDENRODRADIOTOWER2F_ROCKET_GIRL
+	object_event  0,  1, SPRITE_HIKER, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_BLACK_BELT1
+	object_event  1,  1, SPRITE_HIKER, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_BLACK_BELT2
+	object_event 12,  1, SPRITE_FAIRY, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_JIGGLYPUFF
+
+	def_warps_to GOLDENROD_RADIO_TOWER_2F
+
+
+	object_const_def
+	const_export VIOLETPOKECENTER_NURSE
+
+VioletPokecenter_Object:
+	db $00 ; border block
+
+	def_warp_events
+	warp_event  3,  7, LAST_MAP, 1
+	warp_event  4,  7, LAST_MAP, 1
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  1, SPRITE_NURSE, STAY, DOWN, TEXT_VIOLETPOKECENTER_NURSE
+
+	def_warps_to VIOLET_POKECENTER
+
+
+	object_const_def
+	const_export VIOLETMART_CLERK
+
+VioletMart_Object:
+	db $00 ; border block
+
+	def_warp_events
+	warp_event  2,  7, LAST_MAP, 2
+	warp_event  3,  7, LAST_MAP, 2
+
+	def_bg_events
+
+	def_object_events
+	object_event  1,  3, SPRITE_CLERK, STAY, RIGHT, TEXT_VIOLETMART_CLERK
+
+	def_warps_to VIOLET_MART

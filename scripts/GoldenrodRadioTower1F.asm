@@ -1,0 +1,35 @@
+GoldenrodRadioTower1F_Script:
+	jp EnableAutoTextBoxDrawing
+
+GoldenrodRadioTower1F_TextPointers:
+	def_text_pointers
+	dw_const GoldenrodRadioTower1FReceptionistText, TEXT_GOLDENRODRADIOTOWER1F_RECEPTIONIST
+	dw_const GoldenrodRadioTower1FGirlText,        TEXT_GOLDENRODRADIOTOWER1F_GIRL
+	dw_const GoldenrodRadioTower1FYoungsterText,   TEXT_GOLDENRODRADIOTOWER1F_YOUNGSTER
+	dw_const GoldenrodRadioTower1FRocketText,      TEXT_GOLDENRODRADIOTOWER1F_ROCKET
+	dw_const GoldenrodRadioTower1FGentlemanText,   TEXT_GOLDENRODRADIOTOWER1F_GENTLEMAN
+	dw_const GoldenrodRadioTower1FCooltrainerFText, TEXT_GOLDENRODRADIOTOWER1F_COOLTRAINER_F
+
+GoldenrodRadioTower1FReceptionistText:
+	text_far _GoldenrodRadioTower1FReceptionistText
+	text_end
+
+GoldenrodRadioTower1FGirlText:
+	text_far _GoldenrodRadioTower1FGirlText
+	text_end
+
+GoldenrodRadioTower1FYoungsterText:
+	text_far _GoldenrodRadioTower1FReceptionistText
+	text_end
+
+GoldenrodRadioTower1FRocketText:
+	text_far _GoldenrodRadioTower1FReceptionistText
+	text_end
+
+GoldenrodRadioTower1FGentlemanText:
+	text_far _GoldenrodRadioTower1FReceptionistText
+	text_end
+
+GoldenrodRadioTower1FCooltrainerFText:
+	text_far _GoldenrodRadioTower1FReceptionistText
+	text_end

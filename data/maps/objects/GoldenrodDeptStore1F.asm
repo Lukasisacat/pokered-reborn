@@ -1,0 +1,23 @@
+	object_const_def
+	const_export GOLDENRODDEPTSTORE1F_CLERK
+	const_export GOLDENRODDEPTSTORE1F_GIRL
+	const_export GOLDENRODDEPTSTORE1F_BUG_CATCHER
+	const_export GOLDENRODDEPTSTORE1F_GENTLEMAN
+
+GoldenrodDeptStore1F_Object:
+	db $f ; border block
+
+	def_warp_events
+	warp_event  7,  7, LAST_MAP, 4
+	warp_event  8,  7, LAST_MAP, 4
+	warp_event 15,  0, GOLDENROD_DEPT_STORE_2F, 2
+
+	def_bg_events
+
+	def_object_events
+	object_event 10,  1, SPRITE_CLERK, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE1F_CLERK
+	object_event  5,  4, SPRITE_MIDDLE_AGED_WOMAN, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE1F_GIRL
+	object_event  5,  5, SPRITE_YOUNGSTER, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE1F_BUG_CATCHER
+	object_event 11,  5, SPRITE_GENTLEMAN, STAY, DOWN, TEXT_GOLDENRODDEPTSTORE1F_GENTLEMAN
+
+	def_warps_to GOLDENROD_DEPT_STORE_1F

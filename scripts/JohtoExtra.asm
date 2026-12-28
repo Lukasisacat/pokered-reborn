@@ -1,0 +1,232 @@
+SproutTower2F_Script:
+	jp EnableAutoTextBoxDrawing
+
+SproutTower2F_TextPointers:
+	def_text_pointers
+	dw_const SproutTower2FSageText,  TEXT_SPROUTTOWER2F_SAGE
+	dw_const SproutTower2FSage2Text, TEXT_SPROUTTOWER2F_SAGE2
+	dw_const SproutTower2FItemText,  TEXT_SPROUTTOWER2F_ITEM
+
+SproutTower2FSageText:
+	text_far _SproutTower2FSageText
+	text_end
+
+SproutTower2FSage2Text:
+	text_far _SproutTower2FSageText
+	text_end
+
+SproutTower2FItemText:
+	text_far _SproutTower2FSageText
+	text_end
+
+
+SproutTower3F_Script:
+	jp EnableAutoTextBoxDrawing
+
+SproutTower3F_TextPointers:
+	def_text_pointers
+	dw_const SproutTower3FElderText,  TEXT_SPROUTTOWER3F_ELDER
+	dw_const SproutTower3FSage1Text,  TEXT_SPROUTTOWER3F_SAGE1
+	dw_const SproutTower3FSage2Text,  TEXT_SPROUTTOWER3F_SAGE2
+	dw_const SproutTower3FSage3Text,  TEXT_SPROUTTOWER3F_SAGE3
+	dw_const SproutTower3FItem1Text,  TEXT_SPROUTTOWER3F_ITEM1
+	dw_const SproutTower3FItem2Text,  TEXT_SPROUTTOWER3F_ITEM2
+	dw_const SproutTower3FRivalText,  TEXT_SPROUTTOWER3F_RIVAL
+
+SproutTower3FElderText:
+	text_far _SproutTower3FElderText
+	text_end
+
+SproutTower3FSage1Text:
+	text_far _SproutTower3FElderText
+	text_end
+
+SproutTower3FSage2Text:
+	text_far _SproutTower3FElderText
+	text_end
+
+SproutTower3FSage3Text:
+	text_far _SproutTower3FElderText
+	text_end
+
+SproutTower3FItem1Text:
+	text_far _SproutTower3FElderText
+	text_end
+
+SproutTower3FItem2Text:
+	text_far _SproutTower3FElderText
+	text_end
+
+SproutTower3FRivalText:
+	text_far _SproutTower3FElderText
+	text_end
+
+
+SlowpokeWellB1F_Script:
+	jp EnableAutoTextBoxDrawing
+
+SlowpokeWellB1F_TextPointers:
+	def_text_pointers
+	dw_const SlowpokeWellB1FRocketText,  TEXT_SLOWPOKEWELLB1F_ROCKET
+	dw_const SlowpokeWellB1FRocket2Text, TEXT_SLOWPOKEWELLB1F_ROCKET2
+	dw_const SlowpokeWellB1FRocket3Text, TEXT_SLOWPOKEWELLB1F_ROCKET3
+	dw_const SlowpokeWellB1FRocket4Text, TEXT_SLOWPOKEWELLB1F_ROCKET4
+	dw_const SlowpokeWellB1FKurtText,    TEXT_SLOWPOKEWELLB1F_KURT
+	dw_const SlowpokeWellB1FBoulderText, TEXT_SLOWPOKEWELLB1F_BOULDER
+	dw_const SlowpokeWellB1FItemText,    TEXT_SLOWPOKEWELLB1F_ITEM
+
+SlowpokeWellB1FRocketText:
+	text_far _SlowpokeWellB1FRocketText
+	text_end
+
+SlowpokeWellB1FRocket2Text:
+	text_far _SlowpokeWellB1FRocketText
+	text_end
+
+SlowpokeWellB1FRocket3Text:
+	text_far _SlowpokeWellB1FRocketText
+	text_end
+
+SlowpokeWellB1FRocket4Text:
+	text_far _SlowpokeWellB1FRocketText
+	text_end
+
+SlowpokeWellB1FKurtText:
+	text_far _SlowpokeWellB1FRocketText
+	text_end
+
+SlowpokeWellB1FBoulderText:
+	text_far _SlowpokeWellB1FRocketText
+	text_end
+
+SlowpokeWellB1FItemText:
+	text_far _SlowpokeWellB1FRocketText
+	text_end
+
+
+GoldenrodDeptStore2F_Script:
+	jp EnableAutoTextBoxDrawing
+
+GoldenrodDeptStore2F_TextPointers:
+	def_text_pointers
+	dw_const GoldenrodDeptStore2FClerkText,       TEXT_GOLDENRODDEPTSTORE2F_CLERK
+	dw_const GoldenrodDeptStore2FClerk2Text,      TEXT_GOLDENRODDEPTSTORE2F_CLERK2
+	dw_const GoldenrodDeptStore2FYoungsterText,   TEXT_GOLDENRODDEPTSTORE2F_YOUNGSTER
+	dw_const GoldenrodDeptStore2FCooltrainerFText, TEXT_GOLDENRODDEPTSTORE2F_COOLTRAINER_F
+	dw_const GoldenrodDeptStore2FGentlemanText,   TEXT_GOLDENRODDEPTSTORE2F_GENTLEMAN
+
+GoldenrodDeptStore2FClerkText:
+	text_far _GoldenrodDeptStore2FClerkText
+	text_end
+
+GoldenrodDeptStore2FClerk2Text:
+	text_far _GoldenrodDeptStore2FClerkText
+	text_end
+
+GoldenrodDeptStore2FYoungsterText:
+	text_far _GoldenrodDeptStore2FClerkText
+	text_end
+
+GoldenrodDeptStore2FCooltrainerFText:
+	text_far _GoldenrodDeptStore2FClerkText
+	text_end
+
+GoldenrodDeptStore2FGentlemanText:
+	text_far _GoldenrodDeptStore2FClerkText
+	text_end
+
+
+GoldenrodDeptStore3F_Script:
+	jp EnableAutoTextBoxDrawing
+
+GoldenrodDeptStore3F_TextPointers:
+	def_text_pointers
+	dw_const GoldenrodDeptStore3FClerkText,     TEXT_GOLDENRODDEPTSTORE3F_CLERK
+	dw_const GoldenrodDeptStore3FSuperNerdText, TEXT_GOLDENRODDEPTSTORE3F_SUPER_NERD
+	dw_const GoldenrodDeptStore3FRockerText,    TEXT_GOLDENRODDEPTSTORE3F_ROCKER
+
+GoldenrodDeptStore3FClerkText:
+	text_far _GoldenrodDeptStore3FGirlText
+	text_end
+
+GoldenrodDeptStore3FSuperNerdText:
+	text_far _GoldenrodDeptStore3FGirlText
+	text_end
+
+GoldenrodDeptStore3FRockerText:
+	text_far _GoldenrodDeptStore3FGirlText
+	text_end
+
+
+GoldenrodRadioTower2F_Script:
+	jp EnableAutoTextBoxDrawing
+
+GoldenrodRadioTower2F_TextPointers:
+	def_text_pointers
+	dw_const GoldenrodRadioTower2FProducerText,   TEXT_GOLDENRODRADIOTOWER2F_PRODUCER
+	dw_const GoldenrodRadioTower2FTeacherText,    TEXT_GOLDENRODRADIOTOWER2F_TEACHER
+	dw_const GoldenrodRadioTower2FRocket1Text,    TEXT_GOLDENRODRADIOTOWER2F_ROCKET1
+	dw_const GoldenrodRadioTower2FRocket2Text,    TEXT_GOLDENRODRADIOTOWER2F_ROCKET2
+	dw_const GoldenrodRadioTower2FRocket3Text,    TEXT_GOLDENRODRADIOTOWER2F_ROCKET3
+	dw_const GoldenrodRadioTower2FRocketGirlText, TEXT_GOLDENRODRADIOTOWER2F_ROCKET_GIRL
+	dw_const GoldenrodRadioTower2FBlackBelt1Text, TEXT_GOLDENRODRADIOTOWER2F_BLACK_BELT1
+	dw_const GoldenrodRadioTower2FBlackBelt2Text, TEXT_GOLDENRODRADIOTOWER2F_BLACK_BELT2
+	dw_const GoldenrodRadioTower2FJigglypuffText, TEXT_GOLDENRODRADIOTOWER2F_JIGGLYPUFF
+
+GoldenrodRadioTower2FProducerText:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FTeacherText:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FRocket1Text:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FRocket2Text:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FRocket3Text:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FRocketGirlText:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FBlackBelt1Text:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FBlackBelt2Text:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+GoldenrodRadioTower2FJigglypuffText:
+	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+
+VioletPokecenter_Script:
+	jp EnableAutoTextBoxDrawing
+
+VioletPokecenter_TextPointers:
+	def_text_pointers
+	dw_const VioletPokecenterNurseText, TEXT_VIOLETPOKECENTER_NURSE
+
+VioletPokecenterNurseText:
+	script_pokecenter_nurse
+
+
+VioletMart_Script:
+	jp EnableAutoTextBoxDrawing
+
+VioletMart_TextPointers:
+	def_text_pointers
+	dw_const VioletMartClerkText, TEXT_VIOLETMART_CLERK
+
+VioletMartClerkText:
+	script_mart POKE_BALL, POTION, ANTIDOTE, PARLYZ_HEAL, BURN_HEAL

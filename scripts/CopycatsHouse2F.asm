@@ -1,0 +1,29 @@
+CopycatsHouse2F_Script:
+	jp EnableAutoTextBoxDrawing
+
+CopycatsHouse2F_TextPointers:
+	def_text_pointers
+	dw_const CopycatsHouse2FCopycatText, TEXT_COPYCATSHOUSE2F_COPYCAT
+	dw_const CopycatsHouse2FDoduoText,   TEXT_COPYCATSHOUSE2F_DODUO
+	dw_const CopycatsHouse2FRockerText,  TEXT_COPYCATSHOUSE2F_ROCKER
+	dw_const CopycatsHouse2FRocketText,  TEXT_COPYCATSHOUSE2F_ROCKET
+	dw_const CopycatsHouse2FBillsPCText, TEXT_COPYCATSHOUSE2F_BILLS_PC
+
+CopycatsHouse2FCopycatText:
+	text_far _CopycatsHouse2FCopycatDoYouLikePokemonText
+	text_end
+
+CopycatsHouse2FDoduoText:
+	text_far _CopycatsHouse2FDoduoText
+	text_end
+
+CopycatsHouse2FRockerText:
+	text_far _CopycatsHouse2FRockerText
+	text_end
+
+CopycatsHouse2FRocketText:
+	text_far _CopycatsHouse2FRocketText
+	text_end
+
+CopycatsHouse2FBillsPCText:
+	script_bills_pc

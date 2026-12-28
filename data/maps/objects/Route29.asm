@@ -1,0 +1,17 @@
+Route29_Object:
+	db $05 ; border block
+
+	def_warp_events
+
+	def_bg_events
+	bg_event 51,  7, TEXT_ROUTE29_SIGN
+	bg_event  3,  5, TEXT_ROUTE29_TIPS_SIGN
+
+	def_object_events
+	object_event 50, 12, SPRITE_COOLTRAINER_M, STAY, DOWN, TEXT_ROUTE29_COOLTRAINER_M
+	object_event 27, 16, SPRITE_YOUNGSTER, STAY, DOWN, TEXT_ROUTE29_YOUNGSTER, OPP_YOUNGSTER, 21
+	object_event 13,  4, SPRITE_COOLTRAINER_M, STAY, DOWN, TEXT_ROUTE29_JR_TRAINER_M, OPP_JR_TRAINER_M, 13
+	object_event 15, 11, SPRITE_GIRL, WALK, LEFT_RIGHT, TEXT_ROUTE29_GIRL
+	object_event 25,  3, SPRITE_FISHER, STAY, UP, TEXT_ROUTE29_FISHER
+
+	def_warps_to ROUTE_29
