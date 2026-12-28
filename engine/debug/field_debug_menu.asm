@@ -287,6 +287,10 @@ FieldDebug_ReloadOverworld:
 
 ; Show the debug menu on BG 0 ($9800) and keep the auto BG transfer on.
 FieldDebug_EnableBg0Transfer:
+	; Clear any scroll left over from a step so the box starts at (0,0).
+	xor a
+	ldh [hSCX], a
+	ldh [hSCY], a
 	ld a, HIGH(vBGMap0)
 	ldh [hAutoBGTransferDest + 1], a
 	xor a
