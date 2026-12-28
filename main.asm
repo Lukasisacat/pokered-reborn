@@ -324,10 +324,22 @@ INCLUDE "engine/events/in_game_trades.asm"
 INCLUDE "engine/menus/save.asm"
 
 
+SECTION "GBC Only Screen", ROMX
+
+INCLUDE "engine/intro/gbc_only.asm"
+
+
 SECTION "Palettes", ROMX
 
 INCLUDE "engine/gfx/palettes.asm"
-INCLUDE "data/maps/gold_palettes.asm"
+INCLUDE "color/color_commands.asm"
+INCLUDE "color/super_palettes.asm"
+INCLUDE "color/data/map_palettes.asm"
+
+
+SECTION "Color Engine", ROMX
+
+INCLUDE "color/color_engine.asm"
 
 SECTION "Town Map", ROMX
 

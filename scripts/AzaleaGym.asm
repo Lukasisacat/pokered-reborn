@@ -16,23 +16,23 @@ AzaleaGymBugsyText:
 	text_end
 
 AzaleaGymBugCatcher1Text:
-	text_far _AzaleaGymBugsyText
+	text_far _AzaleaGymBugCatcher1Text
 	text_end
 
 AzaleaGymBugCatcher2Text:
-	text_far _AzaleaGymBugsyText
+	text_far _AzaleaGymBugCatcher2Text
 	text_end
 
 AzaleaGymBugCatcher3Text:
-	text_far _AzaleaGymBugsyText
+	text_far _AzaleaGymBugCatcher3Text
 	text_end
 
 AzaleaGymTwin1Text:
-	text_far _AzaleaGymBugsyText
+	text_far _AzaleaGymTwin1Text
 	text_end
 
 AzaleaGymTwin2Text:
-	text_far _AzaleaGymBugsyText
+	text_far _AzaleaGymTwin2Text
 	text_end
 
 AzaleaGymGuideText:

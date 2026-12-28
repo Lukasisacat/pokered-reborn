@@ -2377,31 +2377,12 @@ LoadMapData::
 	call LoadTileBlockMap
 	call LoadTilesetTilePatternData
 	call LoadCurrentMapView
-; copy current map view to VRAM
-	hlcoord 0, 0
-	ld de, vBGMap0
-	ld b, SCREEN_HEIGHT
-.vramCopyLoop
-	ld c, SCREEN_WIDTH
-.vramCopyInnerLoop
-	ld a, [hli]
-	ld [de], a
-	inc e
-	dec c
-	jr nz, .vramCopyInnerLoop
-	ld a, TILEMAP_WIDTH - SCREEN_WIDTH
-	add e
-	ld e, a
-	jr nc, .noCarry
-	inc d
-.noCarry
-	dec b
-	jr nz, .vramCopyLoop
+	ld b, SET_PAL_OVERWORLD
+	call RunPaletteCommand
+	call _LoadMapVramAndColors
 	ld a, $01
 	ld [wUpdateSpritesEnabled], a
 	call EnableLCD
-	ld b, SET_PAL_OVERWORLD
-	call RunPaletteCommand
 	call LoadPlayerSpriteGraphics
 	ld a, [wStatusFlags6]
 	and (1 << BIT_FLY_WARP) | (1 << BIT_DUNGEON_WARP)
@@ -2513,4 +2494,97 @@ LoadDestinationWarpPosition::
 	pop af
 	ldh [hLoadedROMBank], a
 	ld [rROMB], a
+	ret
+
+; the following 6 functions tell the V-blank handler to redraw
+; the portion of the map newly exposed by the player's movement
+
+ScheduleNorthRowRedraw::
+	hlcoord 0, 0
+	call CopyToRedrawRowOrColumnSrcTiles
+	ld a, [wMapViewVRAMPointer]
+	ldh [hRedrawRowOrColumnDest], a
+	ld a, [wMapViewVRAMPointer + 1]
+	ldh [hRedrawRowOrColumnDest + 1], a
+	ld a, REDRAW_ROW
+	ldh [hRedrawRowOrColumnMode], a
+	ret
+
+CopyToRedrawRowOrColumnSrcTiles::
+	ld de, wRedrawRowOrColumnSrcTiles
+	ld c, 2 * SCREEN_WIDTH
+.loop
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec c
+	jr nz, .loop
+	ret
+
+ScheduleSouthRowRedraw::
+	hlcoord 0, 16
+	call CopyToRedrawRowOrColumnSrcTiles
+	ld a, [wMapViewVRAMPointer]
+	ld l, a
+	ld a, [wMapViewVRAMPointer + 1]
+	ld h, a
+	ld bc, $200
+	add hl, bc
+	ld a, h
+	and $03
+	or $98
+	ldh [hRedrawRowOrColumnDest + 1], a
+	ld a, l
+	ldh [hRedrawRowOrColumnDest], a
+	ld a, REDRAW_ROW
+	ldh [hRedrawRowOrColumnMode], a
+	ret
+
+ScheduleEastColumnRedraw::
+	hlcoord 18, 0
+	call ScheduleColumnRedrawHelper
+	ld a, [wMapViewVRAMPointer]
+	ld c, a
+	and $e0
+	ld b, a
+	ld a, c
+	add 18
+	and $1f
+	or b
+	ldh [hRedrawRowOrColumnDest], a
+	ld a, [wMapViewVRAMPointer + 1]
+	ldh [hRedrawRowOrColumnDest + 1], a
+	ld a, REDRAW_COL
+	ldh [hRedrawRowOrColumnMode], a
+	ret
+
+ScheduleColumnRedrawHelper::
+	ld de, wRedrawRowOrColumnSrcTiles
+	ld c, SCREEN_HEIGHT
+.loop
+	ld a, [hli]
+	ld [de], a
+	inc de
+	ld a, [hl]
+	ld [de], a
+	inc de
+	ld a, SCREEN_WIDTH - 1
+	add l
+	ld l, a
+	jr nc, .noCarry
+	inc h
+.noCarry
+	dec c
+	jr nz, .loop
+	ret
+
+ScheduleWestColumnRedraw::
+	hlcoord 0, 0
+	call ScheduleColumnRedrawHelper
+	ld a, [wMapViewVRAMPointer]
+	ldh [hRedrawRowOrColumnDest], a
+	ld a, [wMapViewVRAMPointer + 1]
+	ldh [hRedrawRowOrColumnDest + 1], a
+	ld a, REDRAW_COL
+	ldh [hRedrawRowOrColumnMode], a
 	ret

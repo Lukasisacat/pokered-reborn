@@ -17,9 +17,9 @@ GoldenrodDeptStore1FGirlText:
 	text_end
 
 GoldenrodDeptStore1FBugCatcherText:
-	text_far _GoldenrodDeptStore1FClerkText
+	text_far _GoldenrodDeptStore1FBugCatcherText
 	text_end
 
 GoldenrodDeptStore1FGentlemanText:
-	text_far _GoldenrodDeptStore1FClerkText
+	text_far _GoldenrodDeptStore1FGentlemanText
 	text_end

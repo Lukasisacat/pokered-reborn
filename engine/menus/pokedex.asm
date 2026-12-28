@@ -203,7 +203,11 @@ HandlePokedexListMenu:
 	call PlaceString
 ; find the highest pokedex number among the pokemon the player has seen
 	ld hl, wPokedexSeenEnd - 1
-	ld b, (wPokedexSeenEnd - wPokedexSeen) * 8 + 1
+; The seen flags are 32 bytes (256 bits) for 251 Pokemon, so this count
+; is 257. Load it as a 16-bit value: the loop intentionally wraps b to 1,
+; and counting down from there still gives the correct 1-based dex number
+; for every valid bit (1-251).
+	ld bc, (wPokedexSeenEnd - wPokedexSeen) * 8 + 1
 .maxSeenPokemonLoop
 	ld a, [hld]
 	ld c, 8

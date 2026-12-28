@@ -13,11 +13,11 @@ VioletGymFalknerText:
 	text_end
 
 VioletGymTrainer1Text:
-	text_far _VioletGymFalknerText
+	text_far _VioletGymTrainer1Text
 	text_end
 
 VioletGymTrainer2Text:
-	text_far _VioletGymFalknerText
+	text_far _VioletGymTrainer2Text
 	text_end
 
 VioletGymGuideText:

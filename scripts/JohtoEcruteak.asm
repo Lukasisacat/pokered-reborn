@@ -20,7 +20,7 @@ Route37_TextPointers:
 	dw_const Route37SignText, TEXT_ROUTE37_SIGN
 
 Route37TrainerHeaders:
-	def_trainers 3
+	def_trainers 1
 Route37TrainerHeader0:
 	trainer EVENT_BEAT_ROUTE_37_TRAINER_0, 2, Route37YoungsterBattleText, Route37EndBattleText, Route37YoungsterAfterBattleText
 Route37TrainerHeader1:
@@ -211,7 +211,7 @@ DanceTheater_TextPointers:
 	dw_const DanceTheaterGrannyText,  TEXT_DANCETHEATER_GRANNY
 
 DanceTheaterTrainerHeaders:
-	def_trainers 6
+	def_trainers 4
 DanceTheaterTrainerHeader0:
 	trainer EVENT_BEAT_ECRUTEAK_ROCKET_0, 2, DanceTheaterRocket1BattleText, DanceTheaterEndBattleText, DanceTheaterRocket1AfterBattleText
 DanceTheaterTrainerHeader1:

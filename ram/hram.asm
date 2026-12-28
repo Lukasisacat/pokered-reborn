@@ -400,6 +400,10 @@ hDisableJoypadPolling:: db
 hCGB:: db
 hCGBPalUpdate:: db
 
-	ds 3
+hColorHackTmp:: db
+
+hInitialA:: db
+
+	ds 1
 
 ENDSECTION

@@ -7,26 +7,12 @@ Route31VioletGate_TextPointers:
 	dw_const Route31VioletGateCooltrainerFText, TEXT_ROUTE31VIOLETGATE_COOLTRAINER_F
 
 Route31VioletGateOfficerText:
-	text_asm
-	ld hl, .Text
-	call PrintText
-	jp TextScriptEnd
-.Text:
-	text "Hi, guy!"
-	line "Did you visit"
-	cont "SPROUT TOWER?"
-	prompt
+	text_far _Route31VioletGateOfficerText
+	text_end
 
 Route31VioletGateCooltrainerFText:
-	text_asm
-	ld hl, .Text
-	call PrintText
-	jp TextScriptEnd
-.Text:
-	text "I came too far"
-	line "out. I'd better"
-	cont "phone home!"
-	prompt
+	text_far _Route31VioletGateCooltrainerFText
+	text_end
 
 
 Route33AzaleaGate_Script:
@@ -38,25 +24,9 @@ Route33AzaleaGate_TextPointers:
 	dw_const Route33AzaleaGateBugCatcherText, TEXT_ROUTE33AZALEAGATE_BUG_CATCHER
 
 Route33AzaleaGateOfficerText:
-	text_asm
-	ld hl, .Text
-	call PrintText
-	jp TextScriptEnd
-.Text:
-	text "Welcome to"
-	line "AZALEA TOWN!"
-	para "SLOWPOKE WELL"
-	line "is just ahead."
-	prompt
+	text_far _Route33AzaleaGateOfficerText
+	text_end
 
 Route33AzaleaGateBugCatcherText:
-	text_asm
-	ld hl, .Text
-	call PrintText
-	jp TextScriptEnd
-.Text:
-	text "I caught a"
-	line "CATERPIE here!"
-	para "It's my best"
-	line "friend now!"
-	prompt
+	text_far _Route33AzaleaGateBugCatcherText
+	text_end

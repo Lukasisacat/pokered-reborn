@@ -25,13 +25,17 @@ VBlank::
 	call RedrawRowOrColumn
 	call VBlankCopy
 	call VBlankCopyDouble
-	call UpdateMovingBgTiles
 	call hDMARoutine
-	call UpdatePalsIfCGB
+
+	; The palette upload must run before scanline $97, so keep it before
+	; the slower sprite preparation below.
+	farcall GbcVBlankHook
+
 	ld a, BANK(PrepareOAMData)
 	ldh [hLoadedROMBank], a
 	ld [rROMB], a
 	call PrepareOAMData
+	farcall ColorNonOverworldSprites
 
 	; VBlank-sensitive operations end.
 
@@ -52,26 +56,26 @@ VBlank::
 
 .skipDec
 	call UpdateSound
-;	call FadeOutAudio
+;\tcall FadeOutAudio
 
-;	ld a, [wAudioROMBank] ; music ROM bank
-;	ldh [hLoadedROMBank], a
-;	ld [rROMB], a
+;\tld a, [wAudioROMBank] ; music ROM bank
+;\tldh [hLoadedROMBank], a
+;\tld [rROMB], a
 
-;	cp BANK(Audio1_UpdateMusic)
-;	jr nz, .checkForAudio2
+;\tcp BANK(Audio1_UpdateMusic)
+;\tjr nz, .checkForAudio2
 ;.audio1
-;	call Audio1_UpdateMusic
-;	jr .afterMusic
+;\tcall Audio1_UpdateMusic
+;\tjr .afterMusic
 ;.checkForAudio2
-;	cp BANK(Audio2_UpdateMusic)
-;	jr nz, .audio3
+;\tcp BANK(Audio2_UpdateMusic)
+;\tjr nz, .audio3
 ;.audio2
-;	call Music_DoLowHealthAlarm
-;	call Audio2_UpdateMusic
-;	jr .afterMusic
+;\tcall Music_DoLowHealthAlarm
+;\tcall Audio2_UpdateMusic
+;\tjr .afterMusic
 ;.audio3
-;	call Audio3_UpdateMusic
+;\tcall Audio3_UpdateMusic
 ;.afterMusic
 
 	farcall TrackPlayTime ; keep track of time played
@@ -88,7 +92,7 @@ VBlank::
 	pop de
 	pop bc
 	pop af
-	reti
+	ret
 
 
 

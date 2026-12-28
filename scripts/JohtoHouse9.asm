@@ -6,5 +6,5 @@ JohtoHouse9_TextPointers:
 	dw_const JohtoHouse9DaughterText, TEXT_JOHTOHOUSE9_DAUGHTER
 
 JohtoHouse9DaughterText:
-	text_far _JohtoHouse9MomText
+	text_far _JohtoHouse9DaughterText
 	text_end

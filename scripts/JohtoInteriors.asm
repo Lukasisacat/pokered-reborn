@@ -56,11 +56,11 @@ JohtoHouse2MomText:
 	text_end
 
 JohtoHouse2MrPokemonText:
-	text_far _JohtoHouse2MomText
+	text_far _JohtoHouse2MrPokemonText
 	text_end
 
 JohtoHouse2OakText:
-	text_far _JohtoHouse2MomText
+	text_far _JohtoHouse2OakText
 	text_end
 
 
@@ -77,25 +77,25 @@ JohtoSchool_TextPointers:
 	dw_const JohtoSchoolNotebookText,   TEXT_JOHTOSCHOOL_NOTEBOOK
 
 JohtoSchoolEarlText:
-	text_far _JohtoSchoolStudentText
+	text_far _JohtoSchoolEarlText
 	text_end
 
 JohtoSchoolYoungster1Text:
-	text_far _JohtoSchoolStudentText
+	text_far _JohtoSchoolYoungster1Text
 	text_end
 
 JohtoSchoolGameboyKid1Text:
-	text_far _JohtoSchoolStudentText
+	text_far _JohtoSchoolGameboyKid1Text
 	text_end
 
 JohtoSchoolGameboyKid2Text:
-	text_far _JohtoSchoolStudentText
+	text_far _JohtoSchoolGameboyKid2Text
 	text_end
 
 JohtoSchoolYoungster2Text:
-	text_far _JohtoSchoolStudentText
+	text_far _JohtoSchoolYoungster2Text
 	text_end
 
 JohtoSchoolNotebookText:
-	text_far _JohtoSchoolStudentText
+	text_far _JohtoSchoolNotebookText
 	text_end

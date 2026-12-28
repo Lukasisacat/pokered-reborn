@@ -19,17 +19,17 @@ GoldenrodRadioTower1FGirlText:
 	text_end
 
 GoldenrodRadioTower1FYoungsterText:
-	text_far _GoldenrodRadioTower1FReceptionistText
+	text_far _GoldenrodRadioTower1FYoungsterText
 	text_end
 
 GoldenrodRadioTower1FRocketText:
-	text_far _GoldenrodRadioTower1FReceptionistText
+	text_far _GoldenrodRadioTower1FRocketText
 	text_end
 
 GoldenrodRadioTower1FGentlemanText:
-	text_far _GoldenrodRadioTower1FReceptionistText
+	text_far _GoldenrodRadioTower1FGentlemanText
 	text_end
 
 GoldenrodRadioTower1FCooltrainerFText:
-	text_far _GoldenrodRadioTower1FReceptionistText
+	text_far _GoldenrodRadioTower1FCooltrainerFText
 	text_end

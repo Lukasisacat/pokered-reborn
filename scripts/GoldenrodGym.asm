@@ -15,19 +15,19 @@ GoldenrodGymWhitneyText:
 	text_end
 
 GoldenrodGymLass1Text:
-	text_far _GoldenrodGymWhitneyText
+	text_far _GoldenrodGymLass1Text
 	text_end
 
 GoldenrodGymLass2Text:
-	text_far _GoldenrodGymWhitneyText
+	text_far _GoldenrodGymLass2Text
 	text_end
 
 GoldenrodGymBeauty1Text:
-	text_far _GoldenrodGymWhitneyText
+	text_far _GoldenrodGymBeauty1Text
 	text_end
 
 GoldenrodGymBeauty2Text:
-	text_far _GoldenrodGymWhitneyText
+	text_far _GoldenrodGymBeauty2Text
 	text_end
 
 GoldenrodGymGuideText:

@@ -19,17 +19,17 @@ SproutTower1FMonkText:
 	text_end
 
 SproutTower1FGrannyText:
-	text_far _SproutTower1FElderText
+	text_far _SproutTower1FGrannyText
 	text_end
 
 SproutTower1FTeacherText:
-	text_far _SproutTower1FElderText
+	text_far _SproutTower1FTeacherText
 	text_end
 
 SproutTower1FSageText:
-	text_far _SproutTower1FElderText
+	text_far _SproutTower1FSageText
 	text_end
 
 SproutTower1FItemText:
-	text_far _SproutTower1FElderText
+	text_far _SproutTower1FItemText
 	text_end

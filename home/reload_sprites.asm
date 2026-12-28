@@ -15,5 +15,6 @@ ReloadMapSpriteTilePatterns::
 	pop af
 	ld [hl], a
 	call LoadPlayerSpriteGraphics
-	call LoadFontTilePatterns
+	and a
+	call nz, LoadFontTilePatterns
 	jp UpdateSprites

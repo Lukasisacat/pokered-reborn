@@ -1,65 +1,64 @@
-; rst vectors (unused)
+; Unused reset vectors hold the interrupt wrapper.
 
-SECTION "rst0", ROM0[$0000]
-	rst $38
+SECTION "InterruptWrapper", ROM0[$0000]
 
-	ds $08 - @, 0 ; unused
+; Called by the hardware interrupt vectors. Save the interrupted WRAM and ROM
+; bank, run the handler with WRAM bank 1 selected, then restore both banks.
+InterruptWrapper:
+	push af
+	push bc
+	push de
+	ldh a, [rWBK]
+	ld b, a
+	ldh a, [hLoadedROMBank]
+	ld c, a
+	xor a
+	ldh [rWBK], a
+	ld de, .ret
+	push de
+	jp hl
+.ret
+	ld a, b
+	ldh [rWBK], a
+	ld a, c
+	ldh [hLoadedROMBank], a
+	ld [rROMB], a
+	pop de
+	pop bc
+	pop af
+	pop hl
+	reti
 
-SECTION "rst8", ROM0[$0008]
-	rst $38
-
-	ds $10 - @, 0 ; unused
-
-SECTION "rst10", ROM0[$0010]
-	rst $38
-
-	ds $18 - @, 0 ; unused
-
-SECTION "rst18", ROM0[$0018]
-	rst $38
-
-	ds $20 - @, 0 ; unused
-
-SECTION "rst20", ROM0[$0020]
-	rst $38
-
-	ds $28 - @, 0 ; unused
-
-SECTION "rst28", ROM0[$0028]
-	rst $38
-
-	ds $30 - @, 0 ; unused
-
-SECTION "rst30", ROM0[$0030]
-	rst $38
-
-	ds $38 - @, 0 ; unused
-
-SECTION "rst38", ROM0[$0038]
-	rst $38
-
-	ds $40 - @, 0 ; unused
+	ds $40 - @, 0 ; pad to the first hardware interrupt vector
 
 
 ; Game Boy hardware interrupts
 
 SECTION "vblank", ROM0[$0040]
-	jp VBlank
+	push hl
+	ld hl, VBlank
+	jp InterruptWrapper
 
 	ds $48 - @, 0 ; unused
 
 SECTION "lcd", ROM0[$0048]
-	rst $38
+	push hl
+	ld hl, _GbcPrepareVBlank
+	jp InterruptWrapper
 
 	ds $50 - @, 0 ; unused
 
 SECTION "timer", ROM0[$0050]
-	jp Timer
+	push hl
+	ld hl, Timer
+	jp InterruptWrapper
 
 	ds $58 - @, 0 ; unused
 
 SECTION "serial", ROM0[$0058]
-	jp Serial
+	push hl
+	ld hl, Serial
+	jp InterruptWrapper
 
 	ds $60 - @, 0 ; unused
 
@@ -81,4 +80,3 @@ Start::
 	ds $0150 - @
 
 ENDSECTION
-

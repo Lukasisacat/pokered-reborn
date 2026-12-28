@@ -1,10 +1,7 @@
 _Start::
-	cp BOOTUP_A_CGB
-	jr z, .cgb
-	xor a
-	jr .ok
-.cgb
-	ld a, TRUE
-.ok
-	ld [wOnCGB], a
-	jp Init
+	di
+	ld sp, wStack
+	ldh [hInitialA], a
+	ld a, BANK(BootInit)
+	ld [rROMB], a
+	jp BootInit

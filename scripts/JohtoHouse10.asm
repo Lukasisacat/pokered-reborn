@@ -6,5 +6,5 @@ JohtoHouse10_TextPointers:
 	dw_const JohtoHouse10GrampsText, TEXT_JOHTOHOUSE10_GRAMPS
 
 JohtoHouse10GrampsText:
-	text_far _JohtoHouse10NeighborText
+	text_far _JohtoHouse10GrampsText
 	text_end

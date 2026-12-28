@@ -22,7 +22,7 @@ Route27_TextPointers:
 	dw_const Route27SignText,         TEXT_ROUTE27_SIGN
 
 Route27TrainerHeaders:
-	def_trainers 0
+	def_trainers 1
 Route27TrainerHeader0:
 	trainer EVENT_BEAT_ROUTE_27_TRAINER_0, 3, Route27CooltrainerMBattleText, Route27EndBattleText, Route27CooltrainerMAfterBattleText
 Route27TrainerHeader1:

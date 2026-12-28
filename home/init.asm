@@ -44,12 +44,18 @@ Init::
 	or c
 	jr nz, .loop
 
+	ld a, BANK(ClearGbcMemory)
+	ldh [hLoadedROMBank], a
+	ld [rROMB], a
+	call ClearGbcMemory
+
 	ldh a, [hCGB]
 	ld [wOnCGB], a
 	call ClearVram
 	call LoadFontTilePatterns
 	call LoadTextBoxTilePatterns
 
+	xor a ; FillMemory fills HRAM with A, so clear HRAM with 0
 	ld hl, STARTOF(HRAM)
 	ld bc, SIZEOF(HRAM)
 	call FillMemory
@@ -110,7 +116,6 @@ Init::
 
 	call DisableLCD
 	call ClearVram
-	farcall InitCGBPals
 	call GBPalNormal
 	call ClearSprites
 	ld a, LCDC_DEFAULT

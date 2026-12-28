@@ -6,6 +6,8 @@ DrawPartyMenu_::
 	farcall LoadMonPartySpriteGfxWithLCDDisabled ; load pokemon icon graphics
 
 RedrawPartyMenu_::
+	xor a
+	ldh [hAutoBGTransferEnabled], a
 	ld a, [wPartyMenuTypeOrMessageID]
 	cp SWAP_MONS_PARTY_MENU
 	jp z, .printMessage
@@ -169,6 +171,8 @@ RedrawPartyMenu_::
 .notAbleToEvolveText
 	db "NOT ABLE@"
 .afterDrawingMonEntries
+	ld a, 1
+	ldh [hAutoBGTransferEnabled], a
 	ld b, SET_PAL_PARTY_MENU
 	call RunPaletteCommand
 .printMessage

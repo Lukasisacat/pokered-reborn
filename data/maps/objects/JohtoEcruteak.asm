@@ -106,7 +106,7 @@ TinTower1F_Object:
 	def_bg_events
 
 	def_object_events
-	object_event 10,  4, SPRITE_GRAMPS, STAY, DOWN, TEXT_TINTOWER1F_SAGE
+	object_event 11,  3, SPRITE_GRAMPS, STAY, DOWN, TEXT_TINTOWER1F_SAGE
 
 	def_warps_to TIN_TOWER_1F
 

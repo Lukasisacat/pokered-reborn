@@ -18,4 +18,4 @@ WaitVBlankDuration::
 
 ; Timer interrupt vector handler.
 Timer::
-        reti
+        ret

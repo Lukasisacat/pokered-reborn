@@ -12,11 +12,11 @@ SproutTower2FSageText:
 	text_end
 
 SproutTower2FSage2Text:
-	text_far _SproutTower2FSageText
+	text_far _SproutTower2FSage2Text
 	text_end
 
 SproutTower2FItemText:
-	text_far _SproutTower2FSageText
+	text_far _SproutTower2FItemText
 	text_end
 
 
@@ -38,27 +38,27 @@ SproutTower3FElderText:
 	text_end
 
 SproutTower3FSage1Text:
-	text_far _SproutTower3FElderText
+	text_far _SproutTower3FSage1Text
 	text_end
 
 SproutTower3FSage2Text:
-	text_far _SproutTower3FElderText
+	text_far _SproutTower3FSage2Text
 	text_end
 
 SproutTower3FSage3Text:
-	text_far _SproutTower3FElderText
+	text_far _SproutTower3FSage3Text
 	text_end
 
 SproutTower3FItem1Text:
-	text_far _SproutTower3FElderText
+	text_far _SproutTower3FItem1Text
 	text_end
 
 SproutTower3FItem2Text:
-	text_far _SproutTower3FElderText
+	text_far _SproutTower3FItem2Text
 	text_end
 
 SproutTower3FRivalText:
-	text_far _SproutTower3FElderText
+	text_far _SproutTower3FRivalText
 	text_end
 
 
@@ -80,27 +80,27 @@ SlowpokeWellB1FRocketText:
 	text_end
 
 SlowpokeWellB1FRocket2Text:
-	text_far _SlowpokeWellB1FRocketText
+	text_far _SlowpokeWellB1FRocket2Text
 	text_end
 
 SlowpokeWellB1FRocket3Text:
-	text_far _SlowpokeWellB1FRocketText
+	text_far _SlowpokeWellB1FRocket3Text
 	text_end
 
 SlowpokeWellB1FRocket4Text:
-	text_far _SlowpokeWellB1FRocketText
+	text_far _SlowpokeWellB1FRocket4Text
 	text_end
 
 SlowpokeWellB1FKurtText:
-	text_far _SlowpokeWellB1FRocketText
+	text_far _SlowpokeWellB1FKurtText
 	text_end
 
 SlowpokeWellB1FBoulderText:
-	text_far _SlowpokeWellB1FRocketText
+	text_far _SlowpokeWellB1FBoulderText
 	text_end
 
 SlowpokeWellB1FItemText:
-	text_far _SlowpokeWellB1FRocketText
+	text_far _SlowpokeWellB1FItemText
 	text_end
 
 
@@ -120,19 +120,19 @@ GoldenrodDeptStore2FClerkText:
 	text_end
 
 GoldenrodDeptStore2FClerk2Text:
-	text_far _GoldenrodDeptStore2FClerkText
+	text_far _GoldenrodDeptStore2FClerk2Text
 	text_end
 
 GoldenrodDeptStore2FYoungsterText:
-	text_far _GoldenrodDeptStore2FClerkText
+	text_far _GoldenrodDeptStore2FYoungsterText
 	text_end
 
 GoldenrodDeptStore2FCooltrainerFText:
-	text_far _GoldenrodDeptStore2FClerkText
+	text_far _GoldenrodDeptStore2FCooltrainerFText
 	text_end
 
 GoldenrodDeptStore2FGentlemanText:
-	text_far _GoldenrodDeptStore2FClerkText
+	text_far _GoldenrodDeptStore2FGentlemanText
 	text_end
 
 
@@ -146,15 +146,15 @@ GoldenrodDeptStore3F_TextPointers:
 	dw_const GoldenrodDeptStore3FRockerText,    TEXT_GOLDENRODDEPTSTORE3F_ROCKER
 
 GoldenrodDeptStore3FClerkText:
-	text_far _GoldenrodDeptStore3FGirlText
+	text_far _GoldenrodDeptStore3FClerkText
 	text_end
 
 GoldenrodDeptStore3FSuperNerdText:
-	text_far _GoldenrodDeptStore3FGirlText
+	text_far _GoldenrodDeptStore3FSuperNerdText
 	text_end
 
 GoldenrodDeptStore3FRockerText:
-	text_far _GoldenrodDeptStore3FGirlText
+	text_far _GoldenrodDeptStore3FRockerText
 	text_end
 
 
@@ -178,35 +178,35 @@ GoldenrodRadioTower2FProducerText:
 	text_end
 
 GoldenrodRadioTower2FTeacherText:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FTeacherText
 	text_end
 
 GoldenrodRadioTower2FRocket1Text:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FRocket1Text
 	text_end
 
 GoldenrodRadioTower2FRocket2Text:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FRocket2Text
 	text_end
 
 GoldenrodRadioTower2FRocket3Text:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FRocket3Text
 	text_end
 
 GoldenrodRadioTower2FRocketGirlText:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FRocketGirlText
 	text_end
 
 GoldenrodRadioTower2FBlackBelt1Text:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FBlackBelt1Text
 	text_end
 
 GoldenrodRadioTower2FBlackBelt2Text:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FBlackBelt2Text
 	text_end
 
 GoldenrodRadioTower2FJigglypuffText:
-	text_far _GoldenrodRadioTower2FProducerText
+	text_far _GoldenrodRadioTower2FJigglypuffText
 	text_end
 
 

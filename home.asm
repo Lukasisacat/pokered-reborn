@@ -4,6 +4,11 @@ NULL::
 INCLUDE "home/header.asm"
 
 
+SECTION "Boot", ROMX
+
+INCLUDE "home/boot.asm"
+
+
 SECTION "High Home", ROM0
 
 INCLUDE "home/lcd.asm"

@@ -12,7 +12,7 @@ GoldenrodRadioTower1F_Object:
 	def_warp_events
 	warp_event  2,  7, LAST_MAP, 6
 	warp_event  3,  7, LAST_MAP, 6
-	warp_event 15,  0, GOLDENROD_RADIO_TOWER_2F, 2
+	warp_event 15,  0, GOLDENROD_RADIO_TOWER_2F, 1
 
 	def_bg_events
 

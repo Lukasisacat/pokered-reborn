@@ -18,63 +18,35 @@ Delay3::
 	jp DelayFrames
 
 GBPalNormal::
-; Reset BGP and OBP0. CGB palette reset is handled in bank 1C.
-	farjp PalNormal
+; Reset BGP and OBP0.
+	ld a, %11100100 ; 3210
+	ldh [rBGP], a
+;	ld a, %11010000
+	ld a, %11100100	; HAX
+	ldh [rOBP0], a
+	ret
 
 GBPalWhiteOut::
-; White out all palettes. CGB palette reset is handled in bank 1C.
-	farjp PalWhiteOut
+; White out all palettes.
+	xor a
+	ldh [rBGP], a
+	ldh [rOBP0], a
+	ldh [rOBP1], a
+	ret
 
 RunDefaultPaletteCommand::
 	ld b, SET_PAL_DEFAULT
 RunPaletteCommand::
-	ld hl, wOnCGB
-	ld a, [hli]
-	or [hl]
+	ld a, [wOnSGB]
+	and a
 	ret z
 	predef_jump _RunPaletteCommand
-
-; Gold-style CGB palette update queue.
-; These routines live in Home so VBlank can call them directly.
-UpdatePalsIfCGB::
-	ldh a, [hCGB]
-	and a
-	ret z
-UpdateCGBPals::
-	ldh a, [hCGBPalUpdate]
-	and a
-	ret z
-	ld a, 2
-	ldh [rSVBK], a
-	ld hl, wBGPals2
-	ld a, $80
-	ldh [rBGPI], a
-	ld c, 8 * PAL_SIZE
-.bgLoop
-	ld a, [hli]
-	ldh [rBGPD], a
-	dec c
-	jr nz, .bgLoop
-	ld a, $80
-	ldh [rOBPI], a
-	ld c, 8 * PAL_SIZE
-.objLoop
-	ld a, [hli]
-	ldh [rOBPD], a
-	dec c
-	jr nz, .objLoop
-	xor a
-	ldh [hCGBPalUpdate], a
-	ld a, 1
-	ldh [rSVBK], a
-	scf
-	ret
 
 GetHealthBarColor::
 ; Return at hl the palette of
 ; an HP bar e pixels long.
 	ld a, e
-	cp 27
+	cp 24 ; HAX: changed to match crystal (yellow should mean <1/2 health)
 	ld d, 0 ; green
 	jr nc, .gotColor
 	cp 10

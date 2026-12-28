@@ -475,9 +475,16 @@ GoldMapEnvironmentTable:
 	db $07, $07, $04, $03, $03, $03, $03, $03, $02, $01, $03, $03, $03, $07, $07, $07
 	db $06, $03
 
+INCLUDE "data/maps/gbc_pal_maps.asm"
+
 GoldTilesetPaletteMapTable:
-	dw GoldPalMap_kanto, GoldPalMap_players_house, GoldPalMap_mart, GoldPalMap_forest, GoldPalMap_players_room, GoldPalMap_elite_four_room, GoldPalMap_pokecenter, GoldPalMap_elite_four_room
-	dw GoldPalMap_house, GoldPalMap_gate, GoldPalMap_museum, GoldPalMap_underground, GoldPalMap_gate, GoldPalMap_port, GoldPalMap_port, GoldPalMap_tower
-	dw GoldPalMap_house, GoldPalMap_cave, GoldPalMap_game_corner, GoldPalMap_mansion, GoldPalMap_lab, GoldPalMap_game_corner, GoldPalMap_facility, GoldPalMap_champions_room
+; Kanto tilesets use the per-tile color maps from pokered-gbc.
+	dw GoldPalMap_gbc_overworld, GoldPalMap_gbc_reds_house, GoldPalMap_gbc_pokecenter, GoldPalMap_gbc_forest
+	dw GoldPalMap_gbc_reds_house, GoldPalMap_gbc_gym, GoldPalMap_gbc_pokecenter, GoldPalMap_gbc_gym
+	dw GoldPalMap_gbc_house, GoldPalMap_gbc_gate, GoldPalMap_gbc_gate, GoldPalMap_gbc_underground
+	dw GoldPalMap_gbc_gate, GoldPalMap_gbc_ship, GoldPalMap_gbc_ship_port, GoldPalMap_gbc_cemetery
+	dw GoldPalMap_gbc_interior, GoldPalMap_gbc_cavern, GoldPalMap_gbc_lobby, GoldPalMap_gbc_mansion
+	dw GoldPalMap_gbc_lab, GoldPalMap_gbc_club, GoldPalMap_gbc_facility, GoldPalMap_gbc_plateau
+; Johto tilesets keep the existing Gold palette maps.
 	dw GoldPalMap_radio_tower, GoldPalMap_johto, GoldPalMap_johto_modern, GoldPalMap_players_room, GoldPalMap_house, GoldPalMap_players_house, GoldPalMap_lab, GoldPalMap_mart
 	dw GoldPalMap_pokecenter, GoldPalMap_tower, GoldPalMap_elite_four_room, GoldPalMap_cave, GoldPalMap_radio_tower, GoldPalMap_facility, GoldPalMap_traditional_house, GoldPalMap_gate

@@ -825,12 +825,11 @@ StartMenu_OpenPokegear::
 	ret
 
 CloseStartMenu::
-; Hide the menu window and restore the overworld view.
-	ld a, $90
-	ldh [hWY], a
-	call DelayFrame
-	call LoadCurrentMapView
-	call RunDefaultPaletteCommand
+; Restore the overworld view through the normal text-display close path.
+; This clears wFontLoaded and reloads map sprites, tiles, and attributes.
+	call Joypad
+	ldh a, [hJoyPressed]
+	bit B_PAD_A, a
+	jr nz, CloseStartMenu
 	call LoadTextBoxTilePatterns
-	call UpdateSprites
-	jp OverworldLoop
+	jp CloseTextDisplay
