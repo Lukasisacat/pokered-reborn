@@ -1,111 +1,126 @@
 ; Johto dialogue. This takes place before the Johto games.
+; All text follows STORY_BIBLE.md.
 
 _GoldHouseGoldText::
-	text "Hey! You're the"
-	line "new TRAINER from"
-	cont "KANTO, right?"
-	para "PROF.ELM told me"
-	line "all about you!"
-	para "JOHTO has POKéMON"
-	line "you've never seen!"
-	para "Go see ELM in his"
-	line "LAB first!"
+	text "You're RED, the"
+	line "quiet kid from"
+	cont "KANTO?"
+	para "You crossed over"
+	line "when the pulse"
+	cont "hit ILEX SHRINE."
+	para "PROF.ELM's lab is"
+	line "in NEW BARK TOWN."
+	para "The roads changed"
+	line "overnight. Watch"
+	cont "the tall grass."
 	done
 
 _NewBarkTownGirlText::
-	text "I'm waiting for a"
-	line "PIDGEY to land on"
-	cont "my head. Any"
-	cont "second now!"
+	text "The road to"
+	line "CHERRYGROVE bent"
+	cont "last night."
+	para "It used to go"
+	line "straight south."
 	done
 
 _NewBarkTownFisherText::
-	text "Can MAGIKARP swim"
-	line "backwards? I'm"
-	cont "still checking!"
+	text "The water tastes"
+	line "wrong today."
+	para "Something near"
+	line "ILEX is shaking"
+	cont "the whole region."
 	done
 
 _NewBarkTownYoungsterText::
-	text "A RATTATA stole my"
-	line "lunch! It was too"
-	cont "fast to catch!"
+	text "I saw a HOOTHOOT"
+	line "at noon."
+	para "It never comes"
+	line "out in daylight."
 	done
 
 _NewBarkTownCooltrainerMText::
-	text "PROF.ELM studies"
-	line "the POKéMON in"
-	cont "the tall grass."
+	text "PROF.ELM says his"
+	line "radio keeps"
+	cont "picking up a"
+	cont "signal from ILEX."
 	done
 
 _NewBarkTownSignText::
 	text "NEW BARK TOWN"
-	line "A fresh start!"
+	line "Where the shift"
+	cont "was first felt."
 	done
 
 _NewBarkTownLabSignText::
 	text "POKéMON LAB"
-	line "Keep out! We're"
-	cont "doing research!"
+	line "Distortion wave"
+	cont "readings inside."
 	done
 
 
 _CherrygroveCityGrampsText::
-	text "Nice town, huh?"
-	line "The sea air keeps"
-	cont "these old bones"
-	cont "young!"
+	text "I walked ROUTE 29"
+	line "for years."
+	para "Today the path"
+	line "ended in a field"
+	cont "I never saw."
 	done
 
 _CherrygroveCityGirlText::
-	text "My BELLSPROUT"
-	line "only eats food"
-	cont "cut into pieces!"
+	text "My BELLSPROUT is"
+	line "scared."
+	para "It keeps pointing"
+	line "south toward ILEX."
 	done
 
 _CherrygroveCityMiddleAgedManText::
-	text "ROUTE 31 is past"
+	text "ROUTE 31 leads to"
 	line "VIOLET CITY."
-	para "Watch for wild"
-	line "RATTATA!"
+	para "But check the"
+	line "map before you"
+	cont "walk north."
 	done
 
 _CherrygroveCityFisherText::
-	text "A MAGIKARP once"
-	line "splashed me right"
-	cont "in the eye!"
+	text "The tide came in"
+	line "from the wrong"
+	cont "side this morning."
+	para "Even the water"
+	line "is lost."
 	done
 
 _CherrygroveCitySignText::
 	text "CHERRYGROVE CITY"
-	line "The smell of the"
-	cont "sea is sweet!"
+	line "Roads change."
+	cont "Stay alert."
 	done
 
 _CherrygroveCityMartSignText::
 	text "POKéMON MART"
-	line "Items for happy"
-	cont "TRAINERs!"
+	line "Stock up before"
+	cont "the next bend."
 	done
 
 _CherrygroveCityPokecenterSignText::
 	text "POKéMON CENTER"
-	line "We heal tired"
-	cont "POKéMON!"
+	line "Heal your team"
+	cont "while you can."
 	done
 
 
 _Route29CooltrainerMText::
-	text "I've chased this"
-	line "PIDGEY all day."
-	para "It keeps flying"
-	line "into the trees!"
+	text "I chased a PIDGEY"
+	line "up this path."
+	para "The path led"
+	line "back to where I"
+	cont "started."
 	done
 
 _Route29YoungsterBattleText::
-	text "Hey! Nobody"
-	line "passes without a"
-	cont "battle! Them's"
-	cont "the rules!"
+	text "You're not from"
+	line "this road!"
+	para "Nobody passes"
+	line "without a battle."
 	done
 
 _Route29EndBattleText::
@@ -114,23 +129,25 @@ _Route29EndBattleText::
 	prompt
 
 _Route29YoungsterAfterBattleText::
-	text "You're tough!"
-	line "Got a PIKACHU"
-	cont "yet?"
+	text "The grass here"
+	line "moved west."
+	para "My RATTATA likes"
+	line "the new spots."
 	done
 
 _Route29GirlText::
 	text "A RATTATA stole"
-	line "my sandwich!"
-	para "If you see it,"
-	line "tell me!"
+	line "my sandwich."
+	para "It ran into a"
+	line "patch that was"
+	cont "not here before."
 	done
 
 _Route29FisherText::
 	text "I'm fishing for"
 	line "MAGIKARP."
-	para "So far I caught"
-	line "a boot!"
+	para "The pond moved"
+	line "ten steps north."
 	done
 
 _Route29JrTrainerMBattleText::
@@ -143,7 +160,9 @@ _Route29JrTrainerMBattleText::
 _Route29JrTrainerMAfterBattleText::
 	text "Whoa! You're"
 	line "better than me!"
-	para "I'll train more!"
+	para "I'll check the"
+	line "road before I"
+	cont "train more."
 	done
 
 _Route29SignText::
@@ -154,23 +173,24 @@ _Route29SignText::
 
 _Route29TipsSignText::
 	text "TRAINER TIPS"
-	line "Weak POKéMON"
-	cont "hide in the"
-	cont "tall grass!"
+	line "If the road"
+	cont "bends, trust"
+	cont "your map."
 	done
 
 
 _Route30Youngster1Text::
 	text "A TRAINER ran by"
-	line "just now!"
-	para "I think he saw a"
-	line "PIDGEY!"
+	line "just now."
+	para "He said TEAM"
+	line "ROCKET was seen"
+	cont "near ILEX."
 	done
 
 _Route30Youngster2BattleText::
-	text "I won't lose!"
-	line "My RATTATA is"
-	cont "hungry!"
+	text "My RATTATA is"
+	line "hungry and mean!"
+	para "Battle us!"
 	done
 
 _Route30EndBattleText::
@@ -179,16 +199,18 @@ _Route30EndBattleText::
 	prompt
 
 _Route30Youngster2AfterBattleText::
-	text "I'll feed my"
-	line "RATTATA and come"
-	cont "back for more!"
+	text "My RATTATA got"
+	line "full after that."
+	para "Now it wants a"
+	line "second fight."
 	done
 
 _Route30Youngster3Text::
 	text "VIOLET CITY is"
 	line "up this road."
-	para "My legs are sore"
-	line "already!"
+	para "If the trees"
+	line "repeat, you took"
+	cont "the wrong path."
 	done
 
 _Route30FisherBattleText::
@@ -199,9 +221,10 @@ _Route30FisherBattleText::
 
 _Route30FisherAfterBattleText::
 	text "My POLIWAG is"
-	line "worn out!"
-	para "Maybe we'll try"
-	line "the pond later."
+	line "worn out."
+	para "The stream here"
+	line "changed course"
+	cont "last night."
 	done
 
 _Route30SignText::
@@ -212,9 +235,10 @@ _Route30SignText::
 
 _Route30TipsSignText::
 	text "TRAINER TIPS"
-	line "Heal your team"
-	cont "at a POKéMON"
-	cont "CENTER!"
+	line "Heal at a"
+	cont "POKéMON CENTER"
+	cont "before a long"
+	cont "road."
 	done
 
 
@@ -222,13 +246,16 @@ _Route31FisherText::
 	text "I'm teaching my"
 	line "MAGIKARP WATER"
 	cont "GUN. No luck!"
+	para "It only splashes"
+	line "in circles."
 	done
 
 _Route31YoungsterText::
 	text "DARK CAVE is up"
 	line "there."
-	para "My FLASH is"
-	line "useless outside!"
+	para "The cave mouth"
+	line "glows faintly"
+	cont "since the shift."
 	done
 
 _Route31CooltrainerMBattleText::
@@ -245,8 +272,8 @@ _Route31EndBattleText::
 _Route31CooltrainerMAfterBattleText::
 	text "You've got some"
 	line "real talent!"
-	para "Maybe you'll win"
-	line "a BADGE!"
+	para "FALKNER in VIOLET"
+	line "will test you."
 	done
 
 _Route31GirlBattleText::
@@ -258,7 +285,9 @@ _Route31GirlBattleText::
 _Route31GirlAfterBattleText::
 	text "Hee hee!"
 	line "That was fun!"
-	para "Come back soon!"
+	para "The flowers here"
+	line "bloomed in the"
+	cont "wrong season."
 	done
 
 _Route31SignText::
@@ -279,43 +308,49 @@ _Route31DarkCaveSignText::
 _VioletCityFisherText::
 	text "That's SPROUT"
 	line "TOWER."
-	para "My GRANDPA says"
-	line "it's older than"
-	cont "this town!"
+	para "The sages say the"
+	line "tower hums at"
+	cont "night now."
 	done
 
 _VioletCityGirlText::
 	text "SPROUT TOWER is"
 	line "full of wild"
 	cont "POKéMON."
-	para "I hear BELLSPROUT"
-	line "live there!"
+	para "The sages blame"
+	line "the ILEX pulse."
 	done
 
 _VioletCityMiddleAgedManText::
 	text "FALKNER is the"
 	line "GYM LEADER here."
-	para "His bird POKéMON"
-	line "are really fast!"
+	para "His birds are"
+	line "fast. Bring"
+	cont "ROCK or ELECTRIC."
 	done
 
 _VioletCityGrampsText::
 	text "I've lived here"
 	line "all my life."
-	para "The tower hasn't"
-	line "changed a bit!"
+	para "Last night the"
+	line "road east ended"
+	cont "in a strange"
+	cont "forest."
 	done
 
 _VioletCityLittleBoyText::
 	text "When I grow up,"
 	line "I'll climb SPROUT"
 	cont "TOWER!"
+	para "A sage told me"
+	line "to wait until"
+	cont "the tower is calm."
 	done
 
 _VioletCitySignText::
 	text "VIOLET CITY"
-	line "A town with a"
-	cont "nostalgic scent!"
+	line "Sages watch the"
+	cont "roads here."
 	done
 
 _VioletCityGymSignText::
@@ -331,8 +366,8 @@ _VioletCityTowerSignText::
 	text "SPROUT TOWER"
 	line "A tall tower"
 	cont "built long ago."
-	para "POKéMON live"
-	line "inside!"
+	para "Sages train and"
+	line "listen inside."
 	done
 
 _VioletCitySchoolSignText::
@@ -360,6 +395,9 @@ _Route36YoungsterAfterBattleText::
 	text "Grr..."
 	line "I'll train and"
 	cont "beat you!"
+	para "But first I need"
+	line "to find the road"
+	cont "to VIOLET again."
 	done
 
 _Route36CooltrainerFBattleText::
@@ -373,20 +411,26 @@ _Route36CooltrainerFAfterBattleText::
 	text "Hmph!"
 	line "I need better"
 	cont "POKéMON!"
+	para "Maybe a HOUNDOUR"
+	line "near RUINS OF"
+	cont "ALPH would help."
 	done
 
 _Route36SuperNerdText::
 	text "The tall grass"
 	line "hides items."
 	para "I found a POTION"
-	line "yesterday!"
+	line "under a tree"
+	cont "that moved."
 	done
 
 _Route36HikerText::
 	text "I walk this road"
 	line "every day."
-	para "Rain or shine,"
-	line "I keep going!"
+	para "Now it loops"
+	line "around a rock"
+	cont "that was never"
+	cont "here."
 	done
 
 _Route36Tips1SignText::
@@ -404,17 +448,18 @@ _Route36SignText::
 
 _Route36Tips2SignText::
 	text "TRAINER TIPS"
-	line "Don't waste"
-	cont "POKé BALLs on"
-	cont "weak POKéMON!"
+	line "A calm POKéMON"
+	cont "is easier to"
+	cont "catch."
 	done
 
 _Route36RuinsSignText::
 	text "RUINS OF ALPH"
 	line "Old walls stand"
 	cont "nearby."
-	para "Nobody knows who"
-	line "built them!"
+	para "Sages say they"
+	line "resonate with"
+	cont "the ILEX pulse."
 	done
 
 
@@ -434,6 +479,8 @@ _Route32FisherAfterBattleText::
 	text "Water POKéMON"
 	line "are tough, but"
 	cont "you're tougher!"
+	para "The river is"
+	line "rising tonight."
 	done
 
 _Route32YoungsterBattleText::
@@ -446,23 +493,28 @@ _Route32YoungsterBattleText::
 _Route32YoungsterAfterBattleText::
 	text "Wow!"
 	line "You're strong!"
-	para "I'd better train"
-	line "some more!"
+	para "I heard ROCKET"
+	line "parts are hidden"
+	cont "in SLOWPOKE WELL."
 	done
 
 _Route32CooltrainerMText::
 	text "I'm resting my"
 	line "feet."
 	para "That tower looks"
-	line "tall from here!"
+	line "tall from here."
+	para "The road to"
+	line "AZALEA is shorter"
+	cont "than it was."
 	done
 
 _Route32GirlText::
 	text "Shh! Listen!"
 	line "You can hear"
 	cont "water nearby."
-	para "Maybe a cave is"
-	line "ahead."
+	para "Also a low hum."
+	line "That's the ILEX"
+	cont "equipment."
 	done
 
 _Route32SignText::
@@ -473,8 +525,9 @@ _Route32SignText::
 
 _Route32RuinsSignText::
 	text "RUINS OF ALPH"
-	line "A strange place"
-	cont "full of mystery!"
+	line "The walls glow"
+	cont "when the radio"
+	cont "signal breaks."
 	done
 
 _Route32UnionSignText::
@@ -505,8 +558,9 @@ _Route33EndBattleText::
 _Route33HikerAfterBattleText::
 	text "These hills"
 	line "wear me out."
-	para "You're a tough"
-	line "one, kid!"
+	para "The path to"
+	line "AZALEA cut through"
+	cont "a field overnight."
 	done
 
 _Route33YoungsterBattleText::
@@ -519,13 +573,17 @@ _Route33YoungsterAfterBattleText::
 	text "Aw, rats!"
 	line "I'll win next"
 	cont "time!"
+	para "BUGSY in AZALEA"
+	line "uses BUG POKéMON."
 	done
 
 _Route33CooltrainerFText::
 	text "The grass here"
-	line "smells fresh!"
-	para "Maybe I'll pick"
-	line "some flowers."
+	line "smells fresh."
+	para "But I saw TEAM"
+	line "ROCKET tracks"
+	cont "leading to the"
+	cont "SLOWPOKE WELL."
 	done
 
 _Route33SignText::
@@ -537,42 +595,51 @@ _Route33SignText::
 
 _AzaleaTownGrampsText::
 	text "AZALEA TOWN is"
-	line "quiet and calm."
-	para "We look after"
-	line "the SLOWPOKE."
+	line "quiet for now."
+	para "But ROCKET"
+	line "remnants came"
+	cont "through at dawn."
+	para "They carried"
+	line "radio cases to"
+	cont "the well."
 	done
 
 _AzaleaTownGirlText::
 	text "The well is full"
 	line "of SLOWPOKE."
-	para "Aren't they cute?"
+	para "A ROCKET grunt"
+	line "scared them."
 	done
 
 _AzaleaTownLittleBoyText::
 	text "I saw a SLOWPOKE"
 	line "yawn today."
-	para "Then I yawned"
-	line "too! Ha ha!"
+	para "Then a man in"
+	line "black shouted"
+	cont "about wiring."
+	para "The trail west"
+	line "now opens into"
+	cont "ILEX FOREST."
 	done
 
 _AzaleaTownFisherText::
 	text "We have a GYM"
 	line "and a MART."
-	para "What else does"
-	line "a town need?"
+	para "KURT lives by"
+	line "the well. Ask him"
+	cont "about the shrine."
 	done
 
 _AzaleaTownSignText::
 	text "AZALEA TOWN"
-	line "People and"
-	cont "POKéMON live"
-	cont "together!"
+	line "The well hides"
+	cont "ROCKET hardware."
 	done
 
 _AzaleaTownHouseSignText::
-	text "SLOWPOKE HOUSE"
-	line "Slow and steady"
-	cont "wins the race!"
+	text "KURT's HOUSE"
+	line "He studies old"
+	cont "shrine work."
 	done
 
 _AzaleaTownGymSignText::
@@ -587,8 +654,15 @@ _AzaleaTownGymSignText::
 _AzaleaTownWellSignText::
 	text "SLOWPOKE WELL"
 	line "Watch your step!"
-	para "It's a long way"
-	line "down!"
+	para "Rocket remnants"
+	line "went down there."
+	done
+
+_AzaleaTownIlexSignText::
+	text "ILEX FOREST"
+	line "Old trail west."
+	para "ROCKET cables run"
+	line "under the trees."
 	done
 
 
@@ -607,6 +681,9 @@ _Route34YoungsterAfterBattleText::
 	text "Man!"
 	line "You're pretty"
 	cont "tough!"
+	para "GOLDENROD's radio"
+	line "has been weird"
+	cont "all morning."
 	done
 
 _Route34GirlBattleText::
@@ -619,19 +696,25 @@ _Route34GirlAfterBattleText::
 	text "Okay, okay!"
 	line "You win this"
 	cont "time!"
+	para "The RADIO TOWER"
+	line "is full of"
+	cont "scrambled noise."
 	done
 
 _Route34GamblerText::
 	text "I feel lucky"
 	line "today!"
-	para "I'd bet on my"
-	line "POKéMON any day!"
+	para "ROCKET grunts"
+	line "came up from the"
+	cont "well with boxes."
 	done
 
 _Route34CooltrainerMText::
-	text "The city is far,"
-	line "but worth it."
-	para "Keep going!"
+	text "The road to"
+	line "GOLDENROD is"
+	cont "straight ahead."
+	para "If it bends,"
+	line "follow the lamps."
 	done
 
 _Route34SignText::
@@ -650,16 +733,18 @@ _Route34TipsSignText::
 _Route34DayCareSignText::
 	text "DAY-CARE"
 	line "We raise POKéMON"
-	cont "with loving care!"
+	cont "with care."
+	para "The yard moved"
+	line "east last night."
 	done
 
 
 _GoldenrodCityGirlText::
-	text "Welcome to"
-	line "GOLDENROD CITY!"
-	para "It's huge, huh?"
-	line "I bet you'll like"
-	cont "it!"
+	text "GOLDENROD CITY"
+	line "is full of noise."
+	para "The RADIO TOWER"
+	line "signal cuts out"
+	cont "every few steps."
 	done
 
 _GoldenrodCityMiddleAgedManText::
@@ -667,43 +752,50 @@ _GoldenrodCityMiddleAgedManText::
 	line "sends music and"
 	cont "news all over"
 	cont "JOHTO."
-	para "Listen closely!"
+	para "Now a low pulse"
+	line "rides under the"
+	cont "broadcast."
 	done
 
 _GoldenrodCityGrampsText::
 	text "The city changes,"
 	line "but the people"
 	cont "stay kind."
-	para "Ho ho ho!"
+	para "Still, lock your"
+	line "door tonight."
+	cont "ROCKET is here."
 	done
 
 _GoldenrodCityLittleGirlText::
 	text "I love the big"
 	line "department store!"
-	para "So many pretty"
-	line "things!"
+	para "The clerks say"
+	line "the shelves moved"
+	cont "by themselves."
 	done
 
 _GoldenrodCityLittleBoyText::
 	text "The train tracks"
 	line "are closed now."
-	para "Where does the"
-	line "train go?"
+	para "The magnet train"
+	line "stopped when the"
+	cont "pulse hit."
 	done
 
 _GoldenrodCityStationSignText::
 	text "GOLDENROD"
 	line "MAGNET TRAIN"
 	cont "STATION"
-	para "The train is not"
-	line "running today."
+	para "No trains run."
+	line "Tracks are bent."
 	done
 
 _GoldenrodCityRadioSignText::
 	text "RADIO TOWER"
-	line "Broadcasting to"
-	cont "all of JOHTO!"
-	para "Please tune in!"
+	line "Broadcasts to"
+	cont "all of JOHTO."
+	para "Signal drift is"
+	line "rising."
 	done
 
 _GoldenrodCityDeptSignText::
@@ -738,7 +830,9 @@ _Route27EndBattleText::
 _Route27CooltrainerMAfterBattleText::
 	text "You've got some"
 	line "real skill."
-	para "Keep training!"
+	para "The road east"
+	line "now ends in a"
+	cont "Nihon field."
 	done
 
 _Route27CooltrainerFBattleText::
@@ -751,6 +845,9 @@ _Route27CooltrainerFAfterBattleText::
 	text "Wow!"
 	line "You really"
 	cont "showed me up!"
+	para "I saw a ROCKET"
+	line "courier run east"
+	cont "with a coil."
 	done
 
 _Route27YoungsterText::
@@ -763,15 +860,16 @@ _Route27YoungsterText::
 _Route27SuperNerdText::
 	text "This road goes"
 	line "east to KANTO."
-	para "I study POKéMON"
-	line "from both sides!"
+	para "But the distance"
+	line "changed. My"
+	cont "radio is off."
 	done
 
 _Route27SignText::
 	text "TOHJO FALLS"
 	line "Watch your step!"
-	para "The path is"
-	line "rough ahead!"
+	para "The water flow"
+	line "is unstable."
 	done
 
 
@@ -792,7 +890,8 @@ _Route26CooltrainerMAfterBattleText::
 	text "This road is"
 	line "quiet."
 	para "A fine place to"
-	line "train!"
+	line "train. The path"
+	cont "keeps shifting."
 	done
 
 _Route26CooltrainerFBattleText::
@@ -806,483 +905,31 @@ _Route26CooltrainerFAfterBattleText::
 	text "Hmm..."
 	line "I need a better"
 	cont "strategy!"
+	para "The sages in"
+	line "ECRUTEAK know"
+	cont "how to calm it."
 	done
 
 _Route26YoungsterText::
 	text "Been to VIOLET"
 	line "CITY?"
-	para "That GYM LEADER"
-	line "is really tough!"
+	para "FALKNER is tough."
+	line "The sage tower"
+	cont "there is stranger."
 	done
 
 _Route26HikerText::
 	text "I walk all over"
 	line "JOHTO every day."
-	para "These old legs"
-	line "never quit!"
+	para "Today a rock I"
+	line "know was on the"
+	cont "wrong side."
 	done
 
 _Route26SignText::
 	text "ROUTE 26"
-	line "The POKéMON"
-	cont "LEAGUE is ahead!"
+	line "POKéMON LEAGUE"
+	cont "is ahead."
 	para "Good luck!"
 	done
 
-
-_JohtoHouse7ElmText::
-	text "Ah, you're the"
-	line "TRAINER from"
-	cont "KANTO!"
-	para "I'm PROF.ELM."
-	line "I study rare"
-	cont "POKéMON here."
-	para "Old reports say"
-	line "strange POKéMON"
-	cont "once lived here."
-	para "Now they seem to"
-	line "be appearing"
-	cont "again!"
-	para "Travel JOHTO and"
-	line "record them in"
-	cont "your POKéDEX!"
-	para "Start on ROUTE 29."
-	line "It's west of town!"
-	done
-
-_JohtoHouse9MomText::
-	text "PROF.ELM works"
-	line "so hard."
-	para "He says JOHTO's"
-	line "POKéMON are worth"
-	cont "the trip!"
-	done
-
-_JohtoHouse10NeighborText::
-	text "I saw a strange"
-	line "POKéMON near"
-	cont "VIOLET CITY!"
-	para "It looked like"
-	line "one from my"
-	cont "storybook!"
-	done
-
-_JohtoHouse11GirlText::
-	text "My grandma says"
-	line "the wind brings"
-	cont "new POKéMON."
-	para "Maybe you'll see"
-	line "one on ROUTE 30!"
-	done
-
-_JohtoHouse12GrampsText::
-	text "Long ago, JOHTO"
-	line "and KANTO were"
-	cont "one land."
-	para "Now a new age"
-	line "begins!"
-	done
-
-_JohtoHouse7AideText::
-	text "PROF.ELM is a"
-	line "famous POKéMON"
-	cont "researcher."
-	para "He taught me"
-	line "about eggs."
-	done
-
-_JohtoPokecenterNurseText::
-	text "Welcome to the"
-	line "POKéMON CENTER!"
-	para "We hope your"
-	line "POKéMON stay"
-	cont "strong and well."
-	done
-
-_JohtoPokecenterFisherText::
-	text "JOHTO's POKéMON"
-	line "CENTER is always"
-	cont "warm and bright."
-	done
-
-_JohtoHouse1MomText::
-	text "PROF.ELM needs a"
-	line "brave TRAINER."
-	para "That could be you!"
-	line "Go see him in his"
-	cont "LAB."
-	done
-
-_JohtoMartClerkText::
-	text "Welcome! We sell"
-	line "useful items."
-	para "Look around!"
-	done
-
-_JohtoMartYoungsterText::
-	text "JOHTO POKéMON are"
-	line "not like KANTO's."
-	para "I want to catch"
-	line "them all!"
-	done
-
-_JohtoHouse2MomText::
-	text "An aide of ELM"
-	line "found a strange"
-	cont "POKéMON."
-	para "He's very excited!"
-	done
-
-_JohtoSchoolStudentText::
-	text "This is a small"
-	line "school."
-	para "We learn about"
-	line "JOHTO POKéMON."
-	done
-
-_VioletGymFalknerText::
-	text "I'm FALKNER!"
-	line "The bird POKéMON"
-	cont "of JOHTO obey me!"
-	done
-
-_VioletGymGuideText::
-	text "FALKNER uses"
-	line "HOOTHOOT and"
-	cont "other bird"
-	cont "POKéMON."
-	done
-
-_AzaleaGymBugsyText::
-	text "I'm BUGSY!"
-	line "BUG POKéMON are"
-	cont "the best!"
-	para "Watch SPINARAK!"
-	done
-
-_AzaleaGymGuideText::
-	text "BUGSY trains"
-	line "JOHTO BUG"
-	cont "POKéMON like"
-	cont "SPINARAK."
-	done
-
-_GoldenrodGymWhitneyText::
-	text "Hi! I'm WHITNEY!"
-	line "My SNUBBULL is"
-	cont "so cute!"
-	done
-
-_GoldenrodGymGuideText::
-	text "WHITNEY is the"
-	line "GYM LEADER of"
-	cont "GOLDENROD."
-	done
-
-_SproutTower1FElderText::
-	text "Welcome to"
-	line "SPROUT TOWER."
-	para "JOHTO POKéMON"
-	line "train here."
-	done
-
-_SproutTower1FMonkText::
-	text "SUNKERN and"
-	line "SUNFLORA grow"
-	cont "near the tower."
-	done
-
-_GoldenrodDeptStore1FClerkText::
-	text "Welcome to the"
-	line "GOLDENROD DEPT."
-	cont "STORE!"
-	para "We sell JOHTO"
-	line "goods!"
-	done
-
-_GoldenrodDeptStore1FGirlText::
-	text "This store has"
-	line "many floors."
-	para "One day it will"
-	line "be huge!"
-	done
-
-_GoldenrodRadioTower1FReceptionistText::
-	text "Welcome to the"
-	line "RADIO TOWER!"
-	para "We broadcast all"
-	line "over JOHTO."
-	done
-
-_GoldenrodRadioTower1FGirlText::
-	text "I love the radio"
-	line "shows about JOHTO"
-	cont "POKéMON!"
-	done
-
-_SlowpokeWell1FElderText::
-	text "SLOWPOKE live"
-	line "deep in this well."
-	para "They are very"
-	line "calm."
-	done
-
-_SlowpokeWell1FManText::
-	text "The SLOWPOKE"
-	line "stopped the water"
-	cont "long ago."
-	done
-
-
-_SproutTower2FSageText::
-	text "Train here and"
-	line "your POKéMON will"
-	cont "grow strong."
-	done
-
-_SproutTower3FElderText::
-	text "From the top of"
-	line "SPROUT TOWER,"
-	cont "you see all of"
-	cont "VIOLET CITY."
-	done
-
-_SlowpokeWellB1FRocketText::
-	text "This well is our"
-	line "secret hideout"
-	cont "now!"
-	done
-
-_GoldenrodDeptStore2FClerkText::
-	text "Floor 2 has"
-	line "battle items for"
-	cont "TRAINERs."
-	done
-
-_GoldenrodDeptStore3FGirlText::
-	text "I came to buy a"
-	line "gift for my"
-	cont "POKéMON."
-	done
-
-_GoldenrodRadioTower2FProducerText::
-	text "Our radio shows"
-	line "reach every town"
-	cont "in JOHTO."
-	done
-
-_VioletPokecenterNurseText::
-	text "Welcome to the"
-	line "VIOLET CITY"
-	cont "POKéMON CENTER!"
-	done
-
-_VioletMartClerkText::
-	text "Welcome to"
-	line "VIOLET MART!"
-	para "We have many"
-	line "useful items."
-	done
-
-_Route37SignText::
-	text "ROUTE 37"
-	line "ECRUTEAK CITY"
-	cont "AHEAD"
-	done
-
-_Route37YoungsterBattleText::
-	text "Hey! Wanna see"
-	line "my POKéMON?"
-	done
-
-_Route37EndBattleText::
-	text "Oh, no!"
-	cont "I lost!"
-	done
-
-_Route37YoungsterAfterBattleText::
-	text "ECRUTEAK CITY is"
-	line "north of here."
-	done
-
-_Route37BugCatcherBattleText::
-	text "My POKéMON are"
-	line "full of energy!"
-	done
-
-_Route37BugCatcherAfterBattleText::
-	text "The old towers"
-	line "in ECRUTEAK are"
-	cont "very tall."
-	done
-
-_EcruteakCityGramps1Text::
-	text "ECRUTEAK CITY"
-	line "was once a"
-	cont "bustling town."
-	done
-
-_EcruteakCityGramps2Text::
-	text "Two towers stood"
-	line "here long ago."
-	done
-
-_EcruteakCityLassText::
-	text "The DANCE"
-	line "THEATER is"
-	cont "just ahead."
-	done
-
-_EcruteakCityFisherText::
-	text "TEAM ROCKET has"
-	line "been seen near"
-	cont "the towers."
-	done
-
-_EcruteakCityRocketThreatText::
-	text "TEAM ROCKET owns"
-	line "this town now!"
-	done
-
-_EcruteakCityRocketLeaveText::
-	text "What? The DANCE"
-	line "THEATER is safe?"
-	cont "I'm leaving!"
-	done
-
-_EcruteakCitySignText::
-	text "ECRUTEAK CITY"
-	line "A Legendary"
-	cont "Meeting Place"
-	done
-
-_EcruteakTinTowerSignText::
-	text "TIN TOWER"
-	line "A place of"
-	cont "legend."
-	done
-
-_EcruteakDanceTheaterSignText::
-	text "DANCE THEATER"
-	line "The Kimono"
-	cont "Girls dance."
-	done
-
-_EcruteakBurnedTowerSignText::
-	text "BURNED TOWER"
-	line "A ruined old"
-	cont "tower."
-	done
-
-_EcruteakPokecenterSignText::
-	text "POKéMON CENTER"
-	done
-
-_EcruteakMartSignText::
-	text "ECRUTEAK MART"
-	done
-
-_EcruteakPokecenterPokefanMText::
-	text "The nurse here"
-	line "heals your"
-	cont "POKéMON."
-	done
-
-_EcruteakPokecenterCooltrainerFText::
-	text "TEAM ROCKET"
-	line "tried to take"
-	cont "over the city."
-	done
-
-_EcruteakMartSuperNerdText::
-	text "This MART has"
-	line "what TRAINERs"
-	cont "need."
-	done
-
-_EcruteakMartGrannyText::
-	text "Take care on"
-	line "ROUTE 37."
-	done
-
-_DanceTheaterKimono1Text::
-	text "The Kimono Girls"
-	line "dance with"
-	cont "grace."
-	done
-
-_DanceTheaterKimono2Text::
-	text "TEAM ROCKET came"
-	line "to stop our"
-	cont "dance."
-	done
-
-_DanceTheaterKimono3Text::
-	text "Please help the"
-	line "elder!"
-	done
-
-_DanceTheaterRocket1BattleText::
-	text "TEAM ROCKET is"
-	line "taking over this"
-	cont "hall!"
-	done
-
-_DanceTheaterRocket1AfterBattleText::
-	text "How did you"
-	line "beat us?"
-	done
-
-_DanceTheaterRocket2BattleText::
-	text "No one stops"
-	line "TEAM ROCKET!"
-	done
-
-_DanceTheaterRocket2AfterBattleText::
-	text "We will be back!"
-	done
-
-_DanceTheaterEndBattleText::
-	text "TEAM ROCKET is"
-	line "blasting off"
-	cont "again!"
-	done
-
-_DanceTheaterGrannyNotYetText::
-	text "Please drive"
-	line "TEAM ROCKET out"
-	cont "of here."
-	done
-
-_DanceTheaterGrannyThanksText::
-	text "Thank you!"
-	line "You saved the"
-	cont "dance."
-	para "Please take this"
-	line "gift."
-	done
-
-_DanceTheaterGrannyReceivedText::
-	text "You got a"
-	line "RARE CANDY!"
-	done
-
-_DanceTheaterGrannyBagFullText::
-	text "Your bag is full!"
-	done
-
-_DanceTheaterGrannyAfterText::
-	text "The Kimono Girls"
-	line "can dance again."
-	done
-
-_TinTower1FSageText::
-	text "TIN TOWER reaches"
-	line "high into the"
-	cont "sky."
-	done
-
-_BurnedTower1FFisherText::
-	text "This tower burned"
-	line "down long ago."
-	done

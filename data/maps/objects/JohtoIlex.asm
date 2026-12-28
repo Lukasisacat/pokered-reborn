@@ -1,0 +1,57 @@
+	object_const_def
+	const_export ILEXFOREST_KEEPER
+	const_export ILEXFOREST_BUG_CATCHER
+	const_export ILEXFOREST_ROCKET
+	const_export ILEXFOREST_NIHON_GIRL
+	const_export ILEXFOREST_ITEM1
+	const_export ILEXFOREST_ITEM2
+	const_export ILEXFOREST_ITEM3
+	const_export ILEXFOREST_LOOKOUT
+
+IlexForest_Object:
+	db $3 ; border block
+
+	def_warp_events
+	warp_event 15, 47, AZALEA_TOWN, 9
+	warp_event  2,  0, ILEX_SHRINE, 1
+
+	def_bg_events
+	bg_event 24, 40, TEXT_ILEXFOREST_SIGN1
+	bg_event 16, 32, TEXT_ILEXFOREST_SIGN2
+	bg_event  4, 24, TEXT_ILEXFOREST_SIGN3
+	bg_event  2,  1, TEXT_ILEXFOREST_SIGN4
+
+	def_object_events
+	object_event 16, 43, SPRITE_GRAMPS, STAY, DOWN, TEXT_ILEXFOREST_KEEPER
+	object_event 27, 40, SPRITE_YOUNGSTER, STAY, LEFT, TEXT_ILEXFOREST_BUG_CATCHER
+	object_event 30, 33, SPRITE_ROCKET, STAY, LEFT, TEXT_ILEXFOREST_ROCKET, OPP_ROCKET, 19
+	object_event  2, 18, SPRITE_COOLTRAINER_F, STAY, RIGHT, TEXT_ILEXFOREST_NIHON_GIRL
+	object_event 25, 11, SPRITE_POKE_BALL, STAY, NONE, TEXT_ILEXFOREST_ITEM1, ANTIDOTE
+	object_event 12, 29, SPRITE_POKE_BALL, STAY, NONE, TEXT_ILEXFOREST_ITEM2, POTION
+	object_event  1, 31, SPRITE_POKE_BALL, STAY, NONE, TEXT_ILEXFOREST_ITEM3, PARLYZ_HEAL
+	object_event 30, 19, SPRITE_ROCKET, STAY, LEFT, TEXT_ILEXFOREST_LOOKOUT
+
+	def_warps_to ILEX_FOREST
+
+
+	object_const_def
+	const_export ILEXSHRINE_SAGE
+	const_export ILEXSHRINE_EXECUTIVE
+	const_export ILEXSHRINE_TERMINAL
+	const_export ILEXSHRINE_TECH
+
+IlexShrine_Object:
+	db $00 ; border block
+
+	def_warp_events
+	warp_event 10, 14, ILEX_FOREST, 2
+
+	def_bg_events
+
+	def_object_events
+	object_event  7, 13, SPRITE_GRAMPS, STAY, RIGHT, TEXT_ILEXSHRINE_SAGE
+	object_event 11,  6, SPRITE_SCIENTIST, STAY, DOWN, TEXT_ILEXSHRINE_EXECUTIVE, OPP_ROCKET, 20
+	object_event  8,  6, SPRITE_POKEDEX, STAY, DOWN, TEXT_ILEXSHRINE_TERMINAL
+	object_event 13, 13, SPRITE_ROCKET, STAY, LEFT, TEXT_ILEXSHRINE_TECH
+
+	def_warps_to ILEX_SHRINE

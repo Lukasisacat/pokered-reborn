@@ -275,4 +275,6 @@ MapHeaderBanks::
 	db BANK(BurnedTower1F_h)
 	db BANK(Route31VioletGate_h)
 	db BANK(Route33AzaleaGate_h)
+	db BANK(IlexForest_h)
+	db BANK(IlexShrine_h)
 	assert_table_length NUM_MAPS

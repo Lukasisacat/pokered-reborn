@@ -289,3 +289,13 @@ INCLUDE "data/moves/names.asm"
 SECTION "Johto Text", ROMX
 
 INCLUDE "text/Johto.asm"
+
+
+SECTION "Johto Interiors Text", ROMX
+
+INCLUDE "text/JohtoInteriors.asm"
+
+
+SECTION "Johto Ilex Text", ROMX
+
+INCLUDE "text/JohtoIlex.asm"

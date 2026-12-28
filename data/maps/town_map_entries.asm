@@ -180,4 +180,6 @@ JohtoMapEntries:
 	johto_map_entry TIN_TOWER_1F, 6, 3, EcruteakCityName
 	johto_map_entry TIN_TOWER_2F, 6, 3, EcruteakCityName
 	johto_map_entry BURNED_TOWER_1F, 6, 3, EcruteakCityName
+	johto_map_entry ILEX_FOREST, 6, 13, AzaleaTownName
+	johto_map_entry ILEX_SHRINE, 6, 13, AzaleaTownName
 	db $ff, $ff

@@ -1380,5 +1380,13 @@ INCLUDE "data/maps/objects/JohtoGates.asm"
 Route31VioletGate_Blocks:  INCBIN "maps/Route31VioletGate.blk"
 Route33AzaleaGate_Blocks:  INCBIN "maps/Route33AzaleaGate.blk"
 
+SECTION "Johto Ilex Maps", ROMX
+
+INCLUDE "data/maps/headers/JohtoIlex.asm"
+INCLUDE "scripts/JohtoIlex.asm"
+INCLUDE "data/maps/objects/JohtoIlex.asm"
+IlexForest_Blocks: INCBIN "maps/IlexForest.blk"
+IlexShrine_Blocks: INCBIN "maps/IlexShrine.blk"
+
 SECTION "ROM Padding", ROMX, BANK[$FF]
 	ds $4000, $00

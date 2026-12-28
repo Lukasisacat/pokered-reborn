@@ -274,6 +274,8 @@ WildDataPointers:
 	dw NothingWildMons ; BURNED_TOWER_1F
 	dw NothingWildMons ; ROUTE_31_VIOLET_GATE
 	dw NothingWildMons ; ROUTE_33_AZALEA_GATE
+	dw IlexForestWildMons ; ILEX_FOREST
+	dw NothingWildMons ; ILEX_SHRINE
 	assert_table_length NUM_MAPS
 	dw -1 ; end
 
@@ -361,3 +363,4 @@ INCLUDE "data/wild/maps/Route33.asm"
 INCLUDE "data/wild/maps/AzaleaTown.asm"
 INCLUDE "data/wild/maps/Route34.asm"
 INCLUDE "data/wild/maps/GoldenrodCity.asm"
+INCLUDE "data/wild/maps/IlexForest.asm"

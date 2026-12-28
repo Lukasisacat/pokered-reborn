@@ -2035,7 +2035,7 @@ wRoute21CurScript:: db
 wSafariZoneGateCurScript:: db
 wRockTunnelB1FCurScript:: db
 wRockTunnel1FCurScript:: db
-	ds 1
+wIlexForestCurScript:: db
 wRoute11CurScript:: db
 wRoute12CurScript:: db
 wRoute15CurScript:: db
@@ -2057,7 +2057,7 @@ wRocketHideoutB4FCurScript:: db
 	ds 1
 wRoute6GateCurScript:: db
 wRoute8GateCurScript:: db
-	ds 1
+wIlexShrineCurScript:: db
 wCinnabarIslandCurScript:: db
 wPokemonMansion1FCurScript:: db
 	ds 1
@@ -2339,6 +2339,11 @@ wMapGroup:: db
 wMapEnvironment:: db
 wMapPaletteActive:: db
 wMapPaletteMapPtr:: dw
+; Command resolved for the current palette packet (separate from the default
+; command that restores the overworld after menus).
+wActivePaletteCommand:: db
+; Set during a connected-map crossing when the tileset palette map is unchanged.
+wConnectionPaletteOnly:: db
 wRedrawRowOrColumnSrcAttrs:: ds 40
 
 ; State bytes for the GBC palette fade engine (bank 1).

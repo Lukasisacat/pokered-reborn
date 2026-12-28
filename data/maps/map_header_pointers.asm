@@ -275,4 +275,6 @@ MapHeaderPointers::
 	dw BurnedTower1F_h
 	dw Route31VioletGate_h
 	dw Route33AzaleaGate_h
+	dw IlexForest_h
+	dw IlexShrine_h
 	assert_table_length NUM_MAPS

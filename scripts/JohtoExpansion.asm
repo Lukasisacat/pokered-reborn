@@ -397,6 +397,7 @@ AzaleaTown_TextPointers:
 	dw_const AzaleaTownHouseSignText, TEXT_AZALEATOWN_HOUSE_SIGN
 	dw_const AzaleaTownGymSignText,   TEXT_AZALEATOWN_GYM_SIGN
 	dw_const AzaleaTownWellSignText,  TEXT_AZALEATOWN_WELL_SIGN
+	dw_const AzaleaTownIlexSignText,  TEXT_AZALEATOWN_ILEX_SIGN
 
 AzaleaTownGrampsText:
 	text_far _AzaleaTownGrampsText
@@ -428,6 +429,10 @@ AzaleaTownGymSignText:
 
 AzaleaTownWellSignText:
 	text_far _AzaleaTownWellSignText
+	text_end
+
+AzaleaTownIlexSignText:
+	text_far _AzaleaTownIlexSignText
 	text_end
 
 
