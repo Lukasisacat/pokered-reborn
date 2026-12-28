@@ -7,7 +7,23 @@ JohtoHouse7_TextPointers:
 	dw_const JohtoHouse7AideText, TEXT_JOHTOHOUSE7_AIDE
 
 JohtoHouse7ElmText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .shutdown
+	ld hl, .IntroText
+	jr .print
+.shutdown
+	ld hl, .ShutdownText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.IntroText:
 	text_far _JohtoHouse7ElmText
+	text_end
+
+.ShutdownText:
+	text_far _JohtoHouse7ElmShutdownText
 	text_end
 
 JohtoHouse7AideText:

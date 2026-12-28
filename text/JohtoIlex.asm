@@ -137,15 +137,45 @@ _IlexShrineSageBeforeText::
 	done
 
 _IlexShrineSageAfterText::
-	text "The field coils"
-	line "are quiet."
-	para "CELEBI can rest"
-	line "for now."
-	para "This is not over."
-	line "RADIO TOWER still"
-	cont "sends the pulse."
-	cont "Shut the link"
-	cont "down there."
+	text "The boss is down."
+	line "The field coils"
+	cont "are still live."
+	para "Cut the feed at"
+	line "the relay box by"
+	cont "the altar."
+	para "Then go east to"
+	line "ECRUTEAK. KURT's"
+	cont "GS Ball can calm"
+	cont "CELEBI there."
+	done
+
+_IlexShrineSageRelayText::
+	text "The shrine is"
+	line "quiet now."
+	para "CELEBI is still"
+	line "asleep, but the"
+	cont "forest breathes"
+	cont "easier."
+	para "KURT's GS Ball"
+	line "can focus CELEBI"
+	cont "at TIN TOWER."
+	para "Go to ECRUTEAK."
+	line "The sages there"
+	cont "know the dance."
+	done
+
+_IlexShrineSageFinalText::
+	text "The dance notes"
+	line "are safe, and"
+	cont "the shrine is"
+	cont "dark."
+	para "TIN TOWER can"
+	line "hold CELEBI's"
+	cont "pulse steady."
+	para "The roads are"
+	line "folding back to"
+	cont "JOHTO. The bleed"
+	cont "will end."
 	done
 
 _IlexShrineExecutiveBattleText::
@@ -200,4 +230,111 @@ _IlexShrineTechText::
 	line "field would hold."
 	cont "It keeps folding"
 	cont "the roads."
+	done
+
+_IlexForestKeeperCalmText::
+	text "The forest is"
+	line "quiet now."
+	para "The trees still"
+	line "lean toward"
+	cont "GOLDENROD. Some"
+	cont "signal remains."
+	para "Check the RADIO"
+	line "TOWER there."
+	done
+
+_IlexForestBugCatcherCalmText::
+	text "A CATERPIE I"
+	line "lost came back!"
+	para "The patch is"
+	line "where it was."
+	cont "The forest is"
+	cont "settling."
+	done
+
+_IlexForestNihonGirlCalmText::
+	text "The paths are"
+	line "still now."
+	para "I can smell"
+	line "NIHON rain and"
+	cont "JOHTO pine."
+	para "This forest is"
+	line "breathing again."
+	done
+
+_IlexForestLookoutCalmText::
+	text "The relay died!"
+	line "The boss cut us"
+	cont "loose."
+	para "I am getting"
+	line "out of here."
+	cont "The shrine is"
+	cont "all yours."
+	done
+
+_IlexShrineTerminalDarkText::
+	text "SHRINE RELAY"
+	line "OFFLINE."
+	para "Only static hums"
+	line "on the cables."
+	done
+
+_IlexShrineTerminalLockedText::
+	text "SHRINE RELAY"
+	line "Cell 3 is live."
+	para "The white-coat"
+	line "boss holds the"
+	cont "cutoff key."
+	done
+
+_IlexShrineTerminalPromptText::
+	text "SHRINE RELAY"
+	line "Cut the feed to"
+	cont "RADIO TOWER?"
+	done
+
+_IlexShrineTerminalCutText::
+	text "Relay cells 1-3"
+	line "are dark."
+	para "The hum fades."
+	line "The forest air"
+	cont "smells of rain."
+	done
+
+_IlexShrineTerminalKeepText::
+	text "The relay still"
+	line "pulses."
+	para "The field coils"
+	line "stay warm."
+	done
+
+_IlexShrineTechCalmText::
+	text "I told the boss"
+	line "the coils would"
+	cont "drift."
+	para "With the relay"
+	line "dark, the roads"
+	cont "should hold."
+	para "I am leaving"
+	line "before he blames"
+	cont "me again."
+	done
+
+_IlexShrineAltarText::
+	text "The old stone"
+	line "altar of ILEX."
+	para "ROCKET coils are"
+	line "bolted around it."
+	para "The stone feels"
+	line "cold and tired."
+	done
+
+_IlexShrineAltarCalmText::
+	text "The old stone"
+	line "altar is warm."
+	para "A soft green"
+	line "light rests"
+	cont "under the moss."
+	para "CELEBI is near,"
+	line "and sleeping."
 	done

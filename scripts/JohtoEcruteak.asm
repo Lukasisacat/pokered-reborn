@@ -288,8 +288,15 @@ DanceTheaterGrannyText:
 	call PrintText
 	jr .done
 .after
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr z, .after_live
 	ld hl, .AfterText
+	jr .print_after
+.after_live
+	ld hl, .AfterLiveText
+.print_after
 	call PrintText
+	jp TextScriptEnd
 .done
 	jp TextScriptEnd
 
@@ -313,6 +320,10 @@ DanceTheaterGrannyText:
 	text_far _DanceTheaterGrannyAfterText
 	text_end
 
+.AfterLiveText:
+	text_far _DanceTheaterGrannyAfterLiveText
+	text_end
+
 
 TinTower1F_Script:
 	jp EnableAutoTextBoxDrawing
@@ -322,7 +333,32 @@ TinTower1F_TextPointers:
 	dw_const TinTower1FSageText, TEXT_TINTOWER1F_SAGE
 
 TinTower1FSageText:
+	text_asm
+	CheckEvent EVENT_ECRUTEAK_ROCKET_REWARD
+	jr nz, .final
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .relay
+	ld hl, .IntroText
+	jr .print
+.final
+	ld hl, .FinalText
+	jr .print
+.relay
+	ld hl, .RelayText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.IntroText:
 	text_far _TinTower1FSageText
+	text_end
+
+.RelayText:
+	text_far _TinTower1FSageRelayText
+	text_end
+
+.FinalText:
+	text_far _TinTower1FSageFinalText
 	text_end
 
 

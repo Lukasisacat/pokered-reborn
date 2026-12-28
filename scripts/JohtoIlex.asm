@@ -35,11 +35,43 @@ IlexForestTrainerHeader0:
 	db -1 ; end
 
 IlexForestKeeperText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .calm
+	ld hl, .RelayText
+	jr .print
+.calm
+	ld hl, .CalmText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.RelayText:
 	text_far _IlexForestKeeperText
 	text_end
 
+.CalmText:
+	text_far _IlexForestKeeperCalmText
+	text_end
+
 IlexForestBugCatcherText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .calm
+	ld hl, .LostText
+	jr .print
+.calm
+	ld hl, .CalmText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.LostText:
 	text_far _IlexForestBugCatcherText
+	text_end
+
+.CalmText:
+	text_far _IlexForestBugCatcherCalmText
 	text_end
 
 IlexForestRocketText:
@@ -61,11 +93,43 @@ IlexForestRocketAfterBattleText:
 	text_end
 
 IlexForestNihonGirlText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .calm
+	ld hl, .ShiftText
+	jr .print
+.calm
+	ld hl, .CalmText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.ShiftText:
 	text_far _IlexForestNihonGirlText
 	text_end
 
+.CalmText:
+	text_far _IlexForestNihonGirlCalmText
+	text_end
+
 IlexForestLookoutText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .calm
+	ld hl, .FieldText
+	jr .print
+.calm
+	ld hl, .CalmText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.FieldText:
 	text_far _IlexForestLookoutText
+	text_end
+
+.CalmText:
+	text_far _IlexForestLookoutCalmText
 	text_end
 
 IlexForestSign1Text:
@@ -106,6 +170,7 @@ IlexShrine_TextPointers:
 	dw_const IlexShrineExecutiveText, TEXT_ILEXSHRINE_EXECUTIVE
 	dw_const IlexShrineTerminalText,  TEXT_ILEXSHRINE_TERMINAL
 	dw_const IlexShrineTechText,      TEXT_ILEXSHRINE_TECH
+	dw_const IlexShrineAltarText,     TEXT_ILEXSHRINE_ALTAR
 
 IlexShrineTrainerHeaders:
 	def_trainers 1
@@ -115,6 +180,16 @@ IlexShrineTrainerHeader0:
 
 IlexShrineSageText:
 	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr z, .not_shutdown
+	CheckEvent EVENT_ECRUTEAK_ROCKET_REWARD
+	jr z, .relay_shutdown
+	ld hl, .FinalText
+	jr .print
+.relay_shutdown
+	ld hl, .RelayText
+	jr .print
+.not_shutdown
 	CheckEvent EVENT_BEAT_ILEX_EXECUTIVE
 	jr z, .before
 	ld hl, .AfterText
@@ -131,6 +206,14 @@ IlexShrineSageText:
 
 .AfterText:
 	text_far _IlexShrineSageAfterText
+	text_end
+
+.RelayText:
+	text_far _IlexShrineSageRelayText
+	text_end
+
+.FinalText:
+	text_far _IlexShrineSageFinalText
 	text_end
 
 IlexShrineExecutiveText:
@@ -152,9 +235,90 @@ IlexShrineExecutiveAfterBattleText:
 	text_end
 
 IlexShrineTerminalText:
-	text_far _IlexShrineTerminalText
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr z, .live
+	ld hl, .DarkText
+	call PrintText
+	jp TextScriptEnd
+.live
+	CheckEvent EVENT_BEAT_ILEX_EXECUTIVE
+	jr nz, .can_cut
+	ld hl, .LockedText
+	call PrintText
+	jp TextScriptEnd
+.can_cut
+	ld hl, .PromptText
+	call PrintText
+	call YesNoChoice
+	ld a, [wCurrentMenuItem]
+	and a
+	jr nz, .keep
+	SetEvent EVENT_ILEX_RELAY_SHUTDOWN
+	ld hl, .CutText
+	call PrintText
+	jp TextScriptEnd
+.keep
+	ld hl, .KeepText
+	call PrintText
+	jp TextScriptEnd
+
+.DarkText:
+	text_far _IlexShrineTerminalDarkText
+	text_end
+
+.LockedText:
+	text_far _IlexShrineTerminalLockedText
+	text_end
+
+.PromptText:
+	text_far _IlexShrineTerminalPromptText
+	text_end
+
+.CutText:
+	text_far _IlexShrineTerminalCutText
+	text_end
+
+.KeepText:
+	text_far _IlexShrineTerminalKeepText
 	text_end
 
 IlexShrineTechText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .calm
+	ld hl, .LiveText
+	jr .print
+.calm
+	ld hl, .CalmText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.LiveText:
 	text_far _IlexShrineTechText
+	text_end
+
+.CalmText:
+	text_far _IlexShrineTechCalmText
+	text_end
+
+IlexShrineAltarText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .calm
+	ld hl, .LiveText
+	jr .print
+.calm
+	ld hl, .CalmText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.LiveText:
+	text_far _IlexShrineAltarText
+	text_end
+
+.CalmText:
+	text_far _IlexShrineAltarCalmText
 	text_end

@@ -58,7 +58,23 @@ SproutTower3FItem2Text:
 	text_end
 
 SproutTower3FRivalText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .shutdown
+	ld hl, .IntroText
+	jr .print
+.shutdown
+	ld hl, .ShutdownText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.IntroText:
 	text_far _SproutTower3FRivalText
+	text_end
+
+.ShutdownText:
+	text_far _SproutTower3FRivalShutdownText
 	text_end
 
 
@@ -92,7 +108,23 @@ SlowpokeWellB1FRocket4Text:
 	text_end
 
 SlowpokeWellB1FKurtText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .shutdown
+	ld hl, .IntroText
+	jr .print
+.shutdown
+	ld hl, .ShutdownText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.IntroText:
 	text_far _SlowpokeWellB1FKurtText
+	text_end
+
+.ShutdownText:
+	text_far _SlowpokeWellB1FKurtShutdownText
 	text_end
 
 SlowpokeWellB1FBoulderText:
@@ -174,7 +206,23 @@ GoldenrodRadioTower2F_TextPointers:
 	dw_const GoldenrodRadioTower2FJigglypuffText, TEXT_GOLDENRODRADIOTOWER2F_JIGGLYPUFF
 
 GoldenrodRadioTower2FProducerText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .shutdown
+	ld hl, .LiveText
+	jr .print
+.shutdown
+	ld hl, .ShutdownText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.LiveText:
 	text_far _GoldenrodRadioTower2FProducerText
+	text_end
+
+.ShutdownText:
+	text_far _GoldenrodRadioTower2FProducerShutdownText
 	text_end
 
 GoldenrodRadioTower2FTeacherText:
@@ -194,7 +242,23 @@ GoldenrodRadioTower2FRocket3Text:
 	text_end
 
 GoldenrodRadioTower2FRocketGirlText:
+	text_asm
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr nz, .shutdown
+	ld hl, .LiveText
+	jr .print
+.shutdown
+	ld hl, .ShutdownText
+.print
+	call PrintText
+	jp TextScriptEnd
+
+.LiveText:
 	text_far _GoldenrodRadioTower2FRocketGirlText
+	text_end
+
+.ShutdownText:
+	text_far _GoldenrodRadioTower2FRocketGirlShutdownText
 	text_end
 
 GoldenrodRadioTower2FBlackBelt1Text:

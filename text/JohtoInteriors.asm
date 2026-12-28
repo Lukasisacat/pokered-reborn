@@ -987,8 +987,9 @@ _DanceTheaterRocket2BattleText::
 
 _DanceTheaterRocket2AfterBattleText::
 	text "We will be back!"
-	line "The ILEX timer"
-	cont "still runs!"
+	line "The RADIO TOWER"
+	cont "still feeds the"
+	cont "field!"
 	done
 
 _DanceTheaterEndBattleText::
@@ -1027,9 +1028,22 @@ _DanceTheaterGrannyBagFullText::
 _DanceTheaterGrannyAfterText::
 	text "The Kimono Girls"
 	line "dance again."
-	para "Now calm Celebi"
-	line "at ILEX and"
-	cont "TIN TOWER."
+	para "With ILEX dark,"
+	line "the sages can"
+	cont "align the GS Ball"
+	cont "at TIN TOWER."
+	para "Thank you."
+	done
+
+_DanceTheaterGrannyAfterLiveText::
+	text "The sages have"
+	line "the TIN TOWER"
+	cont "notes now."
+	para "First cut the feed"
+	line "at ILEX SHRINE."
+	cont "The shrine and"
+	cont "the tower must"
+	cont "both rest."
 	done
 
 _TinTower1FSageText::
@@ -1086,5 +1100,112 @@ _Route33AzaleaGateBugCatcherText::
 	para "Now it spins web"
 	line "toward the well."
 	cont "Something hums."
+	done
+
+_JohtoHouse7ElmShutdownText::
+	text "Wait! The wave"
+	line "just dropped!"
+	para "The ILEX relay"
+	line "is offline!"
+	cont "Good! Now the"
+	cont "signal is only"
+	cont "on one band."
+	para "It comes from"
+	line "GOLDENROD. The"
+	cont "RADIO TOWER's"
+	cont "carrier wave is"
+	cont "still riding the"
+	cont "bleed."
+	para "The ECRUTEAK"
+	line "sages know how"
+	cont "to fold it."
+	done
+
+_SproutTower3FRivalShutdownText::
+	text "So ILEX is dark."
+	line "Took you long"
+	cont "enough."
+	para "The RADIO TOWER"
+	line "in GOLDENROD"
+	cont "still feeds the"
+	cont "field."
+	para "Their backup"
+	line "coil is in the"
+	cont "DANCE THEATER"
+	cont "in ECRUTEAK."
+	para "I am going to"
+	line "GOLDENROD. Stay"
+	cont "out of my way."
+	done
+
+_SlowpokeWellB1FKurtShutdownText::
+	text "You cut the ILEX"
+	line "timer? Good."
+	para "The GS Ball is"
+	line "warm now. It can"
+	cont "answer CELEBI."
+	para "Go to TIN TOWER"
+	line "in ECRUTEAK."
+	cont "The sages there"
+	cont "know how to"
+	cont "focus its call."
+	done
+
+_GoldenrodRadioTower2FProducerShutdownText::
+	text "The carrier wave"
+	line "dropped! The"
+	cont "signal is bending"
+	cont "back from ILEX."
+	para "It still pulls"
+	line "south to the"
+	cont "shrine, but"
+	cont "weaker."
+	para "GOLDENROD may"
+	line "reach JOHTO"
+	cont "again after all."
+	done
+
+_GoldenrodRadioTower2FRocketGirlShutdownText::
+	text "The ILEX timer is"
+	line "dead. The field"
+	cont "is folding."
+	para "Our backup coil"
+	line "is in ECRUTEAK"
+	cont "at the DANCE"
+	cont "THEATER. The"
+	cont "Kimono notes"
+	cont "are with it."
+	para "We are leaving"
+	line "before it folds"
+	cont "on us."
+	done
+
+_TinTower1FSageRelayText::
+	text "The ILEX relay"
+	line "is dark. The"
+	cont "tower feels it."
+	para "The pulse still"
+	line "comes from"
+	cont "GOLDENROD RADIO"
+	cont "TOWER."
+	para "Find the backup"
+	line "coil in ECRUTEAK."
+	cont "The DANCE"
+	cont "THEATER holds"
+	cont "the tuning notes."
+	done
+
+_TinTower1FSageFinalText::
+	text "The dance notes"
+	line "are safe. The"
+	cont "sages can align"
+	cont "TIN TOWER with"
+	cont "the GS Ball."
+	para "CELEBI can rest"
+	line "while the ILEX"
+	cont "relay stays dark."
+	para "The roads are"
+	line "finding their"
+	cont "old shape."
 	done
 

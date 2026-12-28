@@ -47,6 +47,7 @@ IlexShrine_Object:
 	warp_event 10, 14, ILEX_FOREST, 2
 
 	def_bg_events
+	bg_event 10,  4, TEXT_ILEXSHRINE_ALTAR
 
 	def_object_events
 	object_event  7, 13, SPRITE_GRAMPS, STAY, RIGHT, TEXT_ILEXSHRINE_SAGE
