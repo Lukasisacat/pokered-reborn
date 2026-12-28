@@ -277,4 +277,7 @@ MapHeaderBanks::
 	db BANK(Route33AzaleaGate_h)
 	db BANK(IlexForest_h)
 	db BANK(IlexShrine_h)
+	db BANK(IlexShrineVault_h)
+	db BANK(TinTower3F_h)
+	db BANK(TinTower4F_h)
 	assert_table_length NUM_MAPS

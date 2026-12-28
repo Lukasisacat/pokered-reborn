@@ -1388,5 +1388,14 @@ INCLUDE "data/maps/objects/JohtoIlex.asm"
 IlexForest_Blocks: INCBIN "maps/IlexForest.blk"
 IlexShrine_Blocks: INCBIN "maps/IlexShrine.blk"
 
+SECTION "Johto New Maps", ROMX
+
+INCLUDE "data/maps/headers/JohtoNewMaps.asm"
+INCLUDE "scripts/JohtoNewMaps.asm"
+INCLUDE "data/maps/objects/JohtoNewMaps.asm"
+IlexShrineVault_Blocks: INCBIN "maps/IlexShrineVault.blk"
+TinTower3F_Blocks:      INCBIN "maps/TinTower3F.blk"
+TinTower4F_Blocks:      INCBIN "maps/TinTower4F.blk"
+
 SECTION "ROM Padding", ROMX, BANK[$FF]
 	ds $4000, $00

@@ -45,6 +45,7 @@ IlexShrine_Object:
 
 	def_warp_events
 	warp_event 10, 14, ILEX_FOREST, 2
+	warp_event 10,  2, ILEX_SHRINE_VAULT, 1
 
 	def_bg_events
 	bg_event 10,  4, TEXT_ILEXSHRINE_ALTAR

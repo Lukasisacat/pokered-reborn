@@ -276,6 +276,9 @@ WildDataPointers:
 	dw NothingWildMons ; ROUTE_33_AZALEA_GATE
 	dw IlexForestWildMons ; ILEX_FOREST
 	dw NothingWildMons ; ILEX_SHRINE
+	dw NothingWildMons ; ILEX_SHRINE_VAULT
+	dw NothingWildMons ; TIN_TOWER_3F
+	dw NothingWildMons ; TIN_TOWER_4F
 	assert_table_length NUM_MAPS
 	dw -1 ; end
 

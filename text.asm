@@ -299,3 +299,8 @@ INCLUDE "text/JohtoInteriors.asm"
 SECTION "Johto Ilex Text", ROMX
 
 INCLUDE "text/JohtoIlex.asm"
+
+
+SECTION "Johto New Maps Text", ROMX
+
+INCLUDE "text/JohtoNewMaps.asm"

@@ -428,6 +428,9 @@ DEF FIRST_INDOOR_MAP EQU const_value
 	map_const ROUTE_33_AZALEA_GATE,           5,  4
 	map_const ILEX_FOREST,                   17, 24
 	map_const ILEX_SHRINE,                   10,  9
+	map_const ILEX_SHRINE_VAULT,             10,  9
+	map_const TIN_TOWER_3F,                  10,  9
+	map_const TIN_TOWER_4F,                  10,  9
 DEF NUM_MAPS EQU const_value
 
 ; Indoor maps, such as houses, use this as the Map ID in their exit warps

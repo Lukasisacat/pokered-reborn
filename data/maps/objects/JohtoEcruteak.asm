@@ -101,7 +101,7 @@ TinTower1F_Object:
 	def_warp_events
 	warp_event  9, 15, ECRUTEAK_CITY, 4
 	warp_event 10, 15, ECRUTEAK_CITY, 4
-	warp_event 10,  2, TIN_TOWER_2F, 2
+	warp_event 10,  2, TIN_TOWER_2F, 1
 
 	def_bg_events
 
@@ -116,7 +116,7 @@ TinTower2F_Object:
 
 	def_warp_events
 	warp_event 10, 14, TIN_TOWER_1F, 3
-	warp_event 10,  2, TIN_TOWER_1F, 3
+	warp_event 10,  2, TIN_TOWER_3F, 1
 
 	def_bg_events
 

@@ -327,6 +327,9 @@ _IlexShrineAltarText::
 	line "bolted around it."
 	para "The stone feels"
 	line "cold and tired."
+	para "A stair rises"
+	line "to the vault"
+	cont "above."
 	done
 
 _IlexShrineAltarCalmText::
@@ -337,4 +340,7 @@ _IlexShrineAltarCalmText::
 	cont "under the moss."
 	para "CELEBI is near,"
 	line "and sleeping."
+	para "The top stair"
+	line "leads to the"
+	cont "old vault."
 	done

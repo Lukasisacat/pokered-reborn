@@ -277,4 +277,7 @@ MapHeaderPointers::
 	dw Route33AzaleaGate_h
 	dw IlexForest_h
 	dw IlexShrine_h
+	dw IlexShrineVault_h
+	dw TinTower3F_h
+	dw TinTower4F_h
 	assert_table_length NUM_MAPS
