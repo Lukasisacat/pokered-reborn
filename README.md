@@ -1,8 +1,6 @@
-# pokered-crysaudio
+# pokered-reborn
 
-Pokémon Red/Blue with the Pokémon Crystal sound engine stitched in. Made by Sanqui and dannye.
-
-Original README follows...
+pokered-reborn is a fork of crysaudio that adds storyline and Johto.
 
 # Pokémon Red and Blue [![Build Status][ci-badge]][ci]
 
