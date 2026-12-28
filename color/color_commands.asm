@@ -521,9 +521,6 @@ ENDC
 	ld a, 1
 	ld [W2_ForceBGPUpdate], a ; Palettes must be redrawn
 
-	;ld a, 1
-	ldh [rWBK], a
-
 	; This fixes the text at the bottom being the wrong color for a second or so.
 	; It's a real hack, but the game's using two vram maps at once, and the color code
 	; will only update one of them.
@@ -543,6 +540,7 @@ ENDC
 
 	xor a
 	ldh [rVBK], a
+	ldh [rWBK], a ; Restore WRAM bank 1 before returning to the title loop.
 	ei
 
 	; Execute custom command 0e after titlescreen to clear colors.
