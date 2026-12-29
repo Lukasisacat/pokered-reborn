@@ -280,4 +280,42 @@ MapHeaderPointers::
 	dw IlexShrineVault_h
 	dw TinTower3F_h
 	dw TinTower4F_h
+	dw OlivineCity_h
+	dw CianwoodCity_h
+	dw MahoganyTown_h
+	dw BlackthornCity_h
+	dw Route35_h
+	dw NationalPark_h
+	dw Route38_h
+	dw Route39_h
+	dw Route40_h
+	dw Route41_h
+	dw Route42_h
+	dw Route43_h
+	dw Route44_h
+	dw Route45_h
+	dw Route46_h
+	dw LakeOfRage_h
+	dw RuinsOfAlph_h
+	dw DragonDen_h
+	dw IcePath1F_h
+	dw IcePathB1F_h
+	dw WhirlIslands1F_h
+	dw DarkCave_h
+	dw UnionCave1F_h
+	dw UnionCaveB1F_h
+	dw OlivinePokecenter_h
+	dw OlivineMart_h
+	dw OlivineGym_h
+	dw OlivineLighthouse_h
+	dw CianwoodPokecenter_h
+	dw CianwoodMart_h
+	dw CianwoodGym_h
+	dw CianwoodPharmacy_h
+	dw MahoganyPokecenter_h
+	dw MahoganyMart_h
+	dw MahoganyGym_h
+	dw BlackthornPokecenter_h
+	dw BlackthornMart_h
+	dw BlackthornGym_h
 	assert_table_length NUM_MAPS

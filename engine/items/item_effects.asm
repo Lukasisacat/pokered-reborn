@@ -1686,6 +1686,9 @@ ItemUsePokeFlute:
 	jr nz, .inBattle
 ; if not in battle
 	call ItemUseReloadOverworldData
+	ld a, [wCurMap + 1]
+	and a
+	jr nz, .noSnorlaxToWakeUp
 	ld a, [wCurMap]
 	cp ROUTE_12
 	jr nz, .notRoute12

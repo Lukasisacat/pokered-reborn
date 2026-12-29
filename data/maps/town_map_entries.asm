@@ -185,4 +185,42 @@ JohtoMapEntries:
 	johto_map_entry ILEX_SHRINE_VAULT, 6, 13, AzaleaTownName
 	johto_map_entry TIN_TOWER_3F, 6, 3, EcruteakCityName
 	johto_map_entry TIN_TOWER_4F, 6, 3, EcruteakCityName
+	johto_map_entry OLIVINE_CITY, 2, 4, OlivineCityName
+	johto_map_entry CIANWOOD_CITY, 2, 7, CianwoodCityName
+	johto_map_entry MAHOGANY_TOWN, 10, 3, MahoganyTownName
+	johto_map_entry BLACKTHORN_CITY, 12, 3, BlackthornCityName
+	johto_map_entry ROUTE_35, 4, 7, Route35Name
+	johto_map_entry NATIONAL_PARK, 5, 6, NationalParkName
+	johto_map_entry ROUTE_38, 5, 3, Route38Name
+	johto_map_entry ROUTE_39, 3, 3, Route39Name
+	johto_map_entry ROUTE_40, 2, 5, Route40Name
+	johto_map_entry ROUTE_41, 2, 6, Route41Name
+	johto_map_entry ROUTE_42, 8, 3, Route42Name
+	johto_map_entry ROUTE_43, 10, 2, Route43Name
+	johto_map_entry ROUTE_44, 11, 3, Route44Name
+	johto_map_entry ROUTE_45, 12, 5, Route45Name
+	johto_map_entry ROUTE_46, 13, 7, Route46Name
+	johto_map_entry LAKE_OF_RAGE, 8, 2, LakeOfRageName
+	johto_map_entry RUINS_OF_ALPH, 8, 14, RuinsOfAlphName
+	johto_map_entry DRAGON_DEN, 12, 3, BlackthornCityName
+	johto_map_entry ICE_PATH_1F, 12, 3, BlackthornCityName
+	johto_map_entry ICE_PATH_B1F, 12, 3, BlackthornCityName
+	johto_map_entry WHIRL_ISLANDS_1F, 2, 7, CianwoodCityName
+	johto_map_entry DARK_CAVE, 13, 7, Route46Name
+	johto_map_entry UNION_CAVE_1F, 2, 7, CianwoodCityName
+	johto_map_entry UNION_CAVE_B1F, 2, 7, CianwoodCityName
+	johto_map_entry OLIVINE_POKECENTER, 2, 4, OlivineCityName
+	johto_map_entry OLIVINE_MART, 2, 4, OlivineCityName
+	johto_map_entry OLIVINE_GYM, 2, 4, OlivineCityName
+	johto_map_entry OLIVINE_LIGHTHOUSE, 2, 4, OlivineCityName
+	johto_map_entry CIANWOOD_POKECENTER, 2, 7, CianwoodCityName
+	johto_map_entry CIANWOOD_MART, 2, 7, CianwoodCityName
+	johto_map_entry CIANWOOD_GYM, 2, 7, CianwoodCityName
+	johto_map_entry CIANWOOD_PHARMACY, 2, 7, CianwoodCityName
+	johto_map_entry MAHOGANY_POKECENTER, 10, 3, MahoganyTownName
+	johto_map_entry MAHOGANY_MART, 10, 3, MahoganyTownName
+	johto_map_entry MAHOGANY_GYM, 10, 3, MahoganyTownName
+	johto_map_entry BLACKTHORN_POKECENTER, 12, 3, BlackthornCityName
+	johto_map_entry BLACKTHORN_MART, 12, 3, BlackthornCityName
+	johto_map_entry BLACKTHORN_GYM, 12, 3, BlackthornCityName
 	db $ff, $ff

@@ -376,9 +376,13 @@ OverworldLoopLessDelay::
 .notCinnabarGym
 	ld hl, wStatusFlags4
 	set BIT_BATTLE_OVER_OR_BLACKOUT, [hl]
+	ld a, [wCurMap + 1]
+	and a
+	jr nz, .notOaksLab
 	ld a, [wCurMap]
 	cp OAKS_LAB
-	jp z, .noFaintCheck ; no blacking out if the player lost to the rival in Oak's lab
+	jr z, .noFaintCheck ; no blacking out if the player lost to the rival in Oak's lab
+.notOaksLab
 	callfar AnyPartyAlive
 	ld a, d
 	and a
@@ -409,13 +413,21 @@ NewBattle::
 	and a
 	ret
 
+; Returns Z set if the current map is Route 17 (Cycling Road).
+IsCurrentMapRoute17:
+	ld a, [wCurMap + 1]
+	and a
+	ret nz
+	ld a, [wCurMap]
+	cp ROUTE_17
+	ret
+
 ; function to make bikes twice as fast as walking
 DoBikeSpeedup::
 	ld a, [wNPCMovementScriptPointerTableNum]
 	and a
 	ret nz
-	ld a, [wCurMap]
-	cp ROUTE_17 ; Cycling Road
+	call IsCurrentMapRoute17
 	jr nz, .goFaster
 	ldh a, [hJoyHeld]
 	and PAD_UP | PAD_LEFT | PAD_RIGHT
@@ -917,12 +929,15 @@ IsBikeRidingAllowed::
 ; or maps with tilesets in BikeRidingTilesets.
 ; Return carry if biking is allowed.
 
+	ld a, [wCurMap + 1]
+	and a
+	jr nz, .checkTileset
 	ld a, [wCurMap]
 	cp ROUTE_23
 	jr z, .allowed
 	cp INDIGO_PLATEAU
 	jr z, .allowed
-
+.checkTileset
 	ld a, [wCurMapTileset]
 	ld b, a
 	ld hl, BikeRidingTilesets
@@ -1850,8 +1865,7 @@ JoypadOverworld::
 	ld a, [wStatusFlags7]
 	bit BIT_TRAINER_BATTLE, a
 	jr nz, .notForcedDownwards
-	ld a, [wCurMap]
-	cp ROUTE_17 ; Cycling Road
+	call IsCurrentMapRoute17
 	jr nz, .notForcedDownwards
 	ldh a, [hJoyHeld]
 	and PAD_CTRL_PAD | PAD_B | PAD_A

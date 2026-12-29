@@ -279,6 +279,44 @@ WildDataPointers:
 	dw NothingWildMons ; ILEX_SHRINE_VAULT
 	dw NothingWildMons ; TIN_TOWER_3F
 	dw NothingWildMons ; TIN_TOWER_4F
+	dw NothingWildMons ;         OLIVINE_CITY
+	dw NothingWildMons ;         CIANWOOD_CITY
+	dw NothingWildMons ;         MAHOGANY_TOWN
+	dw NothingWildMons ;         BLACKTHORN_CITY
+	dw Route30WildMons ;         ROUTE_35
+	dw Route36WildMons ;         NATIONAL_PARK
+	dw Route29WildMons ;         ROUTE_38
+	dw Route30WildMons ;         ROUTE_39
+	dw Route29WildMons ;         ROUTE_40
+	dw Route30WildMons ;         ROUTE_41
+	dw Route29WildMons ;         ROUTE_42
+	dw Route30WildMons ;         ROUTE_43
+	dw Route29WildMons ;         ROUTE_44
+	dw Route30WildMons ;         ROUTE_45
+	dw Route30WildMons ;         ROUTE_46
+	dw Route29WildMons ;         LAKE_OF_RAGE
+	dw Route36WildMons ;         RUINS_OF_ALPH
+	dw NothingWildMons ;         DRAGON_DEN
+	dw NothingWildMons ;         ICE_PATH_1F
+	dw NothingWildMons ;         ICE_PATH_B1F
+	dw NothingWildMons ;         WHIRL_ISLANDS_1F
+	dw NothingWildMons ;         DARK_CAVE
+	dw NothingWildMons ;         UNION_CAVE_1F
+	dw NothingWildMons ;         UNION_CAVE_B1F
+	dw NothingWildMons ;         OLIVINE_POKECENTER
+	dw NothingWildMons ;         OLIVINE_MART
+	dw NothingWildMons ;         OLIVINE_GYM
+	dw NothingWildMons ;         OLIVINE_LIGHTHOUSE
+	dw NothingWildMons ;         CIANWOOD_POKECENTER
+	dw NothingWildMons ;         CIANWOOD_MART
+	dw NothingWildMons ;         CIANWOOD_GYM
+	dw NothingWildMons ;         CIANWOOD_PHARMACY
+	dw NothingWildMons ;         MAHOGANY_POKECENTER
+	dw NothingWildMons ;         MAHOGANY_MART
+	dw NothingWildMons ;         MAHOGANY_GYM
+	dw NothingWildMons ;         BLACKTHORN_POKECENTER
+	dw NothingWildMons ;         BLACKTHORN_MART
+	dw NothingWildMons ;         BLACKTHORN_GYM
 	assert_table_length NUM_MAPS
 	dw -1 ; end
 

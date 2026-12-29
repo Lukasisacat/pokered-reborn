@@ -1153,8 +1153,11 @@ HandlePlayerBlackOut:
 	call DelayFrames
 	ld hl, Rival1WinText
 	call PrintText
+	ld a, [wCurMap + 1]
+	cp HIGH(OAKS_LAB)
+	jr nz, .notRival1Battle
 	ld a, [wCurMap]
-	cp OAKS_LAB
+	cp LOW(OAKS_LAB)
 	ret z            ; starter battle in oak's lab: don't black out
 .notRival1Battle
 	ld b, SET_PAL_BATTLE_BLACK

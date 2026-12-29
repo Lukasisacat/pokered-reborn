@@ -431,6 +431,44 @@ DEF FIRST_INDOOR_MAP EQU const_value
 	map_const ILEX_SHRINE_VAULT,             10,  9
 	map_const TIN_TOWER_3F,                  10,  9
 	map_const TIN_TOWER_4F,                  10,  9
+	map_const OLIVINE_CITY,            20,  9
+	map_const CIANWOOD_CITY,           20,  9
+	map_const MAHOGANY_TOWN,           20, 18
+	map_const BLACKTHORN_CITY,         20, 18
+	map_const ROUTE_35,                10, 27
+	map_const NATIONAL_PARK,           10,  9
+	map_const ROUTE_38,                30,  9
+	map_const ROUTE_39,                10, 27
+	map_const ROUTE_40,                30,  9
+	map_const ROUTE_41,                10, 27
+	map_const ROUTE_42,                30,  9
+	map_const ROUTE_43,                10, 27
+	map_const ROUTE_44,                30,  9
+	map_const ROUTE_45,                10, 27
+	map_const ROUTE_46,                10, 27
+	map_const LAKE_OF_RAGE,            30,  9
+	map_const RUINS_OF_ALPH,           10,  9
+	map_const DRAGON_DEN,              10,  9
+	map_const ICE_PATH_1F,             10,  9
+	map_const ICE_PATH_B1F,            10,  9
+	map_const WHIRL_ISLANDS_1F,        10,  9
+	map_const DARK_CAVE,               10,  9
+	map_const UNION_CAVE_1F,           20, 18
+	map_const UNION_CAVE_B1F,          10,  9
+	map_const OLIVINE_POKECENTER,       5,  4
+	map_const OLIVINE_MART,             6,  4
+	map_const OLIVINE_GYM,              5,  8
+	map_const OLIVINE_LIGHTHOUSE,      10,  9
+	map_const CIANWOOD_POKECENTER,      5,  4
+	map_const CIANWOOD_MART,            6,  4
+	map_const CIANWOOD_GYM,             5,  8
+	map_const CIANWOOD_PHARMACY,        4,  4
+	map_const MAHOGANY_POKECENTER,      5,  4
+	map_const MAHOGANY_MART,            6,  4
+	map_const MAHOGANY_GYM,             5,  8
+	map_const BLACKTHORN_POKECENTER,    5,  4
+	map_const BLACKTHORN_MART,          6,  4
+	map_const BLACKTHORN_GYM,           5,  8
 DEF NUM_MAPS EQU const_value
 
 ; Indoor maps, such as houses, use this as the Map ID in their exit warps

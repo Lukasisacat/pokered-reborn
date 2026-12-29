@@ -13,7 +13,7 @@ DoorTileIDPointers:
 	dbw FACILITY,    .FacilityDoorTileIDs
 		dbw PLATEAU, .PlateauDoorTileIDs
 	dbw JOHTO, .JohtoDoorTileIDs
-	dbw JOHTO_MODERN, .JohtoDoorTileIDs
+	dbw JOHTO_MODERN, .JohtoModernDoorTileIDs
 	dbw PLAYERS_ROOM, .PlayersRoomDoorTileIDs
 	dbw JOHTO_HOUSE, .JohtoHouseDoorTileIDs
 	dbw JOHTO_PLAYERS_HOUSE, .JohtoPlayersHouseDoorTileIDs
@@ -72,6 +72,9 @@ ENDM
 
 .JohtoDoorTileIDs:
 	door_tiles $06, $07, $27, $28, $29, $2a, $2d, $37, $38, $39, $3a, $40, $46, $47
+
+.JohtoModernDoorTileIDs:
+	door_tiles $06, $07, $27, $28, $29, $2a, $2d, $35, $37, $38, $39, $3a, $40, $46, $47
 
 .PlayersRoomDoorTileIDs:
 	door_tiles

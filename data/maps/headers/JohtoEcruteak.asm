@@ -3,8 +3,10 @@
 	connection south, Route36, ROUTE_36, -10
 	end_map_header
 
-	map_header EcruteakCity, ECRUTEAK_CITY, JOHTO, SOUTH
+	map_header EcruteakCity, ECRUTEAK_CITY, JOHTO, SOUTH | WEST | EAST
 	connection south, Route37, ROUTE_37, 5
+	connection west, Route38, ROUTE_38, 5
+	connection east, Route42, ROUTE_42, 1
 	end_map_header
 
 	map_header EcruteakPokecenter1F, ECRUTEAK_POKECENTER_1F, JOHTO_POKECENTER, 0

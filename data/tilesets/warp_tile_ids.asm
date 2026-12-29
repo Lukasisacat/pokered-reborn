@@ -33,7 +33,7 @@ WarpTileIDPointers:
 	dw .PlateauWarpTileIDs
 	dw .RadioTowerWarpTileIDs
 	dw .JohtoWarpTileIDs
-	dw .JohtoWarpTileIDs
+	dw .JohtoModernWarpTileIDs
 	dw .PlayersRoomWarpTileIDs
 	dw .JohtoHouseWarpTileIDs
 	dw .JohtoPlayersHouseWarpTileIDs
@@ -115,6 +115,9 @@ WarpTileIDPointers:
 .JohtoWarpTileIDs:
 	warp_tiles $06, $07, $27, $28, $29, $2a, $2d, $37, $38, $39, $3a, $40, $46, $47
 
+.JohtoModernWarpTileIDs:
+	warp_tiles $06, $07, $27, $28, $29, $2a, $2d, $35, $37, $38, $39, $3a, $40, $46, $47
+
 .PlayersRoomWarpTileIDs:
 	warp_tiles ; end
 
@@ -140,7 +143,7 @@ WarpTileIDPointers:
 	warp_tiles $04, $14
 
 .JohtoCaveWarpTileIDs:
-	warp_tiles $22, $23, $28, $29, $32, $33, $38, $39
+	warp_tiles $01, $22, $23, $28, $29, $32, $33, $38, $39
 
 .JohtoRadioTowerWarpTileIDs:
 	warp_tiles $02, $0c, $0d, $0e, $0f, $12, $1c, $1d, $1e, $1f

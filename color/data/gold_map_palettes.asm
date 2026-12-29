@@ -263,6 +263,9 @@ GoldMapGroupTable:
 	db $03, $03, $03, $0b, $0b, $18, $18, $0a, $0a, $04, $04, $04, $04, $03, $03, $03
 	db $1a, $18, $18, $03, $03, $03, $03 ; ROUTE_33_AZALEA_GATE, ILEX_FOREST, ILEX_SHRINE, ILEX_SHRINE_VAULT, TIN_TOWER_3F, TIN_TOWER_4F
 
+	db $1a, $1a, $04, $04, $0b, $0a, $04, $1a, $1a, $1a, $04, $04, $04, $04, $18, $03
+	db $0a, $03, $03, $03, $03, $03, $03, $03, $1a, $1a, $1a, $03, $1a, $1a, $1a, $1a
+	db $04, $04, $04, $04, $04, $04
 	ASSERT GoldMapEnvironmentTable - GoldMapGroupTable == NUM_MAPS
 
 GoldMapEnvironmentTable:
@@ -284,6 +287,9 @@ GoldMapEnvironmentTable:
 	db $03, $03, $03, $04, $03, $03, $03, $03, $03, $03, $03, $03, $03, $03, $03, $03
 	db $07, $07, $04, $03, $03, $03, $03, $03, $02, $01, $03, $03, $03, $07, $07, $07
 	db $06, $03, $03, $07, $07, $07, $07 ; ROUTE_33_AZALEA_GATE, ILEX_FOREST, ILEX_SHRINE, ILEX_SHRINE_VAULT, TIN_TOWER_3F, TIN_TOWER_4F
+	db $01, $01, $01, $01, $02, $02, $02, $02, $02, $02, $02, $02, $02, $02, $02, $02
+	db $02, $07, $07, $07, $04, $04, $04, $04, $03, $03, $03, $07, $03, $03, $03, $03
+	db $03, $03, $03, $03, $03, $03
 
 GoldMapEnvironmentTableEnd:
 	ASSERT GoldMapEnvironmentTableEnd - GoldMapEnvironmentTable == NUM_MAPS
