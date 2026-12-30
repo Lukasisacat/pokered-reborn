@@ -8,6 +8,9 @@ PlayBattleMusic::
 	call DelayFrame
 	ld c, 0 ; BANK(Music_GymLeaderBattle)
 	ld b, 0 ; not a Johto map
+	ld a, [wCurMap + 1]
+	and a
+	jr nz, .isJohtoMap
 	ld a, [wCurMap]
 	cp ROUTE_26
 	jr c, .checkExtraJohto

@@ -1,4 +1,7 @@
 PrintBenchGuyText:
+	ld a, [wCurMap + 1]
+	and a
+	ret nz
 	call EnableAutoTextBoxDrawing
 	ld hl, BenchGuyTextPointers
 	ld a, [wCurMap]

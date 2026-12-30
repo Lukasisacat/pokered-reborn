@@ -20,7 +20,7 @@ TryDoWildEncounter:
 	and a
 	jr z, .next
 	dec a
-	jr z, .lastRepelStep
+	jp z, .lastRepelStep
 	ld [wRepelRemainingSteps], a
 .next
 ; determine if wild pokemon can appear in the half-block we're standing in
@@ -38,12 +38,27 @@ TryDoWildEncounter:
 ; even if not in grass/water, standing anywhere we can encounter pokemon
 ; so long as the map is "indoor" and has wild pokemon defined.
 ; ...as long as it's not Viridian Forest or Safari Zone.
+	ld a, [wCurMap + 1]
+	and a
+	jr z, .legacyIndoorCheck
+	ld a, [wCurMapTileset]
+	and a ; outside tileset (OVERWORLD)
+	jp z, .CantEncounter2
+	cp JOHTO
+	jp z, .CantEncounter2
+	cp JOHTO_MODERN
+	jp z, .CantEncounter2
+	cp PLATEAU
+	jp z, .CantEncounter2
+	jr .checkNotForest
+.legacyIndoorCheck
 	ld a, [wCurMap]
 	cp FIRST_INDOOR_MAP ; is this an indoor map?
 	jr c, .CantEncounter2
+.checkNotForest
 	ld a, [wCurMapTileset]
 	cp FOREST ; Viridian Forest/Safari Zone
-	jr z, .CantEncounter2
+	jp z, .CantEncounter2
 	ld a, [wGrassRate]
 .CanEncounter
 ; compare encounter chance with a random number to determine if there will be an encounter

@@ -6,6 +6,9 @@ PrepareForSpecialWarp::
 	res BIT_FLY_OR_DUNGEON_WARP, [hl]
 	jr z, .debugNewGameWarp
 	ld a, [wDestinationMap]
+	ld b, a
+	ld a, [wDestinationMap + 1]
+	ld c, a
 	jr .next
 .debugNewGameWarp
 	bit BIT_DEBUG_MODE, [hl]
@@ -15,8 +18,9 @@ PrepareForSpecialWarp::
 	; This is called by OakSpeech during StartNewGame and
 	; loads the first warp event for the specified map index.
 	ld a, PALLET_TOWN
-.next
 	ld b, a
+	ld c, 0
+.next
 	ld a, [wStatusFlags3]
 	and a ; ???
 	jr nz, .next2
@@ -26,10 +30,8 @@ PrepareForSpecialWarp::
 	bit BIT_DUNGEON_WARP, [hl]
 	ret nz
 	ld [wLastMap], a
-	push af
-	xor a
+	ld a, c
 	ld [wLastMap + 1], a
-	pop af
 	ret
 
 LoadSpecialWarpData:

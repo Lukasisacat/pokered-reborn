@@ -21,10 +21,8 @@ SetLastBlackoutMap:
 .notresthouse
 	ld a, [wLastMap]
 	ld [wLastBlackoutMap], a
-	push af
-	xor a
+	ld a, [wLastMap + 1]
 	ld [wLastBlackoutMap + 1], a
-	pop af
 .done
 	pop hl
 	ret
