@@ -34,11 +34,12 @@ _JohtoHouse9DaughterText::
 	done
 
 _JohtoHouse10NeighborText::
-	text "A strange POKéMON"
-	line "stood near VIOLET."
-	para "It looked like it"
-	line "came from a raw"
-	cont "older JOHTO."
+	text "A MARILL stood in"
+	line "the dry grass"
+	cont "near VIOLET."
+	para "NIHON brought it"
+	line "here with the"
+	cont "shift."
 	done
 
 _JohtoHouse10GrampsText::
@@ -51,12 +52,12 @@ _JohtoHouse10GrampsText::
 	done
 
 _JohtoHouse11GirlText::
-	text "My grandma says"
-	line "the wind carries"
-	cont "old things back."
-	para "Then a ROCKET"
-	line "grunt ran past"
-	cont "toward ILEX."
+	text "The trees lean"
+	line "toward ILEX"
+	cont "since the pulse."
+	para "A ROCKET grunt"
+	line "ran past toward"
+	cont "the forest."
 	done
 
 _JohtoHouse12GrampsText::
@@ -105,8 +106,8 @@ _JohtoHouse1MomText::
 
 _JohtoMartClerkText::
 	text "Sell items?"
-	line "Stock up before"
-	cont "the roads change."
+	line "POTION and POKé"
+	cont "BALL are here."
 	done
 
 _JohtoMartYoungsterText::
@@ -183,8 +184,10 @@ _JohtoSchoolGameboyKid2Text::
 _JohtoSchoolYoungster2Text::
 	text "A sage from SPROUT"
 	line "TOWER came here."
-	para "He said the tower"
-	line "can calm Celebi."
+	para "He said ILEX must"
+	line "go dark before"
+	cont "TIN TOWER can"
+	cont "calm CELEBI."
 	done
 
 _JohtoSchoolNotebookText::
@@ -263,8 +266,9 @@ _AzaleaGymBugCatcher3Text::
 _AzaleaGymTwin1Text::
 	text "BUG POKéMON"
 	line "are scary!"
-	para "But BUGSY is"
-	line "nice to us."
+	para "BUGSY let us"
+	line "watch him train"
+	cont "on the new grass."
 	done
 
 _AzaleaGymTwin2Text::
@@ -327,8 +331,9 @@ _GoldenrodGymGuideText::
 	text "WHITNEY is the"
 	line "GYM LEADER of"
 	cont "GOLDENROD."
-	para "She favors"
-	line "NORMAL POKéMON."
+	para "Her NORMAL team"
+	line "falls fast to"
+	cont "FIGHTING moves."
 	done
 
 _SproutTower1FElderText::
@@ -380,17 +385,18 @@ _SproutTower1FSageText::
 
 _SproutTower1FItemText::
 	text "The ball is empty."
-	line "Someone climbed"
-	cont "here first."
+	line "A torn wrapper"
+	cont "reads Silph Co."
 	done
 
 _SproutTower2FSageText::
-	text "Train here and"
-	line "your POKéMON will"
-	cont "grow strong."
-	para "But do not let"
-	line "the radio pulse"
-	cont "break your calm."
+	text "The upper floor"
+	line "is quiet enough"
+	cont "to train."
+	para "Keep below the"
+	line "relay pulse or"
+	cont "your team will"
+	cont "lose focus."
 	done
 
 _SproutTower2FSage2Text::
@@ -552,11 +558,12 @@ _SlowpokeWellB1FItemText::
 	done
 
 _GoldenrodDeptStore1FClerkText::
-	text "This is GOLDENROD"
-	line "DEPT. STORE."
-	para "Check your list."
-	line "We sell JOHTO"
-	cont "goods!"
+	text "GOLDENROD DEPT."
+	line "STORE, floor 1."
+	para "Battle items sit"
+	line "on floor 2. The"
+	cont "elevator shaft is"
+	cont "bent shut."
 	done
 
 _GoldenrodDeptStore1FGirlText::
@@ -778,10 +785,10 @@ _VioletPokecenterNurseText::
 	done
 
 _VioletMartClerkText::
-	text "Welcome! Need"
-	line "supplies?"
-	para "We have many"
-	line "useful items."
+	text "POTION, ANTIDOTE"
+	line "are in stock."
+	para "The road north"
+	line "keeps changing."
 	done
 
 _Route37SignText::
@@ -793,8 +800,11 @@ _Route37SignText::
 	done
 
 _Route37YoungsterBattleText::
-	text "Hey! Wanna see"
-	line "my POKéMON?"
+	text "The trees here"
+	line "lean toward TIN"
+	cont "TOWER now."
+	para "My team guards"
+	line "the road. Battle!"
 	done
 
 _Route37EndBattleText::
@@ -811,8 +821,10 @@ _Route37YoungsterAfterBattleText::
 	done
 
 _Route37BugCatcherBattleText::
-	text "My POKéMON are"
-	line "full of energy!"
+	text "My BUG POKéMON"
+	line "came out with"
+	cont "the new grass."
+	para "Battle!"
 	done
 
 _Route37BugCatcherAfterBattleText::
@@ -835,11 +847,13 @@ _EcruteakCityGramps1Text::
 	done
 
 _EcruteakCityGramps2Text::
-	text "Two towers stood"
-	line "here long ago."
-	para "The BURNED TOWER"
-	line "is a scar."
-	cont "TIN TOWER is hope."
+	text "The BURNED TOWER"
+	line "still stands as"
+	cont "an old scar."
+	para "TIN TOWER hums"
+	line "with ILEX. The"
+	cont "sages focus the"
+	cont "GS Ball there."
 	done
 
 _EcruteakCityLassText::
@@ -874,34 +888,45 @@ _EcruteakCityRocketLeaveText::
 
 _EcruteakCitySignText::
 	text "ECRUTEAK CITY"
-	line "Two towers. One"
-	cont "burden."
+	line "TIN TOWER hums"
+	cont "with ILEX. The"
+	cont "BURNED TOWER"
+	cont "stays silent."
 	done
 
 _EcruteakTinTowerSignText::
 	text "TIN TOWER"
-	line "A focus for"
-	cont "Celebi's power."
+	line "Focuses Celebi's"
+	cont "call. Bring the"
+	cont "GS Ball here."
 	done
 
 _EcruteakDanceTheaterSignText::
 	text "DANCE THEATER"
-	line "The Kimono"
-	cont "Girls dance."
+	line "Kimono Girls keep"
+	cont "TIN TOWER tuning"
+	cont "notes inside."
 	done
 
 _EcruteakBurnedTowerSignText::
 	text "BURNED TOWER"
-	line "A ruined old"
-	cont "tower."
+	line "Old scar. ROCKET"
+	cont "gear still hums"
+	cont "in the ashes."
 	done
 
 _EcruteakPokecenterSignText::
 	text "POKéMON CENTER"
+	line "Heal your team."
+	cont "The nurse says"
+	cont "this room blocks"
+	cont "the ILEX noise."
 	done
 
 _EcruteakMartSignText::
 	text "ECRUTEAK MART"
+	line "ESCAPE ROPE and"
+	cont "REVIVE in stock."
 	done
 
 _EcruteakPokecenterPokefanMText::
@@ -923,19 +948,17 @@ _EcruteakPokecenterCooltrainerFText::
 	done
 
 _EcruteakMartSuperNerdText::
-	text "This MART has"
-	line "what TRAINERs"
-	cont "need."
-	para "ESCAPE ROPE helps"
-	line "when a cave"
+	text "ESCAPE ROPE helps"
+	line "when ICE PATH"
 	cont "changes shape."
+	para "We also stock"
+	line "ANTIDOTE."
 	done
 
 _EcruteakMartGrannyText::
-	text "Take care on"
-	line "ROUTE 37."
-	para "The trees there"
-	line "lean toward TIN"
+	text "ROUTE 37 is west."
+	line "The trees there"
+	cont "lean toward TIN"
 	cont "TOWER now."
 	done
 
@@ -993,9 +1016,9 @@ _DanceTheaterRocket2AfterBattleText::
 	done
 
 _DanceTheaterEndBattleText::
-	text "TEAM ROCKET is"
-	line "blasting off"
-	cont "again!"
+	text "The calibration!"
+	line "The coils are"
+	cont "ruined!"
 	prompt
 
 _DanceTheaterGrannyNotYetText::
@@ -1007,9 +1030,8 @@ _DanceTheaterGrannyNotYetText::
 	done
 
 _DanceTheaterGrannyThanksText::
-	text "Thank you!"
-	line "You saved the"
-	cont "dance."
+	text "You saved the"
+	line "dance."
 	para "The sages can"
 	line "use these notes"
 	cont "at TIN TOWER."
@@ -1032,7 +1054,8 @@ _DanceTheaterGrannyAfterText::
 	line "the sages can"
 	cont "align the GS Ball"
 	cont "at TIN TOWER."
-	para "Thank you."
+	para "Go to TIN TOWER"
+	line "in ECRUTEAK."
 	done
 
 _DanceTheaterGrannyAfterLiveText::

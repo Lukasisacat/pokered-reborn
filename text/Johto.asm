@@ -91,20 +91,23 @@ _CherrygroveCityFisherText::
 
 _CherrygroveCitySignText::
 	text "CHERRYGROVE CITY"
-	line "Roads change."
-	cont "Stay alert."
+	line "South gate leads"
+	cont "to ROUTE 29. The"
+	cont "east road bends."
 	done
 
 _CherrygroveCityMartSignText::
 	text "POKéMON MART"
-	line "Stock up before"
-	cont "the next bend."
+	line "Restock here. The"
+	cont "road north hides"
+	cont "more tall grass."
 	done
 
 _CherrygroveCityPokecenterSignText::
 	text "POKéMON CENTER"
-	line "Heal your team"
-	cont "while you can."
+	line "Heal your team."
+	cont "ROUTE 29's tall"
+	cont "grass moved west."
 	done
 
 
@@ -117,15 +120,15 @@ _Route29CooltrainerMText::
 	done
 
 _Route29YoungsterBattleText::
-	text "You're not from"
-	line "this road!"
+	text "The road bent"
+	line "west at dawn."
 	para "Nobody passes"
 	line "without a battle."
 	done
 
 _Route29EndBattleText::
-	text "Darn!"
-	line "I lost!"
+	text "Darn! The road"
+	line "shifted on me!"
 	prompt
 
 _Route29YoungsterAfterBattleText::
@@ -151,10 +154,10 @@ _Route29FisherText::
 	done
 
 _Route29JrTrainerMBattleText::
-	text "My POKéMON and I"
-	line "trained all day!"
-	para "Let's see who's"
-	line "stronger!"
+	text "I mapped the"
+	line "new grass all"
+	cont "day. Let me"
+	cont "test your team!"
 	done
 
 _Route29JrTrainerMAfterBattleText::
@@ -173,9 +176,10 @@ _Route29SignText::
 
 _Route29TipsSignText::
 	text "TRAINER TIPS"
-	line "If the road"
-	cont "bends, trust"
-	cont "your map."
+	line "ROUTE 29 grass"
+	cont "moved west."
+	para "Check your map"
+	line "before you train."
 	done
 
 
@@ -188,14 +192,14 @@ _Route30Youngster1Text::
 	done
 
 _Route30Youngster2BattleText::
-	text "My RATTATA is"
-	line "hungry and mean!"
-	para "Battle us!"
+	text "My RATTATA got"
+	line "bold after the"
+	cont "shift. Battle us!"
 	done
 
 _Route30EndBattleText::
-	text "Aww!"
-	line "No fair!"
+	text "Aww! RATTATA"
+	line "ran off!"
 	prompt
 
 _Route30Youngster2AfterBattleText::
@@ -214,9 +218,9 @@ _Route30Youngster3Text::
 	done
 
 _Route30FisherBattleText::
-	text "My POLIWAG and"
-	line "I are waiting!"
-	para "Battle us!"
+	text "My POLIWAG"
+	line "swam in from a"
+	cont "new stream. Fight!"
 	done
 
 _Route30FisherAfterBattleText::
@@ -259,9 +263,9 @@ _Route31YoungsterText::
 	done
 
 _Route31CooltrainerMBattleText::
-	text "A new face!"
-	line "Show me what"
-	cont "you can do!"
+	text "You came up the"
+	line "shifted road."
+	cont "Battle me!"
 	done
 
 _Route31EndBattleText::
@@ -277,17 +281,16 @@ _Route31CooltrainerMAfterBattleText::
 	done
 
 _Route31GirlBattleText::
-	text "I like flowers,"
-	line "but battles are"
-	cont "more fun!"
+	text "The flowers here"
+	line "bloomed wrong."
+	cont "Battle me!"
 	done
 
 _Route31GirlAfterBattleText::
-	text "Hee hee!"
-	line "That was fun!"
-	para "The flowers here"
-	line "bloomed in the"
-	cont "wrong season."
+	text "The flowers here"
+	line "bloomed out of"
+	cont "season since the"
+	cont "shift. Good fight!"
 	done
 
 _Route31SignText::
@@ -357,38 +360,41 @@ _VioletCityGymSignText::
 	text "VIOLET CITY"
 	line "POKéMON GYM"
 	cont "LEADER: FALKNER"
-	para "The Elegant"
-	line "Master of Flying"
-	cont "POKéMON!"
+	para "Flying POKéMON."
+	line "Bring ROCK or"
+	cont "ELECTRIC moves."
 	done
 
 _VioletCityTowerSignText::
 	text "SPROUT TOWER"
-	line "A tall tower"
-	cont "built long ago."
-	para "Sages train and"
-	line "listen inside."
+	line "Sages climb to"
+	cont "steady wild"
+	cont "POKéMON."
+	para "The ILEX pulse"
+	line "now breaks their"
+	cont "focus."
 	done
 
 _VioletCitySchoolSignText::
 	text "TRAINER SCHOOL"
-	line "Learn to raise"
-	cont "POKéMON!"
-	para "No running in"
-	line "the halls!"
+	line "Closed today."
+	cont "The east wall"
+	cont "opens on a"
+	cont "Nihon field."
 	done
 
 
 _Route36YoungsterBattleText::
-	text "Hey, you!"
-	line "You can't walk"
-	cont "past me!"
-	para "Let's battle!"
+	text "This path moved"
+	line "east last night."
+	cont "You still cannot"
+	cont "pass me!"
 	done
 
 _Route36EndBattleText::
-	text "No fair!"
-	line "You got lucky!"
+	text "No fair! The"
+	line "shift tripped"
+	cont "my team!"
 	prompt
 
 _Route36YoungsterAfterBattleText::
@@ -401,10 +407,9 @@ _Route36YoungsterAfterBattleText::
 	done
 
 _Route36CooltrainerFBattleText::
-	text "Hey! Battle"
-	line "me right now!"
-	para "My POKéMON are"
-	line "ready!"
+	text "I trained on the"
+	line "new grass all"
+	cont "morning. Battle!"
 	done
 
 _Route36CooltrainerFAfterBattleText::
@@ -448,9 +453,10 @@ _Route36SignText::
 
 _Route36Tips2SignText::
 	text "TRAINER TIPS"
-	line "A calm POKéMON"
-	cont "is easier to"
-	cont "catch."
+	line "PARLYZ or SLEEP"
+	cont "makes wild"
+	cont "POKéMON easier"
+	cont "to catch."
 	done
 
 _Route36RuinsSignText::
@@ -464,10 +470,10 @@ _Route36RuinsSignText::
 
 
 _Route32FisherBattleText::
-	text "Hey, kid!"
-	line "Wanna see my"
-	cont "POKéMON?"
-	para "Here they come!"
+	text "The river moved"
+	line "south at dawn."
+	cont "My water team"
+	cont "is ready!"
 	done
 
 _Route32EndBattleText::
@@ -484,10 +490,9 @@ _Route32FisherAfterBattleText::
 	done
 
 _Route32YoungsterBattleText::
-	text "I'm on a trip"
-	line "all over JOHTO."
-	para "Let's battle to"
-	line "pass the time!"
+	text "I am mapping"
+	line "the shifted"
+	cont "roads. Battle me!"
 	done
 
 _Route32YoungsterAfterBattleText::
@@ -499,13 +504,10 @@ _Route32YoungsterAfterBattleText::
 	done
 
 _Route32CooltrainerMText::
-	text "I'm resting my"
-	line "feet."
-	para "That tower looks"
-	line "tall from here."
-	para "The road to"
-	line "AZALEA is shorter"
-	cont "than it was."
+	text "I walked ROUTE 32"
+	line "until the road"
+	cont "looped back. Now"
+	cont "I rest my feet."
 	done
 
 _Route32GirlText::
@@ -532,22 +534,24 @@ _Route32RuinsSignText::
 
 _Route32UnionSignText::
 	text "UNION CAVE"
-	line "It goes deep"
-	cont "underground."
-	para "Bring a strong"
-	line "POKéMON!"
+	line "Connects to ROUTE"
+	cont "33. ROCKET grunts"
+	cont "carried coils"
+	cont "through it."
 	done
 
 _Route32PokecenterSignText::
 	text "POKéMON CENTER"
-	line "Rest your tired"
-	cont "POKéMON here!"
+	line "Heal before the"
+	cont "SLOWPOKE WELL"
+	cont "path."
 	done
 
 
 _Route33HikerBattleText::
-	text "Hm? A TRAINER!"
-	line "Let's battle!"
+	text "The pass to"
+	line "AZALEA opened"
+	cont "overnight. Battle!"
 	done
 
 _Route33EndBattleText::
@@ -564,9 +568,10 @@ _Route33HikerAfterBattleText::
 	done
 
 _Route33YoungsterBattleText::
-	text "Hey hey!"
-	line "I was waiting"
-	cont "for a TRAINER!"
+	text "I was counting"
+	line "grass patches"
+	cont "until you came."
+	cont "Battle!"
 	done
 
 _Route33YoungsterAfterBattleText::
@@ -646,9 +651,9 @@ _AzaleaTownGymSignText::
 	text "AZALEA TOWN"
 	line "POKéMON GYM"
 	cont "LEADER: BUGSY"
-	para "The Walking"
-	line "Bug POKéMON"
-	cont "Fanatic!"
+	para "BUG POKéMON."
+	line "FIRE and FLYING"
+	cont "moves hurt them."
 	done
 
 _AzaleaTownWellSignText::
@@ -667,9 +672,10 @@ _AzaleaTownIlexSignText::
 
 
 _Route34YoungsterBattleText::
-	text "I'm bored!"
-	line "Battle me, OK?"
-	para "Come on!"
+	text "GOLDENROD's"
+	line "radio is noisy"
+	cont "today. Battle me"
+	cont "to pass time!"
 	done
 
 _Route34EndBattleText::
@@ -687,9 +693,10 @@ _Route34YoungsterAfterBattleText::
 	done
 
 _Route34GirlBattleText::
-	text "I'm walking to"
-	line "GOLDENROD CITY."
-	para "Battle me first?"
+	text "I am walking to"
+	line "GOLDENROD. The"
+	cont "road bent north."
+	cont "Battle first?"
 	done
 
 _Route34GirlAfterBattleText::
@@ -702,11 +709,12 @@ _Route34GirlAfterBattleText::
 	done
 
 _Route34GamblerText::
-	text "I feel lucky"
-	line "today!"
-	para "ROCKET grunts"
-	line "came up from the"
-	cont "well with boxes."
+	text "I bet on the road"
+	line "staying still."
+	cont "Lost. ROCKET"
+	cont "grunts hauled"
+	cont "boxes out of the"
+	cont "well."
 	done
 
 _Route34CooltrainerMText::
@@ -733,7 +741,7 @@ _Route34TipsSignText::
 _Route34DayCareSignText::
 	text "DAY-CARE"
 	line "We raise POKéMON"
-	cont "with care."
+	cont "for a small fee."
 	para "The yard moved"
 	line "east last night."
 	done
@@ -758,12 +766,12 @@ _GoldenrodCityMiddleAgedManText::
 	done
 
 _GoldenrodCityGrampsText::
-	text "The city changes,"
-	line "but the people"
-	cont "stay kind."
-	para "Still, lock your"
-	line "door tonight."
-	cont "ROCKET is here."
+	text "The radio static"
+	line "is getting"
+	cont "louder."
+	para "Lock your door"
+	line "tonight. ROCKET"
+	cont "is here."
 	done
 
 _GoldenrodCityLittleGirlText::
@@ -801,25 +809,27 @@ _GoldenrodCityRadioSignText::
 _GoldenrodCityDeptSignText::
 	text "GOLDENROD DEPT."
 	line "STORE"
-	para "Everything a"
-	line "TRAINER needs!"
+	para "Battle items sit"
+	line "on floor 2. The"
+	cont "elevator shaft is"
+	cont "bent shut."
 	done
 
 _GoldenrodCityGymSignText::
 	text "GOLDENROD CITY"
 	line "POKéMON GYM"
 	cont "LEADER: WHITNEY"
-	para "The Incredibly"
-	line "Pretty Girl"
-	cont "POKéMON user!"
+	para "NORMAL POKéMON."
+	line "Bring FIGHTING"
+	cont "moves."
 	done
 
 
 _Route27CooltrainerMBattleText::
-	text "Hold it!"
-	line "This road is for"
-	cont "serious TRAINERs!"
-	para "Prove yourself!"
+	text "The road east"
+	line "ends in a Nihon"
+	cont "field. Only strong"
+	cont "TRAINERs pass!"
 	done
 
 _Route27EndBattleText::
@@ -836,9 +846,10 @@ _Route27CooltrainerMAfterBattleText::
 	done
 
 _Route27CooltrainerFBattleText::
-	text "You there!"
-	line "Care for a quick"
-	cont "battle?"
+	text "I am checking"
+	line "the shifted"
+	cont "road for ROCKET"
+	cont "tracks. Battle?"
 	done
 
 _Route27CooltrainerFAfterBattleText::
@@ -851,10 +862,12 @@ _Route27CooltrainerFAfterBattleText::
 	done
 
 _Route27YoungsterText::
-	text "They say a great"
-	line "TRAINER lives"
-	cont "in PALLET TOWN."
-	para "Way out west!"
+	text "A quiet kid left"
+	line "PALLET TOWN over"
+	cont "the mountains."
+	para "His name is RED."
+	line "He carries no"
+	cont "extra words."
 	done
 
 _Route27SuperNerdText::
@@ -874,31 +887,32 @@ _Route27SignText::
 
 
 _Route26CooltrainerMBattleText::
-	text "Hey, you!"
-	line "Want to see what"
-	cont "I've got?"
-	para "Let's battle!"
+	text "I patrol this"
+	line "road to the"
+	cont "LEAGUE. Show me"
+	cont "your team!"
 	done
 
 _Route26EndBattleText::
-	text "Tch!"
-	line "I need more"
-	cont "training!"
+	text "Tch! The shifted"
+	line "road tricked"
+	cont "me again!"
 	prompt
 
 _Route26CooltrainerMAfterBattleText::
 	text "This road is"
-	line "quiet."
-	para "A fine place to"
-	line "train. The path"
-	cont "keeps shifting."
+	line "quiet now."
+	para "I rest here"
+	line "between patrols."
+	cont "The path shifts"
+	cont "by the hour."
 	done
 
 _Route26CooltrainerFBattleText::
-	text "I'm training for"
-	line "my next GYM"
-	cont "battle!"
-	para "Warm me up!"
+	text "I am training"
+	line "for the LEAGUE"
+	cont "on this moving"
+	cont "road. Battle!"
 	done
 
 _Route26CooltrainerFAfterBattleText::
@@ -907,7 +921,8 @@ _Route26CooltrainerFAfterBattleText::
 	cont "strategy!"
 	para "The sages in"
 	line "ECRUTEAK know"
-	cont "how to calm it."
+	cont "how to steady"
+	cont "the ILEX pulse."
 	done
 
 _Route26YoungsterText::
@@ -930,6 +945,7 @@ _Route26SignText::
 	text "ROUTE 26"
 	line "POKéMON LEAGUE"
 	cont "is ahead."
-	para "Good luck!"
+	para "Pack healing"
+	line "items first."
 	done
 

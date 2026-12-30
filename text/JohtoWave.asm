@@ -43,8 +43,10 @@ _OlivinecityFisherText::
 
 _OlivinecitySignText::
 	text "OLIVINE CITY"
-	line "The harbor town"
-	cont "on the Nihon edge."
+	line "ROUTE 40 floods"
+	cont "at night now."
+	para "The ferry dock"
+	line "stands empty."
 	done
 
 _OlivinecityMartSignText::
@@ -55,8 +57,9 @@ _OlivinecityMartSignText::
 
 _OlivinecityPokecenterSignText::
 	text "POKéMON CENTER"
-	line "Rest here before"
-	cont "the sea roads."
+	line "Heal before ROUTE"
+	cont "40. The sea path"
+	cont "floods at night."
 	done
 
 _CianwoodcityGrampsText::
@@ -106,8 +109,9 @@ _CianwoodcitySignText::
 _CianwoodcityPharmacySignText::
 	text "CIANWOOD"
 	line "PHARMACY"
-	para "BURN HEAL made"
-	line "fresh here."
+	para "BURN HEAL mixed"
+	line "from Nihon herbs."
+	cont "Ask inside."
 	done
 
 _CianwoodcityGymSignText::
@@ -263,18 +267,20 @@ _BlackthorncityRocketText::
 
 _BlackthorncitySignText::
 	text "BLACKTHORN CITY"
-	line "Mountain town of"
-	cont "trainers."
-	para "The ice road"
-	line "opened last"
+	line "ICE PATH opened"
+	cont "in the cliff last"
 	cont "night."
+	para "The climb starts"
+	line "east of the GYM."
 	done
 
 _BlackthorncityDenSignText::
 	text "DRAGON'S DEN"
-	line "The elder sees"
-	cont "every stranger"
-	cont "who enters."
+	line "The elder keeps"
+	cont "old shrine notes."
+	para "He says ILEX"
+	line "coils and TIN"
+	cont "TOWER resonate."
 	done
 
 _BlackthorncityGymSignText::
@@ -315,11 +321,12 @@ _Route35YoungsterText::
 	done
 
 _Route35CooltrainerMText::
-	text "GOLDENROD's south."
-	line "If the radio in"
-	cont "your ear buzzes,"
+	text "GOLDENROD is"
+	line "just south."
+	para "If a radio in"
+	line "your ear buzzes,"
 	cont "the signal is off."
-	para "It means ROCKET"
+	para "That means ROCKET"
 	line "equipment is near."
 	done
 
@@ -362,8 +369,8 @@ _NationalparkYoungsterText::
 	cont "forest from NIHON."
 	para "BUG POKéMON hide"
 	line "in the tall grass."
-	cont "It is a fine place"
-	cont "to train."
+	cont "Keep a FIRE move"
+	cont "ready."
 	done
 
 _NationalparkGirlText::
@@ -379,10 +386,11 @@ _NationalparkGirlText::
 
 _NationalparkSignText::
 	text "NATIONAL PARK"
-	line "A quiet green"
-	cont "place."
-	para "North exits to"
-	line "ROUTE 36."
+	line "North exit to"
+	cont "ROUTE 36."
+	para "Nihon pines now"
+	line "grow past the"
+	cont "west fence."
 	done
 
 _Route38CooltrainerMText::
@@ -830,32 +838,36 @@ _RuinsofalphSignText::
 	line "Ancient walls"
 	cont "that hum with"
 	cont "the ILEX pulse."
-	para "The south field"
-	line "is still bare."
+	para "Grass in the"
+	line "south field has"
+	cont "not settled yet."
 	done
 
 _DragondenElderText::
-	text "You came through"
-	line "the ice and the"
-	cont "shifted road."
-	para "The dragon here"
-	line "sensed the pulse"
-	cont "from ILEX. Even"
-	cont "the cave bent."
-	para "Keep calm and"
-	line "train hard. The"
-	cont "mountain will"
-	cont "settle again."
+	text "The DRAGON here"
+	line "felt ILEX shake"
+	cont "the cliffs."
+	para "ILEX SHRINE is"
+	line "wired to a RADIO"
+	cont "relay. That coil"
+	cont "bends these caves."
+	para "Shut the relay"
+	line "down. Then take"
+	cont "the GS Ball to"
+	cont "TIN TOWER."
 	done
 
 _DragondenKeeperText::
 	text "The elder tests"
 	line "every trainer"
 	cont "who enters."
-	para "He says a calm"
-	line "heart can settle"
-	cont "a wild POKéMON."
-	cont "He is right."
+	para "He says the"
+	line "ROCKET relay at"
+	cont "ILEX pulls wild"
+	cont "POKéMON off path."
+	para "He will test you"
+	line "before he shares"
+	cont "the shrine notes."
 	done
 
 _Icepath1fHikerText::
@@ -997,10 +1009,10 @@ _OlivinegymLeaderText::
 	line "pulled wild"
 	cont "POKéMON into"
 	cont "the harbor."
-	para "My team and I"
-	line "keep the roads"
-	cont "safe. Show me"
-	cont "your strength!"
+	para "My STEEL team"
+	line "holds the dock."
+	cont "Show me your"
+	cont "strength!"
 	done
 
 _OlivinegymTrainerText::
@@ -1055,21 +1067,23 @@ _CianwoodgymLeaderText::
 	line "the cliff."
 	para "The shift shook"
 	line "the sea caves."
-	cont "My fighting"
+	cont "My FIGHTING"
 	cont "POKéMON love it."
-	para "A strong body"
-	line "keeps a clear"
-	cont "mind. Train with"
-	cont "me anytime!"
+	para "A ROCKET with a"
+	line "coil box ran to"
+	cont "WHIRL ISLANDS."
+	cont "I am watching."
+	para "Show me your"
+	line "strength first!"
 	done
 
 _CianwoodgymTrainerText::
-	text "Fighting moves"
-	line "hit hard and"
-	cont "never miss."
-	para "Normal attacks"
-	line "bounce off ROCK"
-	cont "POKéMON."
+	text "FIGHTING moves"
+	line "crush NORMAL and"
+	cont "ROCK POKéMON."
+	para "Watch out for"
+	line "PSYCHIC and"
+	cont "FLYING foes."
 	done
 
 _CianwoodgymGuideText::
@@ -1120,8 +1134,10 @@ _MahoganygymLeaderText::
 	line "the pond outside"
 	cont "in one night."
 	cont "Strange weather."
-	para "Bring a warm"
-	line "heart to battle."
+	para "You came for a"
+	line "battle? My ICE"
+	cont "will test your"
+	cont "team's speed."
 	done
 
 _MahoganygymTrainerText::
@@ -1151,11 +1167,11 @@ _BlackthornpokecenterYoungsterText::
 _BlackthornmartGrampsText::
 	text "ICE HEAL and"
 	line "SUPER REPEL are"
-	cont "flying off the"
-	cont "shelf."
-	para "The ICE PATH is"
-	line "just behind the"
-	cont "city."
+	cont "selling fast"
+	cont "since ICE PATH"
+	cont "opened."
+	para "Stock up before"
+	line "the climb."
 	done
 
 _BlackthorngymLeaderText::
@@ -1165,10 +1181,10 @@ _BlackthorngymLeaderText::
 	line "NIHON dragons"
 	cont "into my hills."
 	cont "They are wild."
-	para "A calm trainer"
-	line "earns their"
-	cont "trust. Show me"
-	cont "your calm!"
+	para "My DRAGON POKéMON"
+	line "will not fall to"
+	cont "a weak trainer."
+	cont "Show me your ICE!"
 	done
 
 _BlackthorngymTrainerText::
