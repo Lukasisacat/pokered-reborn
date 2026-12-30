@@ -791,6 +791,24 @@ WriteTownMapSpriteOAM:
 	ld c, l
 	pop hl
 
+WriteSymmetricMonPartySpriteOAM_Far::
+	call GetMonPartySpriteOAMArgs
+	jp WriteSymmetricMonPartySpriteOAM
+
+WriteAsymmetricMonPartySpriteOAM_Far::
+	call GetMonPartySpriteOAMArgs
+	jp WriteAsymmetricMonPartySpriteOAM
+
+GetMonPartySpriteOAMArgs:
+	ld c, $10
+	ld h, HIGH(wShadowOAM)
+	ldh a, [hPartyMonIndex]
+	swap a
+	ld l, a
+	add $10
+	ld b, a
+	ret
+
 WriteAsymmetricMonPartySpriteOAM:
 ; Writes 4 OAM blocks for a helix mon party sprite, since it does not have
 ; a vertical line of symmetry.

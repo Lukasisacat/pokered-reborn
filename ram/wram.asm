@@ -1497,7 +1497,7 @@ ENDU
 
 wOutwardSpiralTileMapPointer:: db
 
-wPartyMenuAnimMonEnabled::
+wPartyMenuAnimMonEnabled:: db
 ; non-zero when enabled. causes nest locations to blink on and off.
 ; the town selection cursor will blink regardless of what this value is
 wTownMapSpriteBlinkingEnabled:: db

@@ -234,21 +234,12 @@ UnusedPartyMonSpriteFunction:
 WriteMonPartySpriteOAM:
 ; Write the OAM blocks for the first animation frame into the OAM buffer and
 ; make a copy at wMonPartySpritesSavedOAM.
-	push af
-	ld c, $10
-	ld h, HIGH(wShadowOAM)
-	ldh a, [hPartyMonIndex]
-	swap a
-	ld l, a
-	add $10
-	ld b, a
-	pop af
 	cp ICON_HELIX << 2
 	jr z, .helix
-	call WriteSymmetricMonPartySpriteOAM
+	farcall WriteSymmetricMonPartySpriteOAM_Far
 	jr .makeCopy
 .helix
-	call WriteAsymmetricMonPartySpriteOAM
+	farcall WriteAsymmetricMonPartySpriteOAM_Far
 ; Make a copy of the OAM buffer with the first animation frame written so that
 ; we can flip back to it from the second frame by copying it back.
 .makeCopy
