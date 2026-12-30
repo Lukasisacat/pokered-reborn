@@ -469,6 +469,13 @@ DEF FIRST_INDOOR_MAP EQU const_value
 	map_const BLACKTHORN_POKECENTER,    5,  4
 	map_const BLACKTHORN_MART,          6,  4
 	map_const BLACKTHORN_GYM,           5,  8
+	map_const CHERRYGROVE_POKECENTER,   5,  4
+	map_const CHERRYGROVE_MART,         6,  4
+	map_const AZALEA_POKECENTER,        5,  4
+	map_const AZALEA_MART,              6,  4
+	map_const GOLDENROD_POKECENTER,     5,  4
+	map_const GOLDENROD_MART,           6,  4
+	map_const ECRUTEAK_GYM,             5,  8
 DEF NUM_MAPS EQU const_value
 
 ; Indoor maps, such as houses, use this as the Map ID in their exit warps

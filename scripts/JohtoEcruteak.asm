@@ -80,6 +80,7 @@ EcruteakCity_TextPointers:
 	dw_const EcruteakCityBurnedTowerSignText, TEXT_ECRUTEAKCITY_BURNED_TOWER_SIGN
 	dw_const EcruteakCityPokecenterSignText, TEXT_ECRUTEAKCITY_POKECENTER_SIGN
 	dw_const EcruteakCityMartSignText,       TEXT_ECRUTEAKCITY_MART_SIGN
+	dw_const EcruteakCityGymSignText,        TEXT_ECRUTEAKCITY_GYM_SIGN
 
 EcruteakCityGramps1Text:
 	text_far _EcruteakCityGramps1Text
@@ -141,6 +142,10 @@ EcruteakCityPokecenterSignText:
 
 EcruteakCityMartSignText:
 	text_far _EcruteakMartSignText
+	text_end
+
+EcruteakCityGymSignText:
+	text_far _EcruteakGymSignText
 	text_end
 
 
@@ -380,4 +385,31 @@ BurnedTower1F_TextPointers:
 
 BurnedTower1FFisherText:
 	text_far _BurnedTower1FFisherText
+	text_end
+
+
+EcruteakGym_Script:
+	jp EnableAutoTextBoxDrawing
+
+EcruteakGym_TextPointers:
+	def_text_pointers
+	dw_const EcruteakGymMortyText,    TEXT_ECRUTEAKGYM_MORTY
+	dw_const EcruteakGymTrainer1Text, TEXT_ECRUTEAKGYM_TRAINER1
+	dw_const EcruteakGymTrainer2Text, TEXT_ECRUTEAKGYM_TRAINER2
+	dw_const EcruteakGymGuideText,    TEXT_ECRUTEAKGYM_GUIDE
+
+EcruteakGymMortyText:
+	text_far _EcruteakGymMortyText
+	text_end
+
+EcruteakGymTrainer1Text:
+	text_far _EcruteakGymTrainer1Text
+	text_end
+
+EcruteakGymTrainer2Text:
+	text_far _EcruteakGymTrainer2Text
+	text_end
+
+EcruteakGymGuideText:
+	text_far _EcruteakGymGuideText
 	text_end

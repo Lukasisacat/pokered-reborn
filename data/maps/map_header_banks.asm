@@ -318,4 +318,11 @@ MapHeaderBanks::
 	db BANK(BlackthornPokecenter_h)
 	db BANK(BlackthornMart_h)
 	db BANK(BlackthornGym_h)
+	db BANK(CherrygrovePokecenter_h)
+	db BANK(CherrygroveMart_h)
+	db BANK(AzaleaPokecenter_h)
+	db BANK(AzaleaMart_h)
+	db BANK(GoldenrodPokecenter_h)
+	db BANK(GoldenrodMart_h)
+	db BANK(EcruteakGym_h)
 	assert_table_length NUM_MAPS

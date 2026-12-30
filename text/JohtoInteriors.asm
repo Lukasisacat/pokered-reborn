@@ -1232,3 +1232,108 @@ _TinTower1FSageFinalText::
 	cont "old shape."
 	done
 
+_CherrygrovePokecenterGirlText::
+	text "ROUTE 29 grass"
+	line "now holds NIHON"
+	cont "POKéMON."
+	para "A MARILL ran"
+	line "through town at"
+	cont "dawn. Heal up"
+	cont "before you look."
+	done
+
+_CherrygroveMartBoyText::
+	text "POTION and POKé"
+	line "BALL sell fast."
+	cont "Stock up first."
+	para "A ROCKET buyer"
+	line "took a case of"
+	cont "REPEL to ILEX."
+	done
+
+_AzaleaPokecenterGirlText::
+	text "SLOWPOKE WELL"
+	line "hummed all night."
+	para "The pulse left"
+	line "radio cables in"
+	cont "the well. Take"
+	cont "a break here."
+	done
+
+_AzaleaMartGrampsText::
+	text "ILEX FOREST is"
+	line "west of town."
+	para "A ROCKET grunt"
+	line "tried to buy an"
+	cont "ESCAPE ROPE."
+	para "Buy one before"
+	line "you enter ILEX."
+	done
+
+_GoldenrodPokecenterCooltrainerFText::
+	text "The RADIO TOWER"
+	line "noise leaks into"
+	cont "the streets."
+	para "The nurse says"
+	line "this room blocks"
+	cont "the ILEX signal."
+	done
+
+_GoldenrodMartSuperNerdText::
+	text "SUPER REPEL and"
+	line "ANTIDOTE sell"
+	cont "out fast here."
+	para "ROCKET scientists"
+	line "buy our whole"
+	cont "stock of PARLYZ"
+	cont "HEAL."
+	done
+
+_EcruteakGymMortyText::
+	text "I am MORTY."
+	line "I watch the"
+	cont "GHOST POKéMON"
+	cont "of ECRUTEAK."
+	para "TIN TOWER hums"
+	line "with ILEX. My"
+	cont "GASTLY hears it."
+	para "A ROCKET splinter"
+	line "brought a Silph"
+	cont "coil near the"
+	cont "BURNED TOWER."
+	done
+
+_EcruteakGymTrainer1Text::
+	text "NORMAL moves"
+	line "cannot touch a"
+	cont "GHOST POKéMON."
+	para "Use PSYCHIC or"
+	line "GROUND moves"
+	cont "to hurt them."
+	done
+
+_EcruteakGymTrainer2Text::
+	text "The shift pulled"
+	line "old NIHON ghosts"
+	cont "into the city."
+	para "A HAUNTER showed"
+	line "up near TIN TOWER"
+	cont "after the pulse."
+	done
+
+_EcruteakGymGuideText::
+	text "MORTY leads this"
+	line "GYM. His ghosts"
+	cont "guard the hall."
+	para "GHOST POKéMON"
+	line "here are part"
+	cont "POISON. Hit them"
+	cont "with PSYCHIC!"
+	done
+
+_EcruteakGymSignText::
+	text "ECRUTEAK GYM"
+	line "LEADER: MORTY"
+	cont "The Ghost Master"
+	done
+

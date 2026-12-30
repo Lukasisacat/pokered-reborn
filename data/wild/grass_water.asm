@@ -284,18 +284,18 @@ WildDataPointers:
 	dw NothingWildMons ;         MAHOGANY_TOWN
 	dw NothingWildMons ;         BLACKTHORN_CITY
 	dw Route30WildMons ;         ROUTE_35
-	dw Route36WildMons ;         NATIONAL_PARK
-	dw Route29WildMons ;         ROUTE_38
-	dw Route30WildMons ;         ROUTE_39
-	dw Route29WildMons ;         ROUTE_40
-	dw Route30WildMons ;         ROUTE_41
-	dw Route29WildMons ;         ROUTE_42
-	dw Route30WildMons ;         ROUTE_43
-	dw Route29WildMons ;         ROUTE_44
-	dw Route30WildMons ;         ROUTE_45
-	dw Route30WildMons ;         ROUTE_46
-	dw Route29WildMons ;         LAKE_OF_RAGE
-	dw Route36WildMons ;         RUINS_OF_ALPH
+	dw NationalParkWildMons ;    NATIONAL_PARK
+	dw Route38WildMons ;         ROUTE_38
+	dw Route39WildMons ;         ROUTE_39
+	dw Route40WildMons ;         ROUTE_40
+	dw Route41WildMons ;         ROUTE_41
+	dw Route42WildMons ;         ROUTE_42
+	dw Route43WildMons ;         ROUTE_43
+	dw Route44WildMons ;         ROUTE_44
+	dw Route45WildMons ;         ROUTE_45
+	dw Route46WildMons ;         ROUTE_46
+	dw LakeOfRageWildMons ;      LAKE_OF_RAGE
+	dw RuinsOfAlphWildMons ;     RUINS_OF_ALPH
 	dw NothingWildMons ;         DRAGON_DEN
 	dw NothingWildMons ;         ICE_PATH_1F
 	dw NothingWildMons ;         ICE_PATH_B1F
@@ -317,6 +317,13 @@ WildDataPointers:
 	dw NothingWildMons ;         BLACKTHORN_POKECENTER
 	dw NothingWildMons ;         BLACKTHORN_MART
 	dw NothingWildMons ;         BLACKTHORN_GYM
+	dw NothingWildMons ;         CHERRYGROVE_POKECENTER
+	dw NothingWildMons ;         CHERRYGROVE_MART
+	dw NothingWildMons ;         AZALEA_POKECENTER
+	dw NothingWildMons ;         AZALEA_MART
+	dw NothingWildMons ;         GOLDENROD_POKECENTER
+	dw NothingWildMons ;         GOLDENROD_MART
+	dw NothingWildMons ;         ECRUTEAK_GYM
 	assert_table_length NUM_MAPS
 	dw -1 ; end
 
@@ -405,3 +412,15 @@ INCLUDE "data/wild/maps/AzaleaTown.asm"
 INCLUDE "data/wild/maps/Route34.asm"
 INCLUDE "data/wild/maps/GoldenrodCity.asm"
 INCLUDE "data/wild/maps/IlexForest.asm"
+INCLUDE "data/wild/maps/Route38.asm"
+INCLUDE "data/wild/maps/Route39.asm"
+INCLUDE "data/wild/maps/Route40.asm"
+INCLUDE "data/wild/maps/Route41.asm"
+INCLUDE "data/wild/maps/Route42.asm"
+INCLUDE "data/wild/maps/Route43.asm"
+INCLUDE "data/wild/maps/Route44.asm"
+INCLUDE "data/wild/maps/Route45.asm"
+INCLUDE "data/wild/maps/Route46.asm"
+INCLUDE "data/wild/maps/LakeOfRage.asm"
+INCLUDE "data/wild/maps/NationalPark.asm"
+INCLUDE "data/wild/maps/RuinsOfAlph.asm"

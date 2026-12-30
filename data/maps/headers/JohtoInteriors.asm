@@ -12,3 +12,21 @@
 
 	map_header JohtoSchool, JOHTO_SCHOOL, JOHTO_LAB, 0
 	end_map_header
+
+	map_header CherrygrovePokecenter, CHERRYGROVE_POKECENTER, JOHTO_POKECENTER, 0
+	end_map_header
+
+	map_header CherrygroveMart, CHERRYGROVE_MART, JOHTO_MART, 0
+	end_map_header
+
+	map_header AzaleaPokecenter, AZALEA_POKECENTER, JOHTO_POKECENTER, 0
+	end_map_header
+
+	map_header AzaleaMart, AZALEA_MART, JOHTO_MART, 0
+	end_map_header
+
+	map_header GoldenrodPokecenter, GOLDENROD_POKECENTER, JOHTO_POKECENTER, 0
+	end_map_header
+
+	map_header GoldenrodMart, GOLDENROD_MART, JOHTO_MART, 0
+	end_map_header

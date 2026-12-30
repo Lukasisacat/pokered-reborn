@@ -22,6 +22,7 @@ EcruteakCity_Object:
 	warp_event 23, 21, DANCE_THEATER, 1
 	warp_event 37,  7, TIN_TOWER_1F, 1
 	warp_event  5,  5, BURNED_TOWER_1F, 1
+	warp_event 13, 27, ECRUTEAK_GYM, 1
 
 	def_bg_events
 	bg_event 15, 21, TEXT_ECRUTEAKCITY_SIGN
@@ -30,6 +31,7 @@ EcruteakCity_Object:
 	bg_event  2, 10, TEXT_ECRUTEAKCITY_BURNED_TOWER_SIGN
 	bg_event 24, 27, TEXT_ECRUTEAKCITY_POKECENTER_SIGN
 	bg_event 30, 21, TEXT_ECRUTEAKCITY_MART_SIGN
+	bg_event 14, 28, TEXT_ECRUTEAKCITY_GYM_SIGN
 
 	def_object_events
 	object_event 18, 15, SPRITE_GRAMPS, STAY, DOWN, TEXT_ECRUTEAKCITY_GRAMPS1
@@ -123,6 +125,24 @@ TinTower2F_Object:
 	def_object_events
 
 	def_warps_to TIN_TOWER_2F
+
+
+EcruteakGym_Object:
+	db $3 ; border block
+
+	def_warp_events
+	warp_event  4, 15, ECRUTEAK_CITY, 6
+	warp_event  5, 15, ECRUTEAK_CITY, 6
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  1, SPRITE_COOLTRAINER_M, STAY, DOWN, TEXT_ECRUTEAKGYM_MORTY
+	object_event  7,  6, SPRITE_YOUNGSTER, STAY, LEFT, TEXT_ECRUTEAKGYM_TRAINER1
+	object_event  2, 10, SPRITE_YOUNGSTER, STAY, RIGHT, TEXT_ECRUTEAKGYM_TRAINER2
+	object_event  7, 13, SPRITE_GYM_GUIDE, STAY, DOWN, TEXT_ECRUTEAKGYM_GUIDE
+
+	def_warps_to ECRUTEAK_GYM
 
 
 BurnedTower1F_Object:

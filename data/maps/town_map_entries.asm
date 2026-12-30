@@ -223,4 +223,11 @@ JohtoMapEntries:
 	johto_map_entry BLACKTHORN_POKECENTER, 12, 3, BlackthornCityName
 	johto_map_entry BLACKTHORN_MART, 12, 3, BlackthornCityName
 	johto_map_entry BLACKTHORN_GYM, 12, 3, BlackthornCityName
+	johto_map_entry CHERRYGROVE_POKECENTER, 10, 10, CherrygroveCityName
+	johto_map_entry CHERRYGROVE_MART, 10, 10, CherrygroveCityName
+	johto_map_entry AZALEA_POKECENTER, 6, 13, AzaleaTownName
+	johto_map_entry AZALEA_MART, 6, 13, AzaleaTownName
+	johto_map_entry GOLDENROD_POKECENTER, 4, 9, GoldenrodCityName
+	johto_map_entry GOLDENROD_MART, 4, 9, GoldenrodCityName
+	johto_map_entry ECRUTEAK_GYM, 6, 3, EcruteakCityName
 	db $ff, $ff

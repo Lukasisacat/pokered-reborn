@@ -2,8 +2,8 @@ CherrygroveCity_Object:
 	db $35 ; border block
 
 	def_warp_events
-	warp_event 29,  3, JOHTO_POKECENTER_MAP, 1
-	warp_event 23,  3, JOHTO_MART_MAP, 1
+	warp_event 29,  3, CHERRYGROVE_POKECENTER, 1
+	warp_event 23,  3, CHERRYGROVE_MART, 1
 	warp_event 17,  7, JOHTO_SCHOOL, 1
 	warp_event 25,  9, JOHTO_HOUSE_10, 1
 	warp_event 31, 11, JOHTO_HOUSE_10, 1

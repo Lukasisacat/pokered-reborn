@@ -99,3 +99,99 @@ JohtoSchoolYoungster2Text:
 JohtoSchoolNotebookText:
 	text_far _JohtoSchoolNotebookText
 	text_end
+
+
+CherrygrovePokecenter_Script:
+	jp EnableAutoTextBoxDrawing
+
+CherrygrovePokecenter_TextPointers:
+	def_text_pointers
+	dw_const CherrygrovePokecenterNurseText, TEXT_CHERRYGROVEPOKECENTER_NURSE
+	dw_const CherrygrovePokecenterGirlText,  TEXT_CHERRYGROVEPOKECENTER_GIRL
+
+CherrygrovePokecenterNurseText:
+	script_pokecenter_nurse
+
+CherrygrovePokecenterGirlText:
+	text_far _CherrygrovePokecenterGirlText
+	text_end
+
+
+CherrygroveMart_Script:
+	jp EnableAutoTextBoxDrawing
+
+CherrygroveMart_TextPointers:
+	def_text_pointers
+	dw_const CherrygroveMartClerkText, TEXT_CHERRYGROVEMART_CLERK
+	dw_const CherrygroveMartBoyText,   TEXT_CHERRYGROVEMART_BOY
+
+CherrygroveMartClerkText:
+	script_mart POKE_BALL, POTION, ANTIDOTE, PARLYZ_HEAL, BURN_HEAL
+
+CherrygroveMartBoyText:
+	text_far _CherrygroveMartBoyText
+	text_end
+
+
+AzaleaPokecenter_Script:
+	jp EnableAutoTextBoxDrawing
+
+AzaleaPokecenter_TextPointers:
+	def_text_pointers
+	dw_const AzaleaPokecenterNurseText, TEXT_AZALEAPOKECENTER_NURSE
+	dw_const AzaleaPokecenterGirlText,  TEXT_AZALEAPOKECENTER_GIRL
+
+AzaleaPokecenterNurseText:
+	script_pokecenter_nurse
+
+AzaleaPokecenterGirlText:
+	text_far _AzaleaPokecenterGirlText
+	text_end
+
+
+AzaleaMart_Script:
+	jp EnableAutoTextBoxDrawing
+
+AzaleaMart_TextPointers:
+	def_text_pointers
+	dw_const AzaleaMartClerkText,  TEXT_AZALEAMART_CLERK
+	dw_const AzaleaMartGrampsText, TEXT_AZALEAMART_GRAMPS
+
+AzaleaMartClerkText:
+	script_mart POKE_BALL, POTION, SUPER_POTION, ANTIDOTE, PARLYZ_HEAL, ESCAPE_ROPE
+
+AzaleaMartGrampsText:
+	text_far _AzaleaMartGrampsText
+	text_end
+
+
+GoldenrodPokecenter_Script:
+	jp EnableAutoTextBoxDrawing
+
+GoldenrodPokecenter_TextPointers:
+	def_text_pointers
+	dw_const GoldenrodPokecenterNurseText,        TEXT_GOLDENRODPOKECENTER_NURSE
+	dw_const GoldenrodPokecenterCooltrainerFText, TEXT_GOLDENRODPOKECENTER_COOLTRAINER_F
+
+GoldenrodPokecenterNurseText:
+	script_pokecenter_nurse
+
+GoldenrodPokecenterCooltrainerFText:
+	text_far _GoldenrodPokecenterCooltrainerFText
+	text_end
+
+
+GoldenrodMart_Script:
+	jp EnableAutoTextBoxDrawing
+
+GoldenrodMart_TextPointers:
+	def_text_pointers
+	dw_const GoldenrodMartClerkText,      TEXT_GOLDENRODMART_CLERK
+	dw_const GoldenrodMartSuperNerdText,  TEXT_GOLDENRODMART_SUPER_NERD
+
+GoldenrodMartClerkText:
+	script_mart POKE_BALL, SUPER_POTION, ANTIDOTE, PARLYZ_HEAL, BURN_HEAL, SUPER_REPEL, ESCAPE_ROPE
+
+GoldenrodMartSuperNerdText:
+	text_far _GoldenrodMartSuperNerdText
+	text_end

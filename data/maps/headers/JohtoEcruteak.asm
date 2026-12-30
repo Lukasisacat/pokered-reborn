@@ -26,3 +26,6 @@
 
 	map_header BurnedTower1F, BURNED_TOWER_1F, JOHTO_TOWER, 0
 	end_map_header
+
+	map_header EcruteakGym, ECRUTEAK_GYM, JOHTO_ELITE_ROOM, 0
+	end_map_header

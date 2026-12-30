@@ -318,4 +318,11 @@ MapHeaderPointers::
 	dw BlackthornPokecenter_h
 	dw BlackthornMart_h
 	dw BlackthornGym_h
+	dw CherrygrovePokecenter_h
+	dw CherrygroveMart_h
+	dw AzaleaPokecenter_h
+	dw AzaleaMart_h
+	dw GoldenrodPokecenter_h
+	dw GoldenrodMart_h
+	dw EcruteakGym_h
 	assert_table_length NUM_MAPS

@@ -111,8 +111,8 @@ AzaleaTown_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event 15,  9, JOHTO_POKECENTER_MAP, 1
-	warp_event 21,  5, JOHTO_MART_MAP, 1
+	warp_event 15,  9, AZALEA_POKECENTER, 1
+	warp_event 21,  5, AZALEA_MART, 1
 	warp_event 21, 13, JOHTO_SCHOOL, 1
 	warp_event  9,  5, JOHTO_HOUSE_10, 1
 	warp_event 10, 15, AZALEA_GYM, 1
@@ -161,8 +161,8 @@ GoldenrodCity_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event 15, 27, JOHTO_POKECENTER_MAP, 1
-	warp_event 24, 27, JOHTO_MART_MAP, 1
+	warp_event 15, 27, GOLDENROD_POKECENTER, 1
+	warp_event 24, 27, GOLDENROD_MART, 1
 	warp_event 24,  7, JOHTO_SCHOOL, 1
 	warp_event  5, 25, GOLDENROD_DEPT_STORE_1F, 1
 	warp_event 33,  5, GOLDENROD_GYM, 1

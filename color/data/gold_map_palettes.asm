@@ -266,6 +266,7 @@ GoldMapGroupTable:
 	db $1a, $1a, $04, $04, $0b, $0a, $04, $1a, $1a, $1a, $04, $04, $04, $04, $18, $03
 	db $0a, $03, $03, $03, $03, $03, $03, $03, $1a, $1a, $1a, $03, $1a, $1a, $1a, $1a
 	db $04, $04, $04, $04, $04, $04
+	db $1a, $1a, $08, $08, $0b, $0b, $04 ; CHERRYGROVE_POKECENTER, CHERRYGROVE_MART, AZALEA_POKECENTER, AZALEA_MART, GOLDENROD_POKECENTER, GOLDENROD_MART, ECRUTEAK_GYM
 	ASSERT GoldMapEnvironmentTable - GoldMapGroupTable == NUM_MAPS
 
 GoldMapEnvironmentTable:
@@ -290,6 +291,7 @@ GoldMapEnvironmentTable:
 	db $01, $01, $01, $01, $02, $02, $02, $02, $02, $02, $02, $02, $02, $02, $02, $02
 	db $02, $07, $07, $07, $04, $04, $04, $04, $03, $03, $03, $07, $03, $03, $03, $03
 	db $03, $03, $03, $03, $03, $03
+	db $03, $03, $03, $03, $03, $03, $03 ; CHERRYGROVE_POKECENTER, CHERRYGROVE_MART, AZALEA_POKECENTER, AZALEA_MART, GOLDENROD_POKECENTER, GOLDENROD_MART, ECRUTEAK_GYM
 
 GoldMapEnvironmentTableEnd:
 	ASSERT GoldMapEnvironmentTableEnd - GoldMapEnvironmentTable == NUM_MAPS
