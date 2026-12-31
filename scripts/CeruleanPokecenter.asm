@@ -8,6 +8,7 @@ CeruleanPokecenter_TextPointers:
 	dw_const CeruleanPokecenterSuperNerdText,        TEXT_CERULEANPOKECENTER_SUPER_NERD
 	dw_const CeruleanPokecenterGentlemanText,        TEXT_CERULEANPOKECENTER_GENTLEMAN
 	dw_const CeruleanPokecenterLinkReceptionistText, TEXT_CERULEANPOKECENTER_LINK_RECEPTIONIST
+	dw_const CeruleanPokecenterTeacherText,         TEXT_CERULEANPOKECENTER_TEACHER
 
 CeruleanPokecenterLinkReceptionistText:
 	script_cable_club_receptionist
@@ -21,4 +22,8 @@ CeruleanPokecenterSuperNerdText:
 
 CeruleanPokecenterGentlemanText:
 	text_far _CeruleanPokecenterGentlemanText
+	text_end
+
+CeruleanPokecenterTeacherText:
+	text_far _CeruleanPokecenterTeacherText
 	text_end

@@ -143,3 +143,43 @@ _Route3SignText::
 	text "ROUTE 3"
 	line "MT.MOON AHEAD"
 	done
+
+_Route3ScoutBattleText::
+	text "SCOUT KIT: Hold"
+	line "it, kid."
+
+	para "You can't just"
+	line "stroll past me."
+
+	para "I track every"
+	line "face on this"
+	cont "road. Yours"
+	cont "looks lost."
+
+	para "Let me test you."
+	done
+
+_Route3ScoutEndBattleText::
+	text "My trail"
+	line "went cold!"
+	prompt
+
+_Route3ScoutAfterBattleText::
+	text "SCOUT KIT: Fine."
+
+	para "You know how to"
+	line "fight."
+
+	para "Watch the grass"
+	line "ahead. Something"
+	cont "big moved north"
+	cont "toward CERULEAN."
+
+	para "And that loud"
+	line "kid <RIVAL>..."
+	cont "He kicked my"
+	cont "stake down."
+
+	para "If you catch him,"
+	line "trip him for me."
+	done

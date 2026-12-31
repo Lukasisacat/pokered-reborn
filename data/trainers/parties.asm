@@ -47,6 +47,7 @@ TrainerDataPointers:
 	dw ChannelerData
 	dw AgathaData
 	dw LanceData
+	dw ScoutData
 	assert_table_length NUM_TRAINERS
 
 ; if first byte != $FF, then
@@ -794,3 +795,7 @@ AgathaData:
 
 LanceData:
 	db $FF, 58, GYARADOS, 56, DRAGONAIR, 56, DRAGONAIR, 60, AERODACTYL, 62, DRAGONITE, 0
+
+ScoutData:
+; Route 3
+	db 12, PIDGEY, MANKEY, 0

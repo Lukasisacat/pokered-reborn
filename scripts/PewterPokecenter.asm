@@ -8,6 +8,7 @@ PewterPokecenter_TextPointers:
 	dw_const PewterPokecenterGentlemanText,        TEXT_PEWTERPOKECENTER_GENTLEMAN
 	dw_const PewterPokecenterJigglypuffText,       TEXT_PEWTERPOKECENTER_JIGGLYPUFF
 	dw_const PewterPokecenterLinkReceptionistText, TEXT_PEWTERPOKECENTER_LINK_RECEPTIONIST
+	dw_const PewterPokecenterElderText,            TEXT_PEWTERPOKECENTER_ELDER
 
 PewterPokecenterNurseText:
 	script_pokecenter_nurse
@@ -90,3 +91,7 @@ PewterPokecenterJigglypuffText:
 
 PewterPokecenterLinkReceptionistText:
 	script_cable_club_receptionist
+
+PewterPokecenterElderText:
+	text_far _PewterPokecenterElderText
+	text_end

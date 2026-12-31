@@ -27,6 +27,9 @@ ClipboardSprite::        INCBIN "gfx/sprites/clipboard.2bpp"
 SnorlaxSprite::          INCBIN "gfx/sprites/snorlax.2bpp"
 OldAmberSprite::         INCBIN "gfx/sprites/old_amber.2bpp"
 GamblerAsleepSprite::    INCBIN "gfx/sprites/gambler_asleep.2bpp"
+ElderSprite::            INCBIN "gfx/sprites/elder.2bpp"
+TeacherSprite::          INCBIN "gfx/sprites/teacher.2bpp"
+ScoutSprite::            INCBIN "gfx/sprites/scout.2bpp"
 
 
 SECTION "NPC Sprites 2", ROMX
