@@ -5,7 +5,7 @@
 	const_export GOLDENRODDEPTSTORE1F_GENTLEMAN
 
 GoldenrodDeptStore1F_Object:
-	db $f ; border block
+	db $00 ; border block
 
 	def_warp_events
 	warp_event  7,  7, LAST_MAP, 4

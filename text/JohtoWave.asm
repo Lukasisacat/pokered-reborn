@@ -181,11 +181,21 @@ _MahoganytownGrampsText::
 _MahoganytownLittleBoyText::
 	text "The shop door at"
 	line "the north edge"
-	cont "will not open."
+	cont "is open now."
 	para "A ROCKET in a"
-	line "black coat shut"
-	cont "it and walked"
-	cont "east."
+	line "black coat cut"
+	cont "the seal last"
+	cont "night. He went"
+	cont "inside with two"
+	cont "crates of wire."
+	para "The town guard"
+	line "used to keep"
+	cont "that place"
+	cont "shut."
+	para "If you go in,"
+	line "check the back"
+	cont "room before he"
+	cont "moves the gear."
 	done
 
 _MahoganytownSignText::
@@ -774,10 +784,23 @@ _Route46TipsSignText::
 _LakeofrageFisherText::
 	text "The lake turned"
 	line "red at sunrise."
-	para "My MAGIKARP are"
-	line "scared. Something"
-	cont "heavy stirs the"
-	cont "deep water."
+	para "My MAGIKARP"
+	line "will not jump."
+	cont "The water is"
+	cont "warm at the top"
+	cont "and ice cold"
+	cont "below."
+	para "I saw a man in"
+	line "a black coat"
+	cont "drop a radio"
+	cont "cable into the"
+	cont "water. He said"
+	cont "he was testing"
+	cont "the field."
+	para "If you fish here,"
+	line "bring a strong"
+	cont "rod. My line"
+	cont "snapped twice."
 	done
 
 _LakeofrageGrampsText::
@@ -852,10 +875,19 @@ _DragondenElderText::
 	line "wired to a RADIO"
 	cont "relay. That coil"
 	cont "bends these caves."
+	para "The Rocket crew"
+	line "at MAHOGANY"
+	cont "holds a second"
+	cont "switch. Pull it"
+	cont "before the tower"
+	cont "can be calmed."
 	para "Shut the relay"
 	line "down. Then take"
 	cont "the GS Ball to"
 	cont "TIN TOWER."
+	para "Carry an ICE move"
+	line "for the DRAGON"
+	cont "trainers ahead."
 	done
 
 _DragondenKeeperText::

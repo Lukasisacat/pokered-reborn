@@ -60,10 +60,23 @@ _NewBarkTownLabSignText::
 
 _CherrygroveCityGrampsText::
 	text "I walked ROUTE 29"
-	line "for years."
-	para "Today the path"
-	line "ended in a field"
-	cont "I never saw."
+	line "for years. Today"
+	cont "the path ended in"
+	cont "a field I never"
+	cont "saw."
+	para "The trees south"
+	line "moved. My fence"
+	cont "posts stand in"
+	cont "the wrong field."
+	para "The ground here"
+	line "is older than"
+	cont "the town. Careful"
+	cont "where you step."
+	para "Tall grass on"
+	line "ROUTE 30 hides"
+	cont "PIDGEY and"
+	cont "RATTATA. Carry"
+	cont "POTIONS."
 	done
 
 _CherrygroveCityGirlText::

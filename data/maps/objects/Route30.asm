@@ -2,7 +2,7 @@ Route30_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event  7, 39, JOHTO_HOUSE1, 1
+	warp_event  7, 39, ROUTE_30_HOUSE, 1
 	warp_event 17,  5, JOHTO_HOUSE2, 1
 
 	def_bg_events

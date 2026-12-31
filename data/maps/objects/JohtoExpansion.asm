@@ -25,10 +25,10 @@ VioletCity_Object:
 	warp_event 31, 25, VIOLET_POKECENTER, 1
 	warp_event  9, 17, VIOLET_MART, 1
 	warp_event 30, 17, JOHTO_SCHOOL, 1
-	warp_event  3, 15, JOHTO_HOUSE_10, 1
+	warp_event  3, 15, VIOLET_HOUSE, 1
 	warp_event 21, 29, SPROUT_TOWER_1F, 1
 	warp_event 18, 17, VIOLET_GYM, 1
-	warp_event 23,  5, GOLD_HOUSE, 1
+	warp_event 23,  5, VIOLET_HOUSE2, 1
 	warp_event 39, 24, ROUTE_31_VIOLET_GATE, 1
 	warp_event 39, 25, ROUTE_31_VIOLET_GATE, 2
 
@@ -113,8 +113,8 @@ AzaleaTown_Object:
 	def_warp_events
 	warp_event 15,  9, AZALEA_POKECENTER, 1
 	warp_event 21,  5, AZALEA_MART, 1
-	warp_event 21, 13, JOHTO_SCHOOL, 1
-	warp_event  9,  5, JOHTO_HOUSE_10, 1
+	warp_event 21, 13, AZALEA_HOUSE, 1
+	warp_event  9,  5, AZALEA_KURT_HOUSE, 1
 	warp_event 10, 15, AZALEA_GYM, 1
 	warp_event 31,  7, SLOWPOKE_WELL_1F, 1
 	warp_event 39, 14, ROUTE_33_AZALEA_GATE, 1
@@ -141,7 +141,7 @@ Route34_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event 11, 14, JOHTO_HOUSE1, 1
+	warp_event 11, 14, ROUTE_34_DAYCARE, 1
 
 	def_bg_events
 	bg_event 12,  6, TEXT_ROUTE34_SIGN
@@ -163,11 +163,11 @@ GoldenrodCity_Object:
 	def_warp_events
 	warp_event 15, 27, GOLDENROD_POKECENTER, 1
 	warp_event 24, 27, GOLDENROD_MART, 1
-	warp_event 24,  7, JOHTO_SCHOOL, 1
+	warp_event 24,  7, GOLDENROD_BIKE_SHOP, 1
 	warp_event  5, 25, GOLDENROD_DEPT_STORE_1F, 1
 	warp_event 33,  5, GOLDENROD_GYM, 1
 	warp_event  5, 15, GOLDENROD_RADIO_TOWER_1F, 1
-	warp_event 14, 21, GOLD_HOUSE, 1
+	warp_event 14, 21, GOLDENROD_FLOWER_SHOP, 1
 
 	def_bg_events
 	bg_event 10, 14, TEXT_GOLDENRODCITY_STATION_SIGN

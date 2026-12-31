@@ -204,12 +204,18 @@ GoldenrodRadioTower2F_TextPointers:
 	dw_const GoldenrodRadioTower2FBlackBelt1Text, TEXT_GOLDENRODRADIOTOWER2F_BLACK_BELT1
 	dw_const GoldenrodRadioTower2FBlackBelt2Text, TEXT_GOLDENRODRADIOTOWER2F_BLACK_BELT2
 	dw_const GoldenrodRadioTower2FJigglypuffText, TEXT_GOLDENRODRADIOTOWER2F_JIGGLYPUFF
+	dw_const GoldenrodRadioTower2FConsoleText, TEXT_GOLDENRODRADIOTOWER2F_CONSOLE
 
 GoldenrodRadioTower2FProducerText:
 	text_asm
+	CheckEvent EVENT_GOLDENROD_CARRIER_OFF
+	jr nz, .carrier_off
 	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
 	jr nz, .shutdown
 	ld hl, .LiveText
+	jr .print
+.carrier_off
+	ld hl, .CarrierOffText
 	jr .print
 .shutdown
 	ld hl, .ShutdownText
@@ -223,6 +229,10 @@ GoldenrodRadioTower2FProducerText:
 
 .ShutdownText:
 	text_far _GoldenrodRadioTower2FProducerShutdownText
+	text_end
+
+.CarrierOffText:
+	text_far _GoldenrodRadioTower2FProducerCarrierOffText
 	text_end
 
 GoldenrodRadioTower2FTeacherText:
@@ -243,9 +253,14 @@ GoldenrodRadioTower2FRocket3Text:
 
 GoldenrodRadioTower2FRocketGirlText:
 	text_asm
+	CheckEvent EVENT_GOLDENROD_CARRIER_OFF
+	jr nz, .carrier_off
 	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
 	jr nz, .shutdown
 	ld hl, .LiveText
+	jr .print
+.carrier_off
+	ld hl, .CarrierOffText
 	jr .print
 .shutdown
 	ld hl, .ShutdownText
@@ -261,6 +276,10 @@ GoldenrodRadioTower2FRocketGirlText:
 	text_far _GoldenrodRadioTower2FRocketGirlShutdownText
 	text_end
 
+.CarrierOffText:
+	text_far _GoldenrodRadioTower2FRocketGirlCarrierOffText
+	text_end
+
 GoldenrodRadioTower2FBlackBelt1Text:
 	text_far _GoldenrodRadioTower2FBlackBelt1Text
 	text_end
@@ -271,6 +290,59 @@ GoldenrodRadioTower2FBlackBelt2Text:
 
 GoldenrodRadioTower2FJigglypuffText:
 	text_far _GoldenrodRadioTower2FJigglypuffText
+	text_end
+
+GoldenrodRadioTower2FConsoleText:
+	text_asm
+	CheckEvent EVENT_GOLDENROD_CARRIER_OFF
+	jr nz, .off
+	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
+	jr z, .locked
+	CheckEvent EVENT_ECRUTEAK_ROCKET_REWARD
+	jr z, .locked
+	CheckEvent EVENT_BEAT_MAHOGANY_EXECUTIVE
+	jr z, .locked
+	ld hl, .PromptText
+	call PrintText
+	call YesNoChoice
+	ld a, [wCurrentMenuItem]
+	and a
+	jr nz, .keep
+	SetEvent EVENT_GOLDENROD_CARRIER_OFF
+	ld hl, .DoneText
+	call PrintText
+	jp TextScriptEnd
+.keep
+	ld hl, .KeepText
+	call PrintText
+	jp TextScriptEnd
+.locked
+	ld hl, .LockedText
+	call PrintText
+	jp TextScriptEnd
+.off
+	ld hl, .OffText
+	call PrintText
+	jp TextScriptEnd
+
+.LockedText:
+	text_far _GoldenrodRadioTower2FConsoleLockedText
+	text_end
+
+.PromptText:
+	text_far _GoldenrodRadioTower2FConsolePromptText
+	text_end
+
+.DoneText:
+	text_far _GoldenrodRadioTower2FConsoleDoneText
+	text_end
+
+.KeepText:
+	text_far _GoldenrodRadioTower2FConsoleKeepText
+	text_end
+
+.OffText:
+	text_far _GoldenrodRadioTower2FConsoleOffText
 	text_end
 
 

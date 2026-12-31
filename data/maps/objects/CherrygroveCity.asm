@@ -4,9 +4,9 @@ CherrygroveCity_Object:
 	def_warp_events
 	warp_event 29,  3, CHERRYGROVE_POKECENTER, 1
 	warp_event 23,  3, CHERRYGROVE_MART, 1
-	warp_event 17,  7, JOHTO_SCHOOL, 1
-	warp_event 25,  9, JOHTO_HOUSE_10, 1
-	warp_event 31, 11, JOHTO_HOUSE_10, 1
+	warp_event 17,  7, CHERRYGROVE_ACADEMY, 1
+	warp_event 25,  9, CHERRYGROVE_GUIDE_HOUSE, 1
+	warp_event 31, 11, CHERRYGROVE_HOUSE, 1
 
 	def_bg_events
 	bg_event 30,  8, TEXT_CHERRYGROVE_SIGN

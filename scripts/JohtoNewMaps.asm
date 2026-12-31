@@ -109,6 +109,11 @@ TinTower4F_TextPointers:
 
 TinTower4FElderText:
 	text_asm
+	CheckEvent EVENT_GOLDENROD_CARRIER_OFF
+	jr z, .carrier_live
+	ld hl, .CarrierOffText
+	jr .print
+.carrier_live
 	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
 	jr z, .not_shutdown
 	CheckEvent EVENT_ECRUTEAK_ROCKET_REWARD
@@ -123,6 +128,10 @@ TinTower4FElderText:
 .print
 	call PrintText
 	jp TextScriptEnd
+
+.CarrierOffText:
+	text_far _TinTower4FElderCarrierOffText
+	text_end
 
 .IntroText:
 	text_far _TinTower4FElderIntroText

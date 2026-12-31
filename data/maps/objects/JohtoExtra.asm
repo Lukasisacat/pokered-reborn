@@ -88,7 +88,7 @@ SlowpokeWellB1F_Object:
 	const_export GOLDENRODDEPTSTORE2F_GENTLEMAN
 
 GoldenrodDeptStore2F_Object:
-	db $f ; border block
+	db $00 ; border block
 
 	def_warp_events
 	warp_event 12,  0, GOLDENROD_DEPT_STORE_3F, 1
@@ -112,7 +112,7 @@ GoldenrodDeptStore2F_Object:
 	const_export GOLDENRODDEPTSTORE3F_ROCKER
 
 GoldenrodDeptStore3F_Object:
-	db $f ; border block
+	db $00 ; border block
 
 	def_warp_events
 	warp_event 12,  0, GOLDENROD_DEPT_STORE_2F, 1
@@ -139,12 +139,13 @@ GoldenrodDeptStore3F_Object:
 	const_export GOLDENRODRADIOTOWER2F_JIGGLYPUFF
 
 GoldenrodRadioTower2F_Object:
-	db $f ; border block
+	db $00 ; border block
 
 	def_warp_events
 	warp_event 15,  0, GOLDENROD_RADIO_TOWER_1F, 3
 
 	def_bg_events
+	bg_event 16,  3, TEXT_GOLDENRODRADIOTOWER2F_CONSOLE
 
 	def_object_events
 	object_event  5,  6, SPRITE_SUPER_NERD, STAY, DOWN, TEXT_GOLDENRODRADIOTOWER2F_PRODUCER

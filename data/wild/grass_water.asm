@@ -324,6 +324,27 @@ WildDataPointers:
 	dw NothingWildMons ;         GOLDENROD_POKECENTER
 	dw NothingWildMons ;         GOLDENROD_MART
 	dw NothingWildMons ;         ECRUTEAK_GYM
+	dw NothingWildMons ; CHERRYGROVE_GUIDE_HOUSE
+	dw NothingWildMons ; CHERRYGROVE_HOUSE
+	dw NothingWildMons ; CHERRYGROVE_ACADEMY
+	dw NothingWildMons ; VIOLET_HOUSE
+	dw NothingWildMons ; VIOLET_HOUSE2
+	dw NothingWildMons ; AZALEA_KURT_HOUSE
+	dw NothingWildMons ; AZALEA_HOUSE
+	dw NothingWildMons ; GOLDENROD_BIKE_SHOP
+	dw NothingWildMons ; GOLDENROD_FLOWER_SHOP
+	dw NothingWildMons ; OLIVINE_HOUSE
+	dw NothingWildMons ; CIANWOOD_HOUSE
+	dw NothingWildMons ; MAHOGANY_HOUSE
+	dw NothingWildMons ; MAHOGANY_LODGE
+	dw NothingWildMons ; MAHOGANY_ROCKET_HOUSE
+	dw NothingWildMons ; MAHOGANY_SCHOOL
+	dw NothingWildMons ; BLACKTHORN_HOUSE
+	dw NothingWildMons ; ROUTE_26_HOUSE
+	dw NothingWildMons ; ROUTE_26_HOUSE2
+	dw NothingWildMons ; ROUTE_27_HOUSE
+	dw NothingWildMons ; ROUTE_30_HOUSE
+	dw NothingWildMons ; ROUTE_34_DAYCARE
 	assert_table_length NUM_MAPS
 	dw -1 ; end
 

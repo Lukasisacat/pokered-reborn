@@ -5,7 +5,7 @@ OlivineCity_Object:
 	warp_event 29,  3, OLIVINE_POKECENTER, 1
 	warp_event 23,  3, OLIVINE_MART, 1
 	warp_event 17,  7, OLIVINE_GYM, 1
-	warp_event 25,  9, JOHTO_HOUSE_10, 1
+	warp_event 25,  9, OLIVINE_HOUSE, 1
 	warp_event 31, 11, OLIVINE_LIGHTHOUSE, 1
 
 	def_bg_events
@@ -23,12 +23,12 @@ OlivineCity_Object:
 
 
 CianwoodCity_Object:
-	db $05 ; border block
+	db $35 ; border block
 
 	def_warp_events
 	warp_event 15,  9, CIANWOOD_POKECENTER, 1
 	warp_event 21,  5, CIANWOOD_MART, 1
-	warp_event 21, 13, JOHTO_SCHOOL, 1
+	warp_event 21, 13, CIANWOOD_HOUSE, 1
 	warp_event  9,  5, CIANWOOD_PHARMACY, 1
 	warp_event 10, 15, CIANWOOD_GYM, 1
 	warp_event 31,  7, WHIRL_ISLANDS_1F, 1
@@ -56,10 +56,11 @@ MahoganyTown_Object:
 	def_warp_events
 	warp_event 31, 25, MAHOGANY_POKECENTER, 1
 	warp_event  9, 17, MAHOGANY_MART, 1
-	warp_event 30, 17, JOHTO_SCHOOL, 1
-	warp_event  3, 15, JOHTO_HOUSE_10, 1
+	warp_event 30, 17, MAHOGANY_SCHOOL, 1
+	warp_event  3, 15, MAHOGANY_HOUSE, 1
 	warp_event 21, 29, MAHOGANY_GYM, 1
-	warp_event 18, 17, JOHTO_HOUSE_12, 1
+	warp_event 18, 17, MAHOGANY_LODGE, 1
+	warp_event 23,  5, MAHOGANY_ROCKET_HOUSE, 1
 
 	def_bg_events
 	bg_event 24, 20, TEXT_MAHOGANY_TOWN_SIGN
@@ -86,6 +87,7 @@ BlackthornCity_Object:
 	warp_event 23, 21, BLACKTHORN_GYM, 1
 	warp_event 37,  7, DRAGON_DEN, 1
 	warp_event  5,  5, ICE_PATH_1F, 1
+	warp_event 13, 27, BLACKTHORN_HOUSE, 1
 
 	def_bg_events
 	bg_event 15, 21, TEXT_BLACKTHORN_CITY_SIGN
@@ -109,8 +111,6 @@ Route35_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event  7, 39, JOHTO_HOUSE1, 1
-	warp_event 17,  5, JOHTO_HOUSE2, 1
 
 	def_bg_events
 	bg_event  9, 43, TEXT_ROUTE_35_SIGN
@@ -161,8 +161,6 @@ Route39_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event  7, 39, JOHTO_HOUSE1, 1
-	warp_event 17,  5, JOHTO_HOUSE2, 1
 
 	def_bg_events
 	bg_event  9, 43, TEXT_ROUTE_39_SIGN
@@ -177,7 +175,7 @@ Route39_Object:
 
 
 Route40_Object:
-	db $05 ; border block
+	db $35 ; border block
 
 	def_warp_events
 
@@ -194,11 +192,9 @@ Route40_Object:
 
 
 Route41_Object:
-	db $05 ; border block
+	db $35 ; border block
 
 	def_warp_events
-	warp_event  7, 39, JOHTO_HOUSE1, 1
-	warp_event 17,  5, JOHTO_HOUSE2, 1
 
 	def_bg_events
 	bg_event  9, 43, TEXT_ROUTE_41_SIGN
@@ -233,8 +229,6 @@ Route43_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event  7, 39, JOHTO_HOUSE1, 1
-	warp_event 17,  5, JOHTO_HOUSE2, 1
 
 	def_bg_events
 	bg_event  9, 43, TEXT_ROUTE_43_SIGN
@@ -269,8 +263,6 @@ Route45_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event  7, 39, JOHTO_HOUSE1, 1
-	warp_event 17,  5, JOHTO_HOUSE2, 1
 
 	def_bg_events
 	bg_event  9, 43, TEXT_ROUTE_45_SIGN
@@ -288,7 +280,6 @@ Route46_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event  7, 39, JOHTO_HOUSE1, 1
 	warp_event 17,  5, DARK_CAVE, 1
 
 	def_bg_events
@@ -400,7 +391,7 @@ DarkCave_Object:
 	db $03 ; border block
 
 	def_warp_events
-	warp_event 17, 15, ROUTE_46, 2
+	warp_event 17, 15, ROUTE_46, 1
 
 	def_bg_events
 

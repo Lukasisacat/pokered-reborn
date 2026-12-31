@@ -230,4 +230,25 @@ JohtoMapEntries:
 	johto_map_entry GOLDENROD_POKECENTER, 4, 9, GoldenrodCityName
 	johto_map_entry GOLDENROD_MART, 4, 9, GoldenrodCityName
 	johto_map_entry ECRUTEAK_GYM, 6, 3, EcruteakCityName
+	johto_map_entry CHERRYGROVE_GUIDE_HOUSE, 10, 10, CherrygroveCityName
+	johto_map_entry CHERRYGROVE_HOUSE, 10, 10, CherrygroveCityName
+	johto_map_entry CHERRYGROVE_ACADEMY, 10, 10, CherrygroveCityName
+	johto_map_entry VIOLET_HOUSE, 8, 5, VioletCityName
+	johto_map_entry VIOLET_HOUSE2, 8, 5, VioletCityName
+	johto_map_entry AZALEA_KURT_HOUSE, 6, 13, AzaleaTownName
+	johto_map_entry AZALEA_HOUSE, 6, 13, AzaleaTownName
+	johto_map_entry GOLDENROD_BIKE_SHOP, 4, 9, GoldenrodCityName
+	johto_map_entry GOLDENROD_FLOWER_SHOP, 4, 9, GoldenrodCityName
+	johto_map_entry OLIVINE_HOUSE, 2, 4, OlivineCityName
+	johto_map_entry CIANWOOD_HOUSE, 2, 7, CianwoodCityName
+	johto_map_entry MAHOGANY_HOUSE, 10, 3, MahoganyTownName
+	johto_map_entry MAHOGANY_LODGE, 10, 3, MahoganyTownName
+	johto_map_entry MAHOGANY_ROCKET_HOUSE, 10, 3, MahoganyTownName
+	johto_map_entry MAHOGANY_SCHOOL, 10, 3, MahoganyTownName
+	johto_map_entry BLACKTHORN_HOUSE, 12, 3, BlackthornCityName
+	johto_map_entry ROUTE_26_HOUSE, 0, 8, Route26Name
+	johto_map_entry ROUTE_26_HOUSE2, 0, 8, Route26Name
+	johto_map_entry ROUTE_27_HOUSE, 0, 10, Route27Name
+	johto_map_entry ROUTE_30_HOUSE, 10, 8, Route30Name
+	johto_map_entry ROUTE_34_DAYCARE, 4, 12, Route34Name
 	db $ff, $ff

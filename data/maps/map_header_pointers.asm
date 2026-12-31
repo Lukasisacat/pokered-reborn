@@ -325,4 +325,25 @@ MapHeaderPointers::
 	dw GoldenrodPokecenter_h
 	dw GoldenrodMart_h
 	dw EcruteakGym_h
+	dw CherrygroveGuideHouse_h
+	dw CherrygroveHouse_h
+	dw CherrygroveAcademy_h
+	dw VioletHouse_h
+	dw VioletHouse2_h
+	dw AzaleaKurtHouse_h
+	dw AzaleaHouse_h
+	dw GoldenrodBikeShop_h
+	dw GoldenrodFlowerShop_h
+	dw OlivineHouse_h
+	dw CianwoodHouse_h
+	dw MahoganyHouse_h
+	dw MahoganyLodge_h
+	dw MahoganyRocketHouse_h
+	dw MahoganySchool_h
+	dw BlackthornHouse_h
+	dw Route26House_h
+	dw Route26House2_h
+	dw Route27House_h
+	dw Route30House_h
+	dw Route34DayCare_h
 	assert_table_length NUM_MAPS

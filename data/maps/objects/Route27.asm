@@ -2,7 +2,7 @@ Route27_Object:
 	db $35 ; border block
 
 	def_warp_events
-	warp_event 33,  7, JOHTO_HOUSE1, 1
+	warp_event 33,  7, ROUTE_27_HOUSE, 1
 
 	def_bg_events
 	bg_event 25,  7, TEXT_ROUTE27_SIGN

@@ -476,6 +476,27 @@ DEF FIRST_INDOOR_MAP EQU const_value
 	map_const GOLDENROD_POKECENTER,     5,  4
 	map_const GOLDENROD_MART,           6,  4
 	map_const ECRUTEAK_GYM,             5,  8
+	map_const CHERRYGROVE_GUIDE_HOUSE, 4, 4
+	map_const CHERRYGROVE_HOUSE,       4, 4
+	map_const CHERRYGROVE_ACADEMY,     4, 8
+	map_const VIOLET_HOUSE,            4, 4
+	map_const VIOLET_HOUSE2,           5, 4
+	map_const AZALEA_KURT_HOUSE,       4, 4
+	map_const AZALEA_HOUSE,            4, 4
+	map_const GOLDENROD_BIKE_SHOP,     6, 4
+	map_const GOLDENROD_FLOWER_SHOP,   4, 4
+	map_const OLIVINE_HOUSE,           4, 4
+	map_const CIANWOOD_HOUSE,          4, 4
+	map_const MAHOGANY_HOUSE,          4, 4
+	map_const MAHOGANY_LODGE,          5, 4
+	map_const MAHOGANY_ROCKET_HOUSE,   5, 4
+	map_const MAHOGANY_SCHOOL,         4, 8
+	map_const BLACKTHORN_HOUSE,        4, 4
+	map_const ROUTE_26_HOUSE,          4, 4
+	map_const ROUTE_26_HOUSE2,         4, 4
+	map_const ROUTE_27_HOUSE,          4, 4
+	map_const ROUTE_30_HOUSE,          4, 4
+	map_const ROUTE_34_DAYCARE,        5, 4
 DEF NUM_MAPS EQU const_value
 
 ; Indoor maps, such as houses, use this as the Map ID in their exit warps

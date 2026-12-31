@@ -2,8 +2,8 @@ Route26_Object:
 	db $05 ; border block
 
 	def_warp_events
-	warp_event 15, 57, JOHTO_HOUSE1, 1
-	warp_event  5, 71, JOHTO_HOUSE2, 1
+	warp_event 15, 57, ROUTE_26_HOUSE, 1
+	warp_event  5, 71, ROUTE_26_HOUSE2, 1
 
 	def_bg_events
 	bg_event  8,  6, TEXT_ROUTE26_SIGN

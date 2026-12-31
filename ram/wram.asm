@@ -2058,6 +2058,7 @@ wRocketHideoutB4FCurScript:: db
 wRoute6GateCurScript:: db
 wRoute8GateCurScript:: db
 wIlexShrineCurScript:: db
+wMahoganyRocketHouseCurScript:: db
 wCinnabarIslandCurScript:: db
 wPokemonMansion1FCurScript:: db
 	ds 1

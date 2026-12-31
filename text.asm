@@ -309,3 +309,8 @@ INCLUDE "text/JohtoNewMaps.asm"
 SECTION "Johto Wave Text", ROMX
 
 INCLUDE "text/JohtoWave.asm"
+
+
+SECTION "Johto Finish Text", ROMX
+
+INCLUDE "text/JohtoFinish.asm"
