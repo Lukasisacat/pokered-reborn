@@ -2,9 +2,9 @@
 ; All text follows STORY_BIBLE.md.
 
 _GoldHouseGoldText::
-	text "You're RED, the"
-	line "quiet kid from"
-	cont "KANTO?"
+	text "You're <PLAYER>!"
+	line "The quiet kid"
+	cont "from KANTO?"
 	para "You crossed over"
 	line "when the pulse"
 	cont "hit ILEX SHRINE."
@@ -878,9 +878,9 @@ _Route27YoungsterText::
 	text "A quiet kid left"
 	line "PALLET TOWN over"
 	cont "the mountains."
-	para "His name is RED."
-	line "He carries no"
-	cont "extra words."
+	para "His name is"
+	line "<PLAYER>. He keeps"
+	cont "his words few."
 	done
 
 _Route27SuperNerdText::

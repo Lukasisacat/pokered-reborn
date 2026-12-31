@@ -1730,26 +1730,36 @@ _IntroducePlayerText::
 	prompt
 
 _IntroduceRivalText::
-	text "This is my grand-"
-	line "son. He's been"
-	cont "your rival since"
-	cont "you were a baby."
+	text "...Sigh..."
 
-	para "...Erm, what is"
-	line "his name again?"
+	para "Er... this boy"
+	line "is my grandson."
+	cont "He lives with me"
+	cont "now."
+
+	para "He... bullies the"
+	line "other children."
+	cont "I keep hoping"
+	cont "he'll change."
+
+	para "Ahem... I'm sorry."
+	line "What is his name"
+	cont "again?"
 	prompt
 
 _OakSpeechText3::
 	text "<PLAYER>!"
 
-	para "Your very own"
-	line "#MON legend is"
-	cont "about to unfold!"
+	para "Your own #MON"
+	line "story starts now."
 
-	para "A world of dreams"
-	line "and adventures"
-	cont "with #MON"
-	cont "awaits! Let's go!"
+	para "The roads here"
+	line "have felt odd"
+	cont "lately. Stay"
+	cont "alert, <PLAYER>!"
+
+	para "Come on! Let's"
+	line "go!"
 	done
 
 _DoYouWantToNicknameText::
@@ -1761,14 +1771,20 @@ _DoYouWantToNicknameText::
 	done
 
 _YourNameIsText::
-	text "Right! So your"
-	line "name is <PLAYER>!"
+	text "Ah... right!"
+	line "So your name is"
+	cont "<PLAYER>!"
 	prompt
 
 _HisNameIsText::
-	text "That's right! I"
-	line "remember now! His"
-	cont "name is <RIVAL>!"
+	text "Er... right..."
+	line "So his name is"
+	cont "<RIVAL>."
+
+	para "Ahem... I'm sorry"
+	line "about his temper."
+	cont "Please try to be"
+	cont "kind to him."
 	prompt
 
 _WillBeTradedText::

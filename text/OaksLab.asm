@@ -97,23 +97,40 @@ _OaksLabLastMonText::
 	done
 
 _OaksLabOak1WhichPokemonDoYouWantText::
-	text "OAK: Now, <PLAYER>,"
-	line "which #MON do"
+	text "OAK: Er... right."
+
+	para "Now, <PLAYER>."
+	line "Which #MON do"
 	cont "you want?"
+
+	para "Take your time."
+	line "Don't mind"
+	cont "<RIVAL>'s glare."
 	done
 
 _OaksLabOak1YourPokemonCanFightText::
-	text "OAK: If a wild"
-	line "#MON appears,"
-	cont "your #MON can"
-	cont "fight against it!"
+	text "OAK: Ahem..."
+
+	para "If a wild #MON"
+	line "appears, your"
+	cont "#MON can fight"
+	cont "it."
+
+	para "Er... it's safer"
+	line "than it sounds."
 	done
 
 _OaksLabOak1RaiseYourYoungPokemonText::
-	text "OAK: <PLAYER>,"
-	line "raise your young"
-	cont "#MON by making"
-	cont "it fight!"
+	text "OAK: Grow close"
+	line "to your #MON,"
+	cont "<PLAYER>."
+
+	para "A trainer who"
+	line "cares earns"
+	cont "trust. Not fear."
+
+	para "Er... remember"
+	line "that. Please."
 	done
 
 _OaksLabOak1DeliverParcelText::
@@ -239,30 +256,34 @@ _OaksLabRivalFedUpWithWaitingText::
 
 _OaksLabOakChooseMonText::
 	text "OAK: <RIVAL>?"
-	line "Let me think..."
 
-	para "Oh, that's right,"
-	line "I told you to"
-	cont "come! Just wait!"
+	para "Er... yes. I"
+	line "did call you."
 
-	para "Here, <PLAYER>!"
+	para "Ahem... excuse"
+	line "me, <PLAYER>."
 
-	para "There are 3"
-	line "#MON here!"
-
-	para "Haha!"
+	para "There are three"
+	line "#MON here."
 
 	para "They are inside"
 	line "the # BALLs."
 
 	para "When I was young,"
 	line "I was a serious"
-	cont "#MON trainer!"
+	cont "#MON trainer."
 
 	para "In my old age, I"
-	line "have only 3 left,"
-	cont "but you can have"
-	cont "one! Choose!"
+	line "have only three"
+	cont "left, but you"
+	cont "may have one."
+
+	para "Er... choose"
+	line "one. Please."
+
+	para "And <RIVAL>..."
+	line "Try to be civil"
+	cont "today."
 	done
 
 _OaksLabRivalWhatAboutMeText::
@@ -281,14 +302,30 @@ _OaksLabRivalWhatAboutMeText::
 	done
 
 _OaksLabOakBePatientText::
-	text "OAK: Be patient!"
-	line "<RIVAL>, you can"
-	cont "have one too!"
+	text "OAK: Er... be"
+	line "patient, <RIVAL>."
+
+	para "You can have one"
+	line "too."
+
+	para "Ahem... please"
+	line "don't push poor"
+	cont "<PLAYER>."
+
+	para "I'm sorry. Calm"
+	line "down now."
 	done
 
 _OaksLabOakDontGoAwayYetText::
-	text "OAK: Hey! Don't go"
-	line "away yet!"
+	text "OAK: Hey! Wait!"
+
+	para "Don't go yet."
+
+	para "Er... I still"
+	line "need to give you"
+	cont "something."
+
+	para "Please come back."
 	done
 
 _OaksLabRivalIllTakeThisOneText::
@@ -400,9 +437,17 @@ _OaksLabRivalWhatDidYouCallMeForText::
 	done
 
 _OaksLabOakIHaveARequestText::
-	text "OAK: Oh right! I"
-	line "have a request"
-	cont "of you two."
+	text "OAK: Oh right!"
+
+	para "Er... I have a"
+	line "request for you"
+	cont "two."
+
+	para "...Sigh..."
+
+	para "Ahem... maybe"
+	line "it can soften"
+	cont "<RIVAL>'s heart."
 	done
 
 _OaksLabOakMyInventionPokedexText::
@@ -417,12 +462,22 @@ _OaksLabOakMyInventionPokedexText::
 
 	para "It's a hi-tech"
 	line "encyclopedia!"
+
+	para "Er... <RIVAL> will"
+	line "get one too."
+	cont "I'm sorry."
 	done
 
 _OaksLabOakGotPokedexText::
-	text "OAK: <PLAYER> and"
-	line "<RIVAL>! Take"
-	cont "these with you!"
+	text "OAK: Er... yes."
+
+	para "<PLAYER> and"
+	line "<RIVAL>, take"
+	cont "these with you."
+
+	para "Ahem... please"
+	line "take good care"
+	cont "of them."
 
 	para "<PLAYER> got"
 	line "#DEX from OAK!@"
@@ -435,6 +490,10 @@ _OaksLabOakThatWasMyDreamText::
 	cont "world..."
 
 	para "That was my dream!"
+
+	para "Er... with"
+	line "<RIVAL>, I'm not"
+	cont "sure. I'm sorry."
 
 	para "But, I'm too old!"
 	line "I can't do it!"

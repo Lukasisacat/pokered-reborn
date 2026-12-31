@@ -27,15 +27,23 @@ Celebi is the story catalyst. Do not replace it with a new species. Do not inven
 - Goldenrod Radio Tower and salvaged Silph technology are tied to the interference.
 - Ecruteak's Tin Tower and the GS Ball resonate with Celebi. That resonance can calm Celebi if the shrine hardware is shut down.
 - Kurt and the Ecruteak sages know practical shrine work. They do not lecture in vague mysticism. They name the hardware, the risk, and the next step.
-- Red is silent. He crossed over from Kanto right as the distortion hit. NPCs may treat him as an outsider.
-- Silver is the rival. Use she/her pronouns. She is blunt, impatient, and unsentimental. She is trapped in the Johto shift while hunting the Rocket remnants, and she is furious about their mess.
+- HAROLD is silent. He crossed over from Kanto right as the distortion hit. NPCs may treat him as an outsider. Never call him Red, Gold, or Ethan in game. His default player name is HAROLD; original alternatives are CALVIN, MARCUS, DEVON, TREVOR, and GRANT.
+- Silver is the Johto rival. Use she/her pronouns. She is blunt, impatient, and unsentimental. She is trapped in the Johto shift while hunting the Rocket remnants, and she is furious about their mess.
+- VANCE is the Kanto rival and Oak's grandson. His default rival name is VANCE; original alternatives are DAMON, BLAIR, GRANT, SPIKE, and TROY. He is a mean-spirited bully and sore loser who treats Pokémon as tools. Keep his rants E-rated: no profanity and no slurs.
+- Prof. Oak stammers, sighs, and apologizes when VANCE is present or mentioned.
 - Prof. Elm is frazzled and fast-talking. He tracks temporal distortion waves and scrambled radio frequencies from his lab.
 - Rocket executives are cold, arrogant ex-Silph scientists. Their time-rewind experiment spiraled out of control. They blame the equipment, the field, or Celebi before they blame themselves.
 
 ## 4. Character Voices
 
-### RED
-Silent. His dialogue is only `...` when a text label needs his voice. Other characters describe him as the quiet outsider from Kanto who arrived as the pulse hit.
+### HAROLD (Kanto Protagonist)
+Silent. His dialogue is only `...` when a text label needs his voice. Other characters describe him as the quiet outsider from Kanto who arrived as the pulse hit. Never call him Red, Gold, or Ethan in game. Use the Space World '97 Gold sprites for his walking sprite, front sprite, and back sprite. Keep the original Gen I bicycle sprites.
+
+### VANCE (Kanto Rival — Oak's Grandson)
+A mean-spirited bully and sore loser. He brags, mocks HAROLD, and treats Pokémon as tools. His rants stay E-rated: no profanity and no slurs. Oak is visibly uncomfortable around him.
+
+### Prof. Oak (Kanto)
+Kind but flustered. He stammers, sighs, and apologizes whenever VANCE is present or mentioned, especially at the intro name prompt, starter selection, Pokédex handoff, and Indigo Plateau.
 
 ### SILVER (Rival — She/Her)
 Blunt, impatient, unsentimental. Short sentences. She does not comfort or praise. She hunts Rocket remnants because they ruined the region and trapped her in the Johto shift. She gives facts and warnings, not speeches.
@@ -103,7 +111,7 @@ _ExampleText::
 - Preserve existing text labels and script pointers where possible. If several NPCs share one label, split them into separate labels so each speaker gives a fitting line.
 - Do not add non-ROM species. Keep existing valid species names such as PIDGEY, RATTATA, HOOTHOOT, SNUBBULL, SPINARAK, MARILL, HOUNDOUR, CHIKORITA, CYNDAQUIL, SUNKERN, SUNFLORA, BELLSPROUT, SLOWPOKE, MAGIKARP, POLIWAG, CATERPIE, and CELEBI.
 - Do not change battle rosters or encounter tables while writing dialogue.
-- Keep Red silent and Silver she/her in every reference.
+- Keep HAROLD silent (never Red, Gold, or Ethan), VANCE a mean E-rated bully, and Silver she/her in every reference.
 - Every sign and NPC in Johto maps must obey this bible after any edit.
 
 ## 8. Rewrite Checklist
@@ -116,5 +124,5 @@ Before finishing a Johto text change:
 4. No banned phrase or generic filler appears.
 5. Every town/route NPC gives a shift reaction, Rocket rumor, or practical tip.
 6. No unreleased Space World '97 dex species is named.
-7. Red stays silent; Silver is she/her; Elm is frazzled and technical; Kurt and the sages are practical; Rocket executives are cold ex-Silph scientists.
+7. HAROLD stays silent (never Red, Gold, or Ethan); VANCE is a mean E-rated bully; Silver is she/her; Elm is frazzled and technical; Kurt and the sages are practical; Rocket executives are cold ex-Silph scientists.
 8. The project compiles cleanly.

@@ -127,76 +127,93 @@ _ChampionsRoomRivalAfterBattleText::
 	done
 
 _ChampionsRoomOakText::
-	text "OAK: <PLAYER>!"
+	text "OAK: Er..."
+	line "<PLAYER>!"
 	done
 
 _ChampionsRoomOakCongratulatesPlayerText::
-	text "OAK: So, you won!"
-	line "Congratulations!"
-	cont "You're the new"
-	cont "#MON LEAGUE"
-	cont "champion!"
+	text "OAK: So... you"
+	line "won."
 
-	para "You've grown up so"
+	para "Congratulations,"
+	line "champion."
+
+	para "You've grown so"
 	line "much since you"
 	cont "first left with"
 	cont "@"
 	text_ram wNameBuffer
-	text "!"
+	text "."
 
-	para "<PLAYER>, you have"
-	line "come of age!"
+	para "Er... I'm sorry"
+	line "you had to face"
+	cont "my grandson's"
+	cont "cruelty."
+
+	para "You rose above"
+	line "it. Well done."
 	done
 
 _ChampionsRoomOakDisappointedWithRivalText::
 	text "OAK: <RIVAL>!"
-	line "I'm disappointed"
-	cont "in you!"
 
-	para "I came as soon"
-	line "as I heard you'd"
+	para "Ahem... I'm"
+	line "ashamed of you."
+
+	para "I came running"
+	line "when I heard you'd"
 	cont "beaten the ELITE"
 	cont "FOUR."
 
-	para "But when I got"
-	line "here, you'd"
-	cont "already lost!"
+	para "But I find you"
+	line "throwing a fit"
+	cont "after losing."
 
-	para "And I heard how"
-	line "you've been"
-	cont "treating your"
-	cont "rivals and your"
-	cont "#MON!"
+	para "...Sigh..."
 
-	para "You bully people"
-	line "and push them"
-	cont "around. That's"
-	cont "not how a real"
-	cont "trainer acts!"
+	para "You bully your"
+	line "rivals. You scare"
+	cont "your #MON."
 
-	para "You've forgotten"
-	line "to treat your"
-	cont "#MON with trust"
-	cont "and love!"
+	para "That's not"
+	line "strength!"
 
-	para "Until you learn"
-	line "that, you'll"
-	cont "never be a champ"
-	cont "again!"
+	para "A champion earns"
+	line "trust. You've"
+	cont "earned nothing."
+
+	para "Er... <PLAYER>."
+	line "I'm sorry for"
+	cont "his behavior."
+
+	para "<RIVAL>, go home"
+	line "and think about"
+	cont "what you've done."
 	done
 
 _ChampionsRoomOakComeWithMeText::
-	text "OAK: <PLAYER>!"
+	text "OAK: <PLAYER>..."
 
-	para "You understand"
-	line "that your victory"
-	cont "was not just your"
-	cont "own doing!"
+	para "Ahem... I'm"
+	line "sorry for the"
+	cont "ugly words you"
+	cont "had to hear."
 
-	para "The bond you share"
-	line "with your #MON"
-	cont "is marvelous!"
+	para "Your victory"
+	line "wasn't just"
+	cont "your own doing."
 
-	para "<PLAYER>!"
-	line "Come with me!"
+	para "The bond you"
+	line "share with your"
+	cont "#MON is"
+	cont "remarkable."
+
+	para "Maybe... maybe"
+	line "it can teach"
+	cont "<RIVAL> a thing"
+	cont "or two."
+
+	para "Now then! Come"
+	line "with me. We've"
+	cont "a hall to visit."
 	done
