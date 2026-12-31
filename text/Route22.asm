@@ -1,101 +1,158 @@
 _Route22RivalBeforeBattleText1::
-	text "<RIVAL>: Hey!"
+	text "<RIVAL>: Hey,"
 	line "<PLAYER>!"
 
-	para "You're going to"
-	line "#MON LEAGUE?"
+	para "You're at the"
+	line "LEAGUE gate with"
+	cont "zero BADGEs?!"
 
-	para "Forget it! You"
-	line "probably don't"
-	cont "have any BADGEs!"
+	para "Hahaha! What a"
+	line "joke!"
 
-	para "The guard won't"
-	line "let you through!"
+	para "The guard's"
+	line "gonna toss you"
+	cont "out on your ear!"
 
-	para "By the way, did"
-	line "your #MON"
-	cont "get any stronger?"
+	para "And your team?"
+	line "Dead weight! All"
+	cont "of it!"
+
+	para "You're wasting"
+	line "everybody's time!"
 	done
 
 _Route22RivalAfterBattleText1::
-	text "I heard #MON"
-	line "LEAGUE has many"
-	cont "tough trainers!"
+	text "<RIVAL>: Tch!"
 
-	para "I have to figure"
-	line "out how to get"
-	cont "past them!"
+	para "So you got one"
+	line "lucky win!"
 
-	para "You should quit"
-	line "dawdling and get"
-	cont "a move on!"
+	para "Don't get used"
+	line "to it!"
+
+	para "I heard the"
+	line "LEAGUE's got"
+	cont "tough trainers."
+
+	para "They'll chew up"
+	line "dead weight like"
+	cont "your team!"
+
+	para "The guard still"
+	line "won't let you"
+	cont "past those gates!"
 	done
 
 _Route22Rival1DefeatedText::
 	text "Awww!"
-	line "You just lucked"
-	cont "out!"
+	line "You lucked out!"
+
+	para "I wasn't ready!"
+
+	para "A twerp with"
+	line "zero BADGEs"
+	cont "shouldn't beat"
+	cont "me!"
+
+	para "Shut up and"
+	line "wipe that grin"
+	cont "off your face!"
 	prompt
 
 _Route22Rival1VictoryText::
-	text "<RIVAL>: What?"
-	line "Why do I have 2"
-	cont "#MON?"
+	text "<RIVAL>: Hah!"
 
-	para "You should catch"
-	cont "some more too!"
+	para "What'd you"
+	line "expect? You're"
+	cont "carrying dead"
+	cont "weight!"
+
+	para "What's with"
+	line "only two #MON?"
+
+	para "You're gonna"
+	line "get tossed out"
+	cont "at the gate for"
+	cont "sure!"
 	prompt
 
 _Route22RivalBeforeBattleText2::
 	text "<RIVAL>: What?"
-	line "<PLAYER>! What a"
-	cont "surprise to see"
-	cont "you here!"
 
-	para "So you're going to"
-	line "#MON LEAGUE?"
+	para "<PLAYER>! You"
+	line "again?!"
 
-	para "You collected all"
-	line "the BADGEs too?"
-	cont "That's cool!"
+	para "So you got a"
+	line "few BADGEs."
 
-	para "Then I'll whip you"
-	line "<PLAYER> as a"
-	cont "warm up for"
-	cont "#MON LEAGUE!"
+	para "Big deal!"
 
-	para "Come on!"
+	para "You're still"
+	line "dead weight at"
+	cont "the LEAGUE gate!"
+
+	para "The guard's gonna"
+	line "laugh in your"
+	cont "face!"
+
+	para "Let's see how"
+	line "long your team"
+	cont "lasts this time!"
 	done
 
 _Route22RivalAfterBattleText2::
-	text "That loosened me"
-	line "up! I'm ready for"
-	cont "#MON LEAGUE!"
+	text "<RIVAL>: Hmph!"
 
-	para "<PLAYER>, you need"
-	line "more practice!"
+	para "Fine! You got"
+	line "a little better!"
 
-	para "But hey, you know"
-	line "that! I'm out of"
-	cont "here. Smell ya!"
+	para "Don't look so"
+	line "pleased with"
+	cont "yourself, twerp!"
+
+	para "You're still a"
+	line "second-rate team"
+	cont "of dead weight!"
+
+	para "Stay out of my"
+	line "way at the"
+	cont "LEAGUE!"
+
+	para "Go on home and"
+	line "brag to your mom!"
 	done
 
 _Route22Rival2DefeatedText::
-	text "What!?"
+	text "What?!"
+	line "No way!"
 
-	para "I was just"
-	line "careless!"
+	para "I was careless!"
+	line "That's all!"
+
+	para "Don't laugh!"
+	line "This doesn't"
+	cont "count!"
+
+	para "You're a twerp"
+	line "with dead weight"
+	cont "for a team!"
 	prompt
 
 _Route22Rival2VictoryText::
 	text "<RIVAL>: Hahaha!"
-	line "<PLAYER>! That's"
-	cont "your best? You're"
-	cont "nowhere near as"
-	cont "good as me, pal!"
+
+	para "<PLAYER>! That's"
+	line "your best?!"
+
+	para "What a joke!"
+
+	para "Your team's"
+	line "dead weight!"
 
 	para "Go train some"
-	line "more! You loser!"
+	line "more and stay"
+	cont "away from the"
+	cont "LEAGUE gate!"
 	prompt
 
 _Route22PokemonLeagueSignText::

@@ -1,31 +1,56 @@
 _CeruleanCityRivalPreBattleText::
-	text "<RIVAL>: Yo!"
+	text "<RIVAL>: Yo,"
 	line "<PLAYER>!"
 
 	para "You're still"
-	line "struggling along"
-	cont "back here?"
+	line "crawling out"
+	cont "of MT. MOON?"
 
-	para "I'm doing great!"
-	line "I caught a bunch"
-	cont "of strong and"
-	cont "smart #MON!"
+	para "I already beat"
+	line "MISTY and got"
+	cont "her BADGE!"
 
-	para "Here, let me see"
-	line "what you caught,"
-	cont "<PLAYER>!"
+	para "I even visited"
+	line "BILL's house!"
+
+	para "You were stuck"
+	line "in MT. MOON the"
+	cont "whole time!"
+
+	para "Come on, twerp!"
+	line "Let's see what"
+	cont "you caught!"
 	done
 
 _CeruleanCityRivalDefeatedText::
 	text "Hey!"
 	line "Take it easy!"
-	cont "You won already!"
+
+	para "You won already!"
+
+	para "I just beat"
+	line "MISTY! My team's"
+	cont "worn out from"
+	cont "her GYM!"
+
+	para "Don't get cocky!"
+	line "This was a fluke!"
 	prompt
 
 _CeruleanCityRivalVictoryText::
 	text "Heh!"
-	line "You're no match"
-	cont "for my genius!"
+	line "What a joke!"
+
+	para "You're no match"
+	line "for my genius!"
+
+	para "Go crawl back"
+	line "into MT. MOON"
+	cont "with that weak"
+	cont "team!"
+
+	para "I'm going to go"
+	line "see BILL again!"
 	prompt
 
 _CeruleanCityRivalIWentToBillsText::
@@ -37,15 +62,19 @@ _CeruleanCityRivalIWentToBillsText::
 	cont "show me his rare"
 	cont "#MON!"
 
-	para "That added a lot"
-	line "of pages to my"
-	cont "#DEX!"
+	para "My #DEX grew!"
+	line "How's yours?"
+	cont "Still empty?"
 
-	para "After all, BILL's"
-	line "world famous as a"
-	cont "#MANIAC!"
+	para "I already beat"
+	line "MISTY and got"
+	cont "her BADGE too!"
 
-	para "He invented the"
+	para "You? You're still"
+	line "crawling out of"
+	cont "MT. MOON!"
+
+	para "BILL invented the"
 	line "#MON Storage"
 	cont "System on PC!"
 
@@ -53,9 +82,9 @@ _CeruleanCityRivalIWentToBillsText::
 	line "his system, go"
 	cont "thank him!"
 
-	para "Well, I better"
-	line "get rolling!"
-	cont "Smell ya later!"
+	para "Well, I'm out"
+	line "of here! Smell"
+	cont "ya later!"
 	done
 
 _CeruleanCityRocketText::

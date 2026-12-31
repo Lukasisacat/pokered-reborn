@@ -9,55 +9,80 @@ _SSAnne2FWaiterText::
 	done
 
 _SSAnne2FRivalText::
-	text "<RIVAL>: Bonjour!"
+	text "<RIVAL>: Hey,"
 	line "<PLAYER>!"
 
-	para "Imagine seeing"
-	line "you here!"
+	para "You look green!"
+	line "Already seasick?"
 
-	para "<PLAYER>, were you"
-	line "really invited?"
+	para "How's your #DEX"
+	line "coming? Still"
+	cont "empty?"
 
-	para "So how's your"
-	line "#DEX coming?"
+	para "I've already"
+	line "caught 40 kinds!"
 
-	para "I already caught"
-	line "40 kinds, pal!"
+	para "I even got the"
+	line "CUT HM from the"
+	cont "CAPTAIN himself!"
 
-	para "Different kinds"
-	line "are everywhere!"
+	para "A seasick twerp"
+	line "like you should"
+	cont "stay on deck!"
 
-	para "Crawl around in"
-	line "grassy areas!"
+	para "Come on! Let's"
+	line "see if you can"
+	cont "even stand up!"
 	done
 
 _SSAnne2FRivalDefeatedText::
-	text "Humph!"
+	text "What?!"
+	line "No way!"
 
-	para "At least you're"
-	line "raising your"
-	cont "#MON!"
+	para "I got the CUT HM"
+	line "from the CAPTAIN"
+	cont "and you still"
+	cont "beat me?!"
+
+	para "Ugh! Don't let"
+	line "it go to your"
+	cont "head, twerp!"
 	prompt
 
 _SSAnne2FRivalVictoryText::
-	text "<PLAYER>! What are"
-	line "you, seasick?"
+	text "Hahaha!"
+	line "You're green!"
 
-	para "You should shape"
-	line "up, pal!"
+	para "Seasick and"
+	line "slow!"
+
+	para "Your #DEX's"
+	line "empty! You"
+	cont "shouldn't even"
+	cont "be on deck!"
+
+	para "Go lie down"
+	line "before you barf!"
 	prompt
 
 _SSAnne2FRivalCutMasterText::
-	text "<RIVAL>: I heard"
-	line "there was a CUT"
-	cont "master on board."
+	text "<RIVAL>: Hey,"
+	line "<PLAYER>!"
 
-	para "But, he was just a"
-	line "seasick, old man!"
+	para "I heard there's"
+	line "a CUT master"
+	cont "on this ship."
 
-	para "But, CUT itself is"
-	line "really useful!"
+	para "It's the CAPTAIN"
+	line "himself! I got"
+	cont "the CUT HM from"
+	cont "him already!"
 
-	para "You should go see"
-	line "him! Smell ya!"
+	para "You? With that"
+	line "empty #DEX,"
+	cont "you'd better"
+	cont "scram before you"
+	cont "get seasick!"
+
+	para "Smell ya later!"
 	done

@@ -1,22 +1,58 @@
 _OaksLabRivalGrampsIsntAroundText::
-	text "<RIVAL>: Yo"
-	line "<PLAYER>! Gramps"
-	cont "isn't around!"
+	text "<RIVAL>: Well,"
+	line "look who's late!"
+
+	para "Gramps isn't"
+	line "around, <PLAYER>."
+
+	para "What's wrong?"
+	line "Forget how to"
+	cont "open a door?"
+
+	para "He's probably"
+	line "busy bragging"
+	cont "about me again."
+
+	para "Too bad you're"
+	line "not his favorite!"
 	done
 
 _OaksLabRivalGoAheadAndChooseText::
-	text "<RIVAL>: Heh, I"
-	line "don't need to be"
-	cont "greedy like you!"
+	text "<RIVAL>: Hah!"
+
+	para "You're late AND"
+	line "clueless!"
 
 	para "Go ahead and"
-	line "choose, <PLAYER>!"
+	line "pick one now,"
+	cont "<PLAYER>!"
+
+	para "Take your time."
+	line "You'll pick the"
+	cont "wrong one anyway!"
+
+	para "Gramps lets me"
+	line "do whatever I"
+	cont "want. You? He"
+	cont "just feels sorry"
+	cont "for you!"
 	done
 
 _OaksLabRivalMyPokemonLooksStrongerText::
-	text "<RIVAL>: My"
-	line "#MON looks a"
-	cont "lot stronger."
+	text "<RIVAL>: Ha!"
+
+	para "I got the one"
+	line "that beats yours!"
+
+	para "I picked it just"
+	line "to tick you off,"
+	cont "<PLAYER>!"
+
+	para "My #MON's gonna"
+	line "crush yours, and"
+	cont "Gramps knows I'm"
+	cont "the one with real"
+	cont "talent!"
 	done
 
 _OaksLabThoseArePokeBallsText::
@@ -186,8 +222,19 @@ _OaksLabGirlText::
 
 _OaksLabRivalFedUpWithWaitingText::
 	text "<RIVAL>: Gramps!"
-	line "I'm fed up with"
-	cont "waiting!"
+
+	para "I'm sick of"
+	line "waiting around!"
+
+	para "You're giving"
+	line "the twerp first"
+	cont "pick? What about"
+	cont "me?!"
+
+	para "I'm your"
+	line "grandson! You're"
+	cont "supposed to side"
+	cont "with me!"
 	done
 
 _OaksLabOakChooseMonText::
@@ -220,8 +267,17 @@ _OaksLabOakChooseMonText::
 
 _OaksLabRivalWhatAboutMeText::
 	text "<RIVAL>: Hey!"
-	line "Gramps! What"
-	cont "about me?"
+
+	para "What about me,"
+	line "Gramps?"
+
+	para "You've been"
+	line "babying this"
+	cont "twerp all day!"
+
+	para "I'm your"
+	line "grandson! Act"
+	cont "like it for once!"
 	done
 
 _OaksLabOakBePatientText::
@@ -236,8 +292,17 @@ _OaksLabOakDontGoAwayYetText::
 	done
 
 _OaksLabRivalIllTakeThisOneText::
-	text "<RIVAL>: I'll take"
-	line "this one, then!"
+	text "<RIVAL>: Then"
+	line "I'll take this"
+	cont "one!"
+
+	para "The one that"
+	line "beats yours!"
+
+	para "You're too slow,"
+	line "<PLAYER>! That's"
+	cont "what you get for"
+	cont "taking forever!"
 	done
 
 _OaksLabRivalReceivedMonText::
@@ -248,44 +313,90 @@ _OaksLabRivalReceivedMonText::
 	text_end
 
 _OaksLabRivalIllTakeYouOnText::
-	text "<RIVAL>: Wait"
-	line "<PLAYER>!"
-	cont "Let's check out"
-	cont "our #MON!"
+	text "<RIVAL>: Hold"
+	line "it, <PLAYER>!"
 
-	para "Come on, I'll take"
-	line "you on!"
+	para "Let's see if your"
+	line "starter can last"
+	cont "one turn against"
+	cont "mine!"
+
+	para "I got the type"
+	line "that beats yours"
+	cont "on purpose!"
+
+	para "Come on! Let's"
+	line "see you cry!"
 	done
 
 _OaksLabRivalIPickedTheWrongPokemonText::
-	text "WHAT?"
-	line "Unbelievable!"
-	cont "I picked the"
-	cont "wrong #MON!"
+	text "WHAT?!"
+	line "No way!"
+
+	para "I picked the"
+	line "wrong #MON!"
+
+	para "Darn it! This"
+	line "is your fault,"
+	cont "Gramps!"
+
+	para "You set me up"
+	line "with a dud!"
 	prompt
 
 _OaksLabRivalAmIGreatOrWhatText::
-	text "<RIVAL>: Yeah! Am"
-	line "I great or what?"
+	text "<RIVAL>: Yeah!"
+
+	para "I'm great!"
+
+	para "Did you see"
+	line "that, Gramps?"
+
+	para "I'm the one"
+	line "with real talent"
+	cont "in this family!"
 	prompt
 
 _OaksLabRivalSmellYouLaterText::
-	text "<RIVAL>: Okay!"
-	line "I'll make my"
-	cont "#MON fight to"
-	cont "toughen it up!"
+	text "<RIVAL>: Later!"
 
-	para "<PLAYER>! Gramps!"
-	line "Smell you later!"
+	para "I'm gonna train"
+	line "my #MON until"
+	cont "it wipes the floor"
+	cont "with yours!"
+
+	para "Gramps! Quit"
+	line "smiling at the"
+	cont "twerp and watch"
+	cont "me win!"
+
+	para "Stay out of my"
+	line "way, <PLAYER>!"
+	cont "Smell ya later!"
 	done
 
 _OaksLabRivalGrampsText::
 	text "<RIVAL>: Gramps!"
+
+	para "What do you want"
+	line "now? I'm busy!"
+
+	para "Don't tell me"
+	line "you're giving the"
+	cont "twerp a #DEX"
+	cont "too?"
 	done
 
 _OaksLabRivalWhatDidYouCallMeForText::
-	text "<RIVAL>: What did"
-	line "you call me for?"
+	text "<RIVAL>: What"
+	line "did you call me"
+	cont "for, Gramps?"
+
+	para "Make it quick!"
+	line "I've got better"
+	cont "things to do than"
+	cont "babysit this"
+	cont "twerp!"
 	done
 
 _OaksLabOakIHaveARequestText::
@@ -341,21 +452,23 @@ _OaksLabOakThatWasMyDreamText::
 	done
 
 _OaksLabRivalLeaveItAllToMeText::
-	text "<RIVAL>: Alright"
-	line "Gramps! Leave it"
-	cont "all to me!"
+	text "<RIVAL>: Hah!"
 
-	para "<PLAYER>, I hate to"
-	line "say it, but I"
-	cont "don't need you!"
+	para "Leave it all to"
+	line "me, Gramps!"
 
-	para "I know! I'll"
-	line "borrow a TOWN MAP"
-	cont "from my sis!"
+	para "The twerp will"
+	line "just slow me"
+	cont "down!"
 
-	para "I'll tell her not"
-	line "to lend you one,"
-	cont "<PLAYER>! Hahaha!"
+	para "I'll borrow a"
+	line "TOWN MAP from my"
+	cont "sis. I'll tell"
+	cont "her not to lend"
+	cont "you hers, twerp!"
+
+	para "Hahaha! Smell"
+	line "ya later!"
 	done
 
 _OaksLabScientistText::

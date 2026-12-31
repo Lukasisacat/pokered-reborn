@@ -146,64 +146,95 @@ _SilphCo7FRocket3AfterBattleText::
 
 _SilphCo7FRivalText::
 	text "<RIVAL>: What"
-	line "kept you <PLAYER>?"
+	line "kept you, twerp?"
+
+	para "Did you get lost"
+	line "on the warp pads"
+	cont "again?"
 	done
 
 _SilphCo7FRivalWaitedHereText::
 	text "<RIVAL>: Hahaha!"
-	line "I thought you'd"
-	cont "turn up if I"
+
+	para "I knew you'd"
+	line "turn up if I"
 	cont "waited here!"
 
-	para "I guess TEAM"
-	line "ROCKET slowed you"
-	cont "down! Not that I"
-	cont "care!"
+	para "I already mowed"
+	line "through TEAM"
+	cont "ROCKET up here!"
 
-	para "I saw you in"
-	line "SAFFRON, so I"
-	cont "decided to see if"
-	cont "you got better!"
+	para "What kept you?"
+	line "Get lost on the"
+	cont "warp pads again?"
+
+	para "You're a pest,"
+	line "<PLAYER>! Always"
+	cont "getting in my"
+	cont "way!"
+
+	para "Let's settle this"
+	line "so I can get"
+	cont "moving!"
 	done
 
 _SilphCo7FRivalDefeatedText::
 	text "Oh ho!"
-	line "So, you are ready"
+	line "So you're ready"
 	cont "for BOSS ROCKET!"
+
+	para "Fine! Go on in!"
+
+	para "I mowed down"
+	line "every ROCKET"
+	cont "up here, and"
+	cont "you're just a"
+	cont "pest in my way!"
+
+	para "I let you win!"
+	line "Don't forget it!"
 	prompt
 
 _SilphCo7FRivalVictoryText::
-	text "<RIVAL>: How can"
-	line "I put this?"
+	text "<RIVAL>: Hah!"
 
-	para "You're not good"
-	line "enough to play"
-	cont "with us big boys!"
+	para "You got lost on"
+	line "the warp pads AND"
+	cont "you can't battle!"
+
+	para "I mowed through"
+	line "TEAM ROCKET while"
+	cont "you were spinning"
+	cont "in circles!"
+
+	para "You're just an"
+	line "annoying pest"
+	cont "in my way!"
+
+	para "Scram, twerp!"
 	prompt
 
 _SilphCo7FRivalGoodLuckToYouText::
 	text "Well, <PLAYER>!"
 
-	para "I'm moving on up"
-	line "and ahead!"
+	para "I'm moving on up!"
 
-	para "By checking my"
-	line "#DEX, I'm"
-	cont "starting to see"
-	cont "what's strong and"
-	cont "how they evolve!"
-
-	para "I'm going to the"
-	line "#MON LEAGUE"
+	para "I'm heading to"
+	line "the #MON LEAGUE"
 	cont "to boot out the"
 	cont "ELITE FOUR!"
 
 	para "I'll become the"
-	line "world's most"
-	cont "powerful trainer!"
+	line "world's greatest"
+	cont "trainer!"
 
-	para "<PLAYER>, well"
-	line "good luck to you!"
-	cont "Don't sweat it!"
-	cont "Smell ya!"
+	para "You? Stay out"
+	line "of my way!"
+
+	para "You're just a"
+	line "pest, and I've"
+	cont "got bigger fish"
+	cont "to fry!"
+
+	para "Smell ya later!"
 	done
