@@ -195,7 +195,11 @@ HoFLoadPlayerPics:
 	ld de, RedPicBack
 	ld a, BANK(RedPicBack)
 	call UncompressSpriteFromDE
-	predef ScaleSpriteByTwo
+; RedPicBack is 7x7 tiles already; use it at 1:1 scale.
+	ld hl, sSpriteBuffer1
+	ld de, sSpriteBuffer0
+	ld bc, 2 * SPRITEBUFFERSIZE
+	call CopyData
 	ld de, vBackPic
 	call InterlaceMergeSpriteBuffers
 	ld c, $1

@@ -6214,14 +6214,23 @@ SwapPlayerAndEnemyLevels:
 LoadPlayerBackPic:
 	ld a, [wBattleType]
 	dec a ; is it the old man tutorial?
+	jr z, .oldManPic
 	ld de, RedPicBack
-	jr nz, .next
-	ld de, OldManPicBack
-.next
 	ld a, BANK(RedPicBack)
-	ASSERT BANK(RedPicBack) == BANK(OldManPicBack)
+	call UncompressSpriteFromDE
+; RedPicBack is already 7x7 tiles (56x56 pixels), so copy its two bit planes
+; straight into sSpriteBuffer0/1 instead of doubling a 4x4 sprite.
+	ld hl, sSpriteBuffer1
+	ld de, sSpriteBuffer0
+	ld bc, 2 * SPRITEBUFFERSIZE
+	call CopyData
+	jr .gotPic
+.oldManPic
+	ld de, OldManPicBack
+	ld a, BANK(OldManPicBack)
 	call UncompressSpriteFromDE
 	predef ScaleSpriteByTwo
+.gotPic
 	ld hl, wShadowOAM
 	xor a
 	ldh [hOAMTile], a ; initial tile number
