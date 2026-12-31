@@ -1,20 +1,24 @@
 _ViridianCityYoungster1Text::
 	text "Those # BALLs"
 	line "at your waist!"
-	cont "You have #MON!"
+	cont "You've got"
+	cont "#MON!"
 
-	para "It's great that"
-	line "you can carry and"
-	cont "use #MON any"
-	cont "time, anywhere!"
+	para "Must be nice to"
+	line "take them out"
+	cont "whenever you want."
+
+	para "What a convenient"
+	line "world, huh."
 	done
 
 _ViridianCityGambler1GymAlwaysClosedText::
-	text "This #MON GYM"
-	line "is always closed."
+	text "Closed again..."
+	line "This GYM's never"
+	cont "open!"
 
-	para "I wonder who the"
-	line "LEADER is?"
+	para "Who's the LEADER"
+	line "anyway?"
 	done
 
 _ViridianCityGambler1GymLeaderReturnedText::
@@ -23,63 +27,74 @@ _ViridianCityGambler1GymLeaderReturnedText::
 	done
 
 _ViridianCityYoungster2YouWantToKnowAboutText::
-	text "You want to know"
-	line "about the 2 kinds"
-	cont "of caterpillar"
+	text "Wanna know about"
+	line "the 2 kinds of"
+	cont "caterpillar"
 	cont "#MON?"
 	done
 
 ViridianCityYoungster2OkThenText::
-	text "Oh, OK then!"
+	text "Suit yourself!"
 	done
 
 ViridianCityYoungster2CaterpieAndWeedleDescriptionText::
-	text "CATERPIE has no"
-	line "poison, but"
-	cont "WEEDLE does."
+	text "CATERPIE's safe."
+	line "WEEDLE's got"
+	cont "poison."
 
-	para "Watch out for its"
-	line "POISON STING!"
+	para "Don't get stung"
+	line "by POISON STING!"
 	done
 
 _ViridianCityGirlHasntHadHisCoffeeYetText::
-	text "Oh Grandpa! Don't"
-	line "be so mean!"
-	cont "He hasn't had his"
-	cont "coffee yet."
+	text "Oh Grandpa!"
+	line "Not again!"
+
+	para "He's tipsy, and"
+	line "we'll just have"
+	cont "to wait till he's"
+	cont "sober. Sorry!"
 	done
 
 _ViridianCityGirlWhenIGoShopText::
-	text "When I go shop in"
-	line "PEWTER CITY, I"
-	cont "have to take the"
-	cont "winding trail in"
-	cont "VIRIDIAN FOREST."
+	text "I go shopping in"
+	line "PEWTER CITY, but"
+
+	para "that FOREST trail"
+	line "twists and turns"
+	cont "the whole way!"
+
+	para "What a pain."
 	done
 
 _ViridianCityOldManSleepyPrivatePropertyText::
-	text "You can't go"
-	line "through here!"
+	text "Hic! ...Hic!"
+	line "Hold it, sonny!"
 
-	para "This is private"
-	line "property!"
+	para "Listen when I'm"
+	line "talking to you!"
+
+	para "Hey! Don't walk"
+	line "away from me!"
 	done
 
 ViridianCityFisherYouCanHaveThisText::
 	text "Yawn!"
-	line "I must have dozed"
-	cont "off in the sun."
+	line "I dozed off in"
+	cont "the sun..."
 
-	para "I had this dream"
-	line "about a DROWZEE"
-	cont "eating my dream."
-	cont "What's this?"
-	cont "Where did this TM"
-	cont "come from?"
+	para "I dreamed a"
+	line "DROWZEE was eating"
+	cont "my dream."
 
-	para "This is spooky!"
-	line "Here, you can"
-	cont "have this TM."
+	para "...Huh? When did"
+	line "I get this TM?"
+
+	para "Did I eat a bad"
+	line "mushroom?"
+
+	para "It's your fault!"
+	line "Here, take it!"
 	prompt
 
 _ViridianCityFisherReceivedTM42Text::
@@ -94,48 +109,53 @@ _ViridianCityFisherTM42ExplanationText::
 	done
 
 _ViridianCityFisherTM42NoRoomText::
-	text "You have too much"
-	line "stuff already."
+	text "Your bag's full."
+	line "Tough luck, kid!"
 	done
 
 _ViridianCityOldManHadMyCoffeeNowText::
-	text "Ahh, I've had my"
-	line "coffee now and I"
-	cont "feel great!"
+	text "Ugh... I think I"
+	line "had a few too"
+	cont "many."
 
-	para "Sure you can go"
-	line "through!"
+	para "My head's"
+	line "pounding..."
 
-	para "Are you in a"
-	line "hurry?"
+	para "Go on through."
+	line "You in a hurry?"
 	done
 
 _ViridianCityOldManKnowHowToCatchPokemonText::
-	text "I see you're using"
-	line "a #DEX."
+	text "Ho ho! So you've"
+	line "got a #DEX!"
 
-	para "When you catch a"
-	line "#MON, #DEX"
-	cont "is automatically"
-	cont "updated."
+	para "Catch #MON and"
+	line "the pages fill in"
+	cont "on their own."
 
-	para "What? Don't you"
+	para "What? You don't"
 	line "know how to catch"
-	cont "#MON?"
+	cont "one? ...Figures."
 
-	para "I'll show you"
-	line "how to then."
+	para "Fine. Watch a pro"
+	line "at work, kid!"
 	done
 
 _ViridianCityOldManTimeIsMoneyText::
 	text "Time is money..."
-	line "Go along then."
+	line "...Can't argue"
+	cont "with a proverb,"
+	cont "kid."
+
+	para "Go along, then."
 	done
 
 _ViridianCityOldManYouNeedToWeakenTheTargetText::
-	text "First, you need"
-	line "to weaken the"
-	cont "target #MON."
+	text "First, weaken the"
+	line "target #MON."
+
+	para "That's the trick."
+	line "Got it, kid?"
 	done
 
 _ViridianCitySignText::
