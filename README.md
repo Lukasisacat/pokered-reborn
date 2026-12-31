@@ -1,6 +1,6 @@
-# pokered-reborn — Johto/Nihon build
+# pokered-reborn — Johto build
 
-pokered-reborn is a fork of pokered-crysaudio, a disassembly of Pokémon Red and Blue with the Pokémon Crystal sound engine by Sanqui and dannye. This fork adds storyline and Johto/Nihon maps, events, text, GBC color support, and a Field Debug Menu.
+pokered-reborn is a fork of pokered-crysaudio, a disassembly of Pokémon Red and Blue with the Pokémon Crystal sound engine by Sanqui and dannye. This fork adds storyline and Johto maps, events, text, GBC color support, and a Field Debug Menu.
 
 It builds these ROMs:
 
@@ -16,7 +16,7 @@ To set up the repository, see [**INSTALL.md**](INSTALL.md). Run `make` from the 
 
 - Pokémon Red/Blue disassembly: pret contributors
 - Pokémon Crystal sound engine port: Sanqui and dannye
-- Johto/Nihon fork: see the repository history
+- Johto fork: see the repository history
 
 ## See also
 

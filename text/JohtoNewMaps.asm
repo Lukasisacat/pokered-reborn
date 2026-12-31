@@ -96,11 +96,11 @@ _TinTower3FSage1FinalText::
 	done
 
 _TinTower3FSage2Text::
-	text "NIHON's tower"
-	line "had only two"
-	cont "floors. These"
-	cont "stairs grew"
-	cont "after the pulse."
+	text "This tower had"
+	line "only two floors."
+	cont "These stairs"
+	cont "grew after the"
+	cont "pulse."
 	para "Watch your step."
 	line "The top floor"
 	cont "is new."
@@ -139,17 +139,17 @@ _TinTower4FElderFinalText::
 	cont "CELEBI's call."
 	para "The roads are"
 	line "folding back to"
-	cont "JOHTO. NIHON"
-	cont "will not fade."
+	cont "their old shape."
+	cont "JOHTO holds."
 	para "Watch over the"
 	line "shrine. Keep"
 	cont "the relay dark."
 	done
 
 _TinTower4FSageText::
-	text "NIHON's bell"
-	line "tower never had"
-	cont "this floor."
+	text "This bell tower"
+	line "never had this"
+	cont "floor before."
 	para "The stairs bend"
 	line "when the field"
 	cont "shifts. Keep"

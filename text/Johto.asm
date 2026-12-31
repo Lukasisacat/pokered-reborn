@@ -380,7 +380,7 @@ _VioletCitySchoolSignText::
 	line "Closed today."
 	cont "The east wall"
 	cont "opens on a"
-	cont "Nihon field."
+	cont "old field."
 	done
 
 
@@ -827,7 +827,7 @@ _GoldenrodCityGymSignText::
 
 _Route27CooltrainerMBattleText::
 	text "The road east"
-	line "ends in a Nihon"
+	line "ends in an old"
 	cont "field. Only strong"
 	cont "TRAINERs pass!"
 	done
@@ -841,8 +841,8 @@ _Route27CooltrainerMAfterBattleText::
 	text "You've got some"
 	line "real skill."
 	para "The road east"
-	line "now ends in a"
-	cont "Nihon field."
+	line "now ends in an"
+	cont "old field."
 	done
 
 _Route27CooltrainerFBattleText::

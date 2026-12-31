@@ -8,9 +8,9 @@ _IlexForestKeeperText::
 	cont "with RADIO and"
 	cont "SILPH parts."
 	para "The trees here"
-	line "are NIHON trees."
-	cont "They moved in"
-	cont "with the pulse."
+	line "are older JOHTO"
+	cont "pines. They moved"
+	cont "in with the pulse."
 	para "Keep to the path."
 	line "The north trail"
 	cont "leads to the"
@@ -56,9 +56,9 @@ _IlexForestRocketAfterBattleText::
 	line "the link open."
 	done
 
-_IlexForestNihonGirlText::
-	text "I grew up in"
-	line "NIHON. This is"
+_IlexForestShiftGirlText::
+	text "I grew up near"
+	line "ILEX. This is"
 	cont "my forest, but"
 	cont "the paths are"
 	cont "wrong."
@@ -88,7 +88,8 @@ _IlexForestSign1Text::
 	line "SHRINE TRAIL"
 	cont "is to the north."
 	para "The trees overlap"
-	line "with NIHON land."
+	line "with older JOHTO"
+	cont "land."
 	done
 
 _IlexForestSign2Text::
@@ -252,12 +253,12 @@ _IlexForestBugCatcherCalmText::
 	cont "settling."
 	done
 
-_IlexForestNihonGirlCalmText::
+_IlexForestShiftGirlCalmText::
 	text "The paths are"
 	line "still now."
 	para "I can smell"
-	line "NIHON rain and"
-	cont "JOHTO pine."
+	line "old JOHTO rain"
+	cont "and fresh pine."
 	para "This forest is"
 	line "breathing again."
 	done

@@ -5,7 +5,8 @@ _OlivinecityGrampsText::
 	text "The sea came up"
 	line "ROUTE 40 last"
 	cont "night. The road"
-	cont "bends into NIHON."
+	cont "bends into old"
+	cont "JOHTO."
 	para "The LIGHTHOUSE"
 	line "keeper watches the"
 	cont "water. Climb up"
@@ -110,7 +111,7 @@ _CianwoodcityPharmacySignText::
 	text "CIANWOOD"
 	line "PHARMACY"
 	para "BURN HEAL mixed"
-	line "from Nihon herbs."
+	line "from JOHTO herbs."
 	cont "Ask inside."
 	done
 
@@ -315,7 +316,7 @@ _Route35YoungsterText::
 	text "NATIONAL PARK is"
 	line "up the road."
 	para "Half its trees are"
-	line "now Nihon pines."
+	line "now JOHTO pines."
 	cont "The ranger keeps"
 	cont "a map board."
 	done
@@ -335,7 +336,7 @@ _Route35FisherText::
 	line "in the creek."
 	para "It swam here"
 	line "from a stream in"
-	cont "NIHON. The water"
+	cont "old JOHTO. Water"
 	cont "does not care."
 	done
 
@@ -365,8 +366,8 @@ _Route35TipsSignText::
 
 _NationalparkYoungsterText::
 	text "The park fence"
-	line "bends into a"
-	cont "forest from NIHON."
+	line "bends into an"
+	cont "old forest."
 	para "BUG POKéMON hide"
 	line "in the tall grass."
 	cont "Keep a FIRE move"
@@ -388,7 +389,7 @@ _NationalparkSignText::
 	text "NATIONAL PARK"
 	line "North exit to"
 	cont "ROUTE 36."
-	para "Nihon pines now"
+	para "Old JOHTO pines"
 	line "grow past the"
 	cont "west fence."
 	done
@@ -499,7 +500,7 @@ _Route40GirlText::
 	text "POLIWAG bounce in"
 	line "the shallows."
 	para "They came with"
-	line "the Nihon tide."
+	line "the old tide."
 	cont "Catch one before"
 	cont "the water drops."
 	done
@@ -624,7 +625,7 @@ _Route43FisherText::
 	line "with a strange"
 	cont "swirl mark."
 	para "It came from the"
-	line "NIHON side. The"
+	line "far side. The"
 	cont "water there is"
 	cont "older."
 	done
@@ -665,7 +666,7 @@ _Route44FisherText::
 	text "The river here"
 	line "runs warm."
 	para "It came from a"
-	cont "NIHON hot spring"
+	cont "JOHTO hot spring"
 	cont "that was never on"
 	cont "this side."
 	done
@@ -826,7 +827,7 @@ _RuinsofalphSuperNerdText::
 
 _RuinsofalphCooltrainerFText::
 	text "The writing is"
-	line "from NIHON."
+	line "from old JOHTO."
 	para "It speaks of a"
 	line "forest shrine and"
 	cont "a green guardian."
@@ -931,7 +932,8 @@ _Whirlislands1fRocketText::
 _DarkcaveHikerText::
 	text "DARK CAVE runs"
 	line "from ROUTE 46"
-	cont "into NIHON rock."
+	cont "into old JOHTO"
+	cont "rock."
 	para "A SLOWPOKE fell"
 	line "in here last"
 	cont "night. It looks"
@@ -970,10 +972,10 @@ _Unioncaveb1fHikerText::
 	text "The water here"
 	line "is warm. It was"
 	cont "ice yesterday."
-	para "NIHON's spring"
-	line "runs under the"
-	cont "cave. It helps"
-	cont "my bad back."
+	para "An old JOHTO"
+	line "spring runs under"
+	cont "the cave. It"
+	cont "helps my back."
 	done
 
 _Unioncaveb1fCooltrainerMText::
@@ -1005,7 +1007,7 @@ _OlivinemartYoungsterText::
 _OlivinegymLeaderText::
 	text "I lead this GYM"
 	line "beside the sea."
-	para "The Nihon shift"
+	para "The Johto shift"
 	line "pulled wild"
 	cont "POKéMON into"
 	cont "the harbor."
@@ -1100,8 +1102,8 @@ _CianwoodpharmacyPharmacistText::
 	cont "from local herbs."
 	para "The shift brought"
 	line "new herbs from"
-	cont "NIHON. They work"
-	cont "better than ours."
+	cont "old JOHTO. They"
+	cont "work better here."
 	para "Take this advice:"
 	line "heal before you"
 	cont "enter UNION CAVE."
@@ -1178,8 +1180,9 @@ _BlackthorngymLeaderText::
 	text "I am the dragon"
 	line "leader here."
 	para "The shift pulled"
-	line "NIHON dragons"
-	cont "into my hills."
+	line "wild JOHTO"
+	cont "dragons into"
+	cont "my hills."
 	cont "They are wild."
 	para "My DRAGON POKéMON"
 	line "will not fall to"

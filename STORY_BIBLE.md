@@ -1,12 +1,12 @@
-# STORY BIBLE — Celebi & The Nihon Shift
+# STORY BIBLE — Celebi & The Johto Shift
 
-This is the canon for all Johto/Nihon map writing in this project. All new or edited town, route, interior, sign, NPC, and event dialogue must follow it.
+This is the canon for all Johto map writing in this project. All new or edited town, route, interior, sign, NPC, and event dialogue must follow it.
 
 ## 1. Core Plot
 
 A rogue splinter cell of Team Rocket tampered with Celebi at the Ilex Forest shrine using salvaged Silph/Radio equipment. They tried to rewind the timeline before their defeat in Kanto.
 
-The experiment failed. Celebi's panicked time-warp pulse fractured regional geography. Johto's routes and towns bled overnight into Nihon, an older and rawer parallel version of the region. Familiar roads now end in wrong places. Old shrines, wild Pokémon, and people from Nihon overlap with Johto.
+The experiment failed. Celebi's panicked time-warp pulse fractured Johto's geography. Johto's routes and towns bent overnight into an older, rawer layer of Johto. Familiar roads now end in wrong places. Old shrines, wild Pokémon, and old paths overlap with the present day.
 
 The player cannot undo the shift by winning one battle. The immediate work is to find the Rocket remnants, understand the wired shrine equipment, and calm Celebi before the bleed gets worse.
 
@@ -20,15 +20,15 @@ Celebi is the story catalyst. Do not replace it with a new species. Do not inven
 
 ## 3. Setting Rules
 
-- Nihon is an older, rawer parallel version of Johto. It is not a distant continent and not a dream.
+- The shift is an older, rawer layer of Johto pushing through. It is not a distant continent and not a dream.
 - The shift happened overnight and is still active. Geography, weather, radio signals, and wild encounters are unstable.
-- Johto towns and routes remain recognizable, but their edges bleed into Nihon terrain and roads.
+- Johto towns and routes remain recognizable, but their edges bend into older Johto terrain and roads.
 - Ilex Forest shrine is the center of the incident. Team Rocket wired radio hardware into it.
 - Goldenrod Radio Tower and salvaged Silph technology are tied to the interference.
 - Ecruteak's Tin Tower and the GS Ball resonate with Celebi. That resonance can calm Celebi if the shrine hardware is shut down.
 - Kurt and the Ecruteak sages know practical shrine work. They do not lecture in vague mysticism. They name the hardware, the risk, and the next step.
 - Red is silent. He crossed over from Kanto right as the distortion hit. NPCs may treat him as an outsider.
-- Silver is the rival. Use she/her pronouns. She is blunt, impatient, and unsentimental. She is trapped in the Nihon shift while hunting the Rocket remnants, and she is furious about their mess.
+- Silver is the rival. Use she/her pronouns. She is blunt, impatient, and unsentimental. She is trapped in the Johto shift while hunting the Rocket remnants, and she is furious about their mess.
 - Prof. Elm is frazzled and fast-talking. He tracks temporal distortion waves and scrambled radio frequencies from his lab.
 - Rocket executives are cold, arrogant ex-Silph scientists. Their time-rewind experiment spiraled out of control. They blame the equipment, the field, or Celebi before they blame themselves.
 
@@ -38,7 +38,7 @@ Celebi is the story catalyst. Do not replace it with a new species. Do not inven
 Silent. His dialogue is only `...` when a text label needs his voice. Other characters describe him as the quiet outsider from Kanto who arrived as the pulse hit.
 
 ### SILVER (Rival — She/Her)
-Blunt, impatient, unsentimental. Short sentences. She does not comfort or praise. She hunts Rocket remnants because they ruined the region and trapped her in Nihon. She gives facts and warnings, not speeches.
+Blunt, impatient, unsentimental. Short sentences. She does not comfort or praise. She hunts Rocket remnants because they ruined the region and trapped her in the Johto shift. She gives facts and warnings, not speeches.
 
 ### Prof. Elm
 Frazzled, fast-talking researcher. He interrupts himself, corrects a reading, and jumps to the next measurement. He talks about temporal distortion waves, radio frequency drift, and scrambled signals from the lab.
@@ -66,11 +66,11 @@ Also avoid empty lines such as "Nice town, huh?", "What a day!", or "Good luck!"
 
 Every town/route NPC must say one of these three things:
 
-1. A concrete reaction to the sudden Nihon geography shift.
+1. A concrete reaction to the sudden Johto geography shift.
 2. A rumor about Team Rocket near Ilex Forest, Goldenrod, or Ecruteak.
 3. A practical gameplay tip tied to the current map or situation.
 
-Signs and event text must also be concrete. A sign can name the route, note the Nihon bleed, warn about a blocked path, or mention a Rocket sighting. Do not fill a sign with generic town praise.
+Signs and event text must also be concrete. A sign can name the route, note the Johto shift, warn about a blocked path, or mention a Rocket sighting. Do not fill a sign with generic town praise.
 
 Key story conversations use multiple `para` paragraphs so the text scrolls instead of being cut off. Do not truncate story text to fit one box.
 
@@ -104,11 +104,11 @@ _ExampleText::
 - Do not add non-ROM species. Keep existing valid species names such as PIDGEY, RATTATA, HOOTHOOT, SNUBBULL, SPINARAK, MARILL, HOUNDOUR, CHIKORITA, CYNDAQUIL, SUNKERN, SUNFLORA, BELLSPROUT, SLOWPOKE, MAGIKARP, POLIWAG, CATERPIE, and CELEBI.
 - Do not change battle rosters or encounter tables while writing dialogue.
 - Keep Red silent and Silver she/her in every reference.
-- Every sign and NPC in Johto/Nihon maps must obey this bible after any edit.
+- Every sign and NPC in Johto maps must obey this bible after any edit.
 
 ## 8. Rewrite Checklist
 
-Before finishing a Johto/Nihon text change:
+Before finishing a Johto text change:
 
 1. Every line of displayed text is 18 characters or fewer.
 2. All dialogue uses `text`, `line`, `cont`, `para`, then `done` or `prompt`.

@@ -18,7 +18,7 @@ IlexForest_TextPointers:
 	dw_const IlexForestKeeperText,     TEXT_ILEXFOREST_KEEPER
 	dw_const IlexForestBugCatcherText, TEXT_ILEXFOREST_BUG_CATCHER
 	dw_const IlexForestRocketText,     TEXT_ILEXFOREST_ROCKET
-	dw_const IlexForestNihonGirlText,  TEXT_ILEXFOREST_NIHON_GIRL
+	dw_const IlexForestShiftGirlText,  TEXT_ILEXFOREST_SHIFT_GIRL
 	dw_const PickUpItemText,           TEXT_ILEXFOREST_ITEM1
 	dw_const PickUpItemText,           TEXT_ILEXFOREST_ITEM2
 	dw_const PickUpItemText,           TEXT_ILEXFOREST_ITEM3
@@ -92,7 +92,7 @@ IlexForestRocketAfterBattleText:
 	text_far _IlexForestRocketAfterBattleText
 	text_end
 
-IlexForestNihonGirlText:
+IlexForestShiftGirlText:
 	text_asm
 	CheckEvent EVENT_ILEX_RELAY_SHUTDOWN
 	jr nz, .calm
@@ -105,11 +105,11 @@ IlexForestNihonGirlText:
 	jp TextScriptEnd
 
 .ShiftText:
-	text_far _IlexForestNihonGirlText
+	text_far _IlexForestShiftGirlText
 	text_end
 
 .CalmText:
-	text_far _IlexForestNihonGirlCalmText
+	text_far _IlexForestShiftGirlCalmText
 	text_end
 
 IlexForestLookoutText:

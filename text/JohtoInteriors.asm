@@ -10,7 +10,7 @@ _JohtoHouse7ElmText::
 	cont "equipment."
 	para "Now JOHTO is"
 	line "bleeding into a"
-	cont "parallel Nihon."
+	cont "an older layer."
 	cont "Watch the roads."
 	para "My readings jump"
 	line "every time the"
@@ -37,9 +37,8 @@ _JohtoHouse10NeighborText::
 	text "A MARILL stood in"
 	line "the dry grass"
 	cont "near VIOLET."
-	para "NIHON brought it"
-	line "here with the"
-	cont "shift."
+	para "The shift brought"
+	line "it here."
 	done
 
 _JohtoHouse10GrampsText::
@@ -64,8 +63,8 @@ _JohtoHouse12GrampsText::
 	text "Long ago, JOHTO"
 	line "and KANTO were"
 	cont "one land."
-	para "Now Nihon is"
-	line "pushing through."
+	para "Now old JOHTO"
+	line "is pushing in."
 	para "Find the Rocket"
 	line "cell at ILEX and"
 	cont "shut its machine"
@@ -147,7 +146,7 @@ _JohtoHouse2OakText::
 
 _JohtoSchoolStudentText::
 	text "We learn how"
-	line "Nihon terrain"
+	line "old JOHTO land"
 	cont "overlaps JOHTO."
 	done
 
@@ -367,8 +366,8 @@ _SproutTower1FGrannyText::
 
 _SproutTower1FTeacherText::
 	text "I teach history."
-	line "Nihon was here"
-	cont "before JOHTO."
+	line "Old JOHTO was"
+	cont "here before us."
 	para "The shift is not"
 	line "new. It was"
 	cont "only buried."
@@ -471,7 +470,7 @@ _SproutTower3FRivalText::
 	para "Their rewind"
 	line "failed. Now we"
 	cont "are stuck in"
-	cont "this Nihon mess."
+	cont "this JOHTO mess."
 	para "Shut the shrine"
 	line "down. I'll hunt"
 	cont "their scientists."
@@ -572,7 +571,8 @@ _GoldenrodDeptStore1FGirlText::
 	cont "after midnight."
 	para "One aisle now"
 	line "ends in a stone"
-	cont "wall from Nihon."
+	cont "wall from old"
+	cont "JOHTO."
 	done
 
 _GoldenrodDeptStore1FBugCatcherText::
@@ -663,7 +663,7 @@ _GoldenrodDeptStore2FYoungsterText::
 	line "SUPER REPEL."
 	para "The wild POKéMON"
 	line "here are from"
-	cont "Nihon now."
+	cont "old JOHTO now."
 	done
 
 _GoldenrodDeptStore2FCooltrainerFText::
@@ -1234,7 +1234,7 @@ _TinTower1FSageFinalText::
 
 _CherrygrovePokecenterGirlText::
 	text "ROUTE 29 grass"
-	line "now holds NIHON"
+	line "now holds rare"
 	cont "POKéMON."
 	para "A MARILL ran"
 	line "through town at"
@@ -1314,7 +1314,7 @@ _EcruteakGymTrainer1Text::
 
 _EcruteakGymTrainer2Text::
 	text "The shift pulled"
-	line "old NIHON ghosts"
+	line "old JOHTO ghosts"
 	cont "into the city."
 	para "A HAUNTER showed"
 	line "up near TIN TOWER"
